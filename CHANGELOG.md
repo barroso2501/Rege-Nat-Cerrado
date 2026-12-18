@@ -487,3 +487,6 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum.
 
+## 2026-12-18 · pacote 1.27
+**Alterados:** `docs/decisoes.md` (adendo à D13: regras R0–R7 aprovadas por Mario, sem veto; `categoria_final` como rótulo de projeto da Etapa 3); `CHANGELOG.md`. **Removidos:** nenhum.
+
