@@ -490,3 +490,15 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 ## 2026-12-18 · pacote 1.27
 **Alterados:** `docs/decisoes.md` (adendo à D13: regras R0–R7 aprovadas por Mario, sem veto; `categoria_final` como rótulo de projeto da Etapa 3); `CHANGELOG.md`. **Removidos:** nenhum.
 
+## 2026-12-18 · pacote 1.28
+**Preditores da Etapa 3 recebidos; regras de escolha do detector propostas.**
+
+**Novos:**
+- `docs/plano_etapa3_detector.md` — proposta (candidatos A, B e C aplicados aos eventos do mapa; validação cruzada espacial; precisão com sensibilidade ≥ 50%; regra de escolha; teste de viabilidade ≥ 80%). Aguarda aprovação de Mario.
+
+**Alterados:**
+- `data/manifestos/manifesto.csv`: os 4 CSVs do GEE 20 (hashes). Os arquivos ficam em `data/f2_gee/`, fora do git.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+
