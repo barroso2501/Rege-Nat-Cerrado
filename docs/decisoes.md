@@ -250,4 +250,5 @@ Fica como [L] para trabalho futuro.
 - **Teste crítico:**
   - 1a_herb depende de ler o estrato herbáceo, e o pastoreio "reduzido" apareceu em 88% dos pontos da Etapa 2. **[L]** É o subtipo mais sujeito a julgamento. Por isso a sensibilidade "só 1a_adens" é obrigatória no relatório;
   - **[H]** para o detector, 1a_adens deve ter sinal espectral mais claro (aumento de NDVI na seca e de cobertura lenhosa) que 1a_herb.
+- **Aprovação (Mario, 2026-12-18):** regras R0–R7 e subtipos aprovados **sem veto** nos 45 casos fora do padrão. A `categoria_final` de `results/fase2_rotulo/etapa2/etapa2_categoria_final.csv` é o rótulo de projeto da Etapa 3.
 
