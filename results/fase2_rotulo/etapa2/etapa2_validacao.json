@@ -1,0 +1,187 @@
+{
+  "entradas": {
+    "etapa2_reclassificacao_bruta_2026-12-18.csv": "ab0e288c38c77ae6aa323c8c52f889a00c678898f6eed3a3023f908d44374a1c",
+    "etapa2_reclassificacao.csv": "fc036b32a5964b94292d6c558fcaa56eae8887dae1df08f9b494a0b241e166c0"
+  },
+  "n": 412,
+  "valores_nao_reconhecidos": {},
+  "respostas": {
+    "alta_resolucao_na_janela": {
+      "sim": 385,
+      "não": 27
+    },
+    "Q1_convertida": {
+      "sim": 404,
+      "talvez": 6,
+      "não": 2
+    },
+    "Q1b_intensidade": {
+      "corte_raso": 326,
+      "parcial": 83,
+      "": 2,
+      "incerta": 1
+    },
+    "Q2_era_savana": {
+      "sim": 408,
+      "talvez": 1,
+      "não": 1,
+      "": 1,
+      "duvida (campo umido)": 1
+    },
+    "Q3_pastagem_implantada": {
+      "sim": 401,
+      "talvez": 7,
+      "não": 3,
+      "": 1
+    },
+    "Q4_arboreo_presente": {
+      "sim": 295,
+      "ralo": 109,
+      "ausente": 7,
+      "": 1
+    },
+    "Q4_trajetoria_lenhosas": {
+      "aumenta": 262,
+      "estavel": 148,
+      "indeterminada": 1,
+      "": 1
+    },
+    "Q4_pastoreio": {
+      "reduzido": 364,
+      "indeterminado": 25,
+      "ativo": 22,
+      "": 1
+    },
+    "categoria_marcada": {
+      "1a": 256,
+      "1c": 133,
+      "2": 20,
+      "possivel 1c": 2,
+      "1a/c": 1
+    },
+    "categoria_derivada": {
+      "1a": 341,
+      "1?": 27,
+      "indet.": 18,
+      "2": 17,
+      "1c": 9
+    },
+    "evidencia_decisiva": {
+      "curva+alta_res": 300,
+      "curva": 74,
+      "alta_res": 33,
+      "curva+alta_res_fora_janela": 2,
+      "sentinel2": 2,
+      "": 1
+    },
+    "assinatura_curva": {
+      "ascendente": 222,
+      "ascendente instavel": 70,
+      "ascendente suave": 64,
+      "instavel": 24,
+      "estavel": 18,
+      "parcialmente ascendente": 6,
+      "parcial ascendente": 4,
+      "": 3,
+      "ascendente até 2021": 1
+    }
+  },
+  "marcada_x_derivada": {
+    "1a | 1a": 225,
+    "1c | 1a": 111,
+    "1a | 1?": 18,
+    "2 | 2": 9,
+    "1c | 1?": 8,
+    "1a | indet.": 7,
+    "1c | 2": 6,
+    "1a | 1c": 6,
+    "2 | indet.": 5,
+    "2 | 1a": 5,
+    "1c | indet.": 5,
+    "1c | 1c": 3,
+    "possivel 1c | 2": 2,
+    "1a/c | indet.": 1,
+    "2 | 1?": 1
+  },
+  "concordancia_marcada_derivada": 0.5752427184466019,
+  "categoria_marcada_por_estrato": {
+    "E": {
+      "1a": 222,
+      "1c": 97,
+      "2": 16,
+      "possivel 1c": 2,
+      "1a/c": 1
+    },
+    "N": {
+      "1c": 16,
+      "1a": 8,
+      "2": 1
+    },
+    "P": {
+      "1a": 26,
+      "1c": 20,
+      "2": 3
+    }
+  },
+  "categoria_derivada_por_estrato": {
+    "E": {
+      "1a": 279,
+      "1?": 25,
+      "indet.": 15,
+      "2": 12,
+      "1c": 7
+    },
+    "N": {
+      "1a": 19,
+      "2": 2,
+      "indet.": 2,
+      "1c": 1,
+      "1?": 1
+    },
+    "P": {
+      "1a": 43,
+      "2": 3,
+      "indet.": 1,
+      "1c": 1,
+      "1?": 1
+    }
+  },
+  "acerto_E_se_rotulo_fosse": {
+    "marcada_1a": {
+      "p": 0.4434416299787852,
+      "ic95": [
+        0.4006917286609397,
+        0.48704589700188805
+      ],
+      "acertos": 222,
+      "n_E": 500
+    },
+    "marcada_1a_1c": {
+      "p": 0.6436443002825389,
+      "ic95": [
+        0.6009887549528796,
+        0.6841364540453194
+      ],
+      "acertos": 322,
+      "n_E": 500
+    },
+    "derivada_1a": {
+      "p": 0.5572416373248819,
+      "ic95": [
+        0.5139498906965112,
+        0.5996808645231113
+      ],
+      "acertos": 279,
+      "n_E": 500
+    },
+    "derivada_1a_1c": {
+      "p": 0.571183613342753,
+      "ic95": [
+        0.527966814774551,
+        0.6133414179318849
+      ],
+      "acertos": 286,
+      "n_E": 500
+    }
+  }
+}

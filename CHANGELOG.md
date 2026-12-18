@@ -457,3 +457,33 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **A CHAVE e os arquivos privados** (mapa R → P, tabelas por ponto com estrato) podem entrar no repositório agora, porque a interpretação da P1 terminou. Ficam fora até Mario decidir (ver a resposta de 2026-11-22).
 
+## 2026-12-18 · pacote 1.25
+**Etapa 2 concluída (412 pontos reclassificados) e validada.**
+
+**Novos:**
+- `results/fase2_rotulo/etapa2/etapa2_reclassificacao_bruta_2026-12-18.csv` (planilha de Mario, sem edição).
+- `src/python/f2_21_validar_etapa2.py` → `etapa2_reclassificacao_normalizada.csv`, `etapa2_validacao.md` e `.json`.
+
+**Achados (detalhes no `.md`):**
+- a regra praticada (aumenta → 1a; estável → 1c) difere da matriz da D13;
+- o pastoreio quase não discrimina (88% "reduzido");
+- 27 pontos sem alta resolução não foram marcados como "1?";
+- acerto do evento se o rótulo fosse 1a: 44,3%; se fosse 1a + 1c: 64,4%.
+
+**Alterados:** `CHANGELOG.md`. **Removidos:** nenhum.
+
+## 2026-12-18 · pacote 1.26
+**Categoria final da Etapa 2**, a partir do esclarecimento de Mario sobre o rótulo ambíguo da ferramenta 19.
+
+**Novos:**
+- `src/python/f2_22_categoria_final_etapa2.py` → `results/fase2_rotulo/etapa2/etapa2_categoria_final.csv`, `.md` e `.json` (regras R0–R7; subtipos 1a_adens e 1a_herb; classe de evidência janela/pos_janela; 45 casos para veto).
+
+**Alterados:**
+- `docs/desvios.md`: 2026-12-18.
+- `docs/decisoes.md`: adendo à D13 (subtipos; alta resolução depois da janela só na sensibilidade).
+- `docs/plano_fase2_rotulo.md`: subtipos de 1a e nota sobre o rótulo da ferramenta.
+- `src/python/f2_21_validar_etapa2.py`: correção do IC (o Wilson recebia a proporção no lugar da contagem).
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+

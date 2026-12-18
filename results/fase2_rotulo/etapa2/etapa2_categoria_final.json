@@ -1,0 +1,355 @@
+{
+  "regras": {
+    "R3": 237,
+    "R4": 118,
+    "R0": 20,
+    "R7": 19,
+    "R5": 9,
+    "R6": 5,
+    "R1": 3,
+    "R2": 1
+  },
+  "distribuicao_final_total": {
+    "1a_adens": 237,
+    "1a_herb": 118,
+    "2": 28,
+    "indet": 19,
+    "1c": 9,
+    "3": 1
+  },
+  "distribuicao_final_por_estrato": {
+    "E": {
+      "1a_adens": 206,
+      "1a_herb": 88,
+      "2": 20,
+      "indet": 16,
+      "1c": 7,
+      "3": 1
+    },
+    "N": {
+      "1a_herb": 12,
+      "1a_adens": 7,
+      "2": 3,
+      "indet": 2,
+      "1c": 1
+    },
+    "P": {
+      "1a_adens": 24,
+      "1a_herb": 18,
+      "2": 5,
+      "indet": 1,
+      "1c": 1
+    }
+  },
+  "evidencia_classe": {
+    "janela": 385,
+    "sem_alta_res": 7,
+    "pos_janela": 20
+  },
+  "acerto_E": {
+    "principal": {
+      "p": 0.5510847787519274,
+      "ic95": [
+        0.5077600723097518,
+        0.593647918312831
+      ],
+      "acertos_E": 276
+    },
+    "sens_pos": {
+      "p": 0.5876579637341317,
+      "ic95": [
+        0.5443547942174042,
+        0.6296456633865365
+      ],
+      "acertos_E": 294
+    },
+    "sens_adens": {
+      "p": 0.3832487371685605,
+      "ic95": [
+        0.34194856566119547,
+        0.4263055982489725
+      ],
+      "acertos_E": 192
+    },
+    "sens_indet": {
+      "p": 0.6077045610025074,
+      "ic95": [
+        0.5646410783299665,
+        0.6491551769792989
+      ],
+      "acertos_E": 304
+    }
+  },
+  "casos_fora_do_padrao": [
+    {
+      "codigo": "P255",
+      "categoria_marcada": "1c",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P234",
+      "categoria_marcada": "1a",
+      "categoria_final": "3",
+      "regra": "R2"
+    },
+    {
+      "codigo": "P282",
+      "categoria_marcada": "1a",
+      "categoria_final": "1a_herb",
+      "regra": "R4"
+    },
+    {
+      "codigo": "P353",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P658",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P472",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R1"
+    },
+    {
+      "codigo": "P301",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R1"
+    },
+    {
+      "codigo": "P058",
+      "categoria_marcada": "1a/c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P124",
+      "categoria_marcada": "1c",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P261",
+      "categoria_marcada": "1c",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P373",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P222",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P433",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R6"
+    },
+    {
+      "codigo": "P313",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P342",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P292",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P674",
+      "categoria_marcada": "1a",
+      "categoria_final": "1a_herb",
+      "regra": "R4"
+    },
+    {
+      "codigo": "P441",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P125",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P552",
+      "categoria_marcada": "1c",
+      "categoria_final": "1a_adens",
+      "regra": "R3"
+    },
+    {
+      "codigo": "P064",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P377",
+      "categoria_marcada": "1c",
+      "categoria_final": "1a_adens",
+      "regra": "R3"
+    },
+    {
+      "codigo": "P577",
+      "categoria_marcada": "possivel 1c",
+      "categoria_final": "2",
+      "regra": "R6"
+    },
+    {
+      "codigo": "P279",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P651",
+      "categoria_marcada": "possivel 1c",
+      "categoria_final": "2",
+      "regra": "R6"
+    },
+    {
+      "codigo": "P505",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P620",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P144",
+      "categoria_marcada": "1a",
+      "categoria_final": "1a_herb",
+      "regra": "R4"
+    },
+    {
+      "codigo": "P604",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P489",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P154",
+      "categoria_marcada": "1c",
+      "categoria_final": "1a_adens",
+      "regra": "R3"
+    },
+    {
+      "codigo": "P281",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P407",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P025",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P587",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P692",
+      "categoria_marcada": "1c",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P149",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P158",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R6"
+    },
+    {
+      "codigo": "P081",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R6"
+    },
+    {
+      "codigo": "P663",
+      "categoria_marcada": "1a",
+      "categoria_final": "indet",
+      "regra": "R7"
+    },
+    {
+      "codigo": "P086",
+      "categoria_marcada": "1a",
+      "categoria_final": "1a_herb",
+      "regra": "R4"
+    },
+    {
+      "codigo": "P476",
+      "categoria_marcada": "1a",
+      "categoria_final": "1a_herb",
+      "regra": "R4"
+    },
+    {
+      "codigo": "P610",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P673",
+      "categoria_marcada": "1a",
+      "categoria_final": "1c",
+      "regra": "R5"
+    },
+    {
+      "codigo": "P166",
+      "categoria_marcada": "1c",
+      "categoria_final": "2",
+      "regra": "R1"
+    }
+  ]
+}
