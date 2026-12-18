@@ -240,3 +240,14 @@ Fica como [L] para trabalho futuro.
 
 **Status:** Etapa 1 fechada. Falta Mario descrever a assinatura da curva para "pastoreio reduzido".
 
+### D13 — adendo (2026-12-18)
+
+- **1a** passa a ter dois subtipos, registrados separadamente:
+  - **1a_adens**: lenhosas aumentam com pastoreio reduzido;
+  - **1a_herb**: lenhosas estáveis (densas ou ralas) com pastoreio reduzido e **perda do caráter graminoso** do estrato herbáceo, vista em alta resolução.
+- **Alvo do detector** (mantido): 1a, com os dois subtipos, no principal. Sensibilidades: só 1a_adens; 1a + 1c.
+- **Alta resolução logo depois da janela** mostrando o adensamento conta só na sensibilidade, nunca no principal.
+- **Teste crítico:**
+  - 1a_herb depende de ler o estrato herbáceo, e o pastoreio "reduzido" apareceu em 88% dos pontos da Etapa 2. **[L]** É o subtipo mais sujeito a julgamento. Por isso a sensibilidade "só 1a_adens" é obrigatória no relatório;
+  - **[H]** para o detector, 1a_adens deve ter sinal espectral mais claro (aumento de NDVI na seca e de cobertura lenhosa) que 1a_herb.
+

@@ -76,6 +76,8 @@ O problema conceitual que o estrato N expôs: 16,7% das pastagens que o mapa man
 
 **Conversão parcial.** Quando a árvore é mantida (correntão, queima), a rebrota é rápida e a curva de NDVI pode nem mostrar a conversão. É o modo de regeneração típico do Cerrado, pela rebrota de órgãos subterrâneos. Fica dentro do escopo, e a intensidade (Q1b) é registrada para análise.
 
+**Subtipos de 1a (adendo D13, 2026-12-18):** **1a_adens** (lenhosas aumentam + pastoreio reduzido) e **1a_herb** (lenhosas estáveis + pastoreio reduzido, com perda do caráter graminoso em alta resolução). Na ferramenta da Etapa 4, cada regra da matriz fica numa linha própria. Na Etapa 2, a linha única com "→" e "·" causou leitura errada.
+
 **Categorias revistas:** **1a** regeneração; **1c** regeneração inicial sob pastoreio (adensamento de lenhosas em pasto sujo); **1?** recuperação sem alta resolução para classificar; **2** sem mudança, incluindo pasto sujo estável; **3** outra mudança; **4** incerto. (A antiga 1b se divide em 1c, se as lenhosas aumentam, e 2, se estão estáveis.)
 
 **Teste de viabilidade:**
