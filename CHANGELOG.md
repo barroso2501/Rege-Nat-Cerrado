@@ -568,3 +568,18 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum.
 
+## 2026-12-19 · pacote 1.34
+**Etapa 2b registrada (D16): revisão dos 162 negativos dos eventos.**
+
+**Novos:**
+- `src/python/f3_27_preparar_etapa2b.py` → `results/fase3/etapa2b/etapa2b_reclassificacao.csv`, `etapa2b_registro.json` e `src/gee/27_ferramenta_etapa2b.js`.
+- `src/gee/27_modelo_ferramenta_etapa2b.js.txt` — matriz numa regra por linha.
+- `results/fase3/etapa2b/README.md`.
+
+**Alterados:**
+- `docs/plano_fase3_rascunho.md`: Etapa 2b (rótulo revisto, reavaliação de D, regra de decisão, riscos).
+- `docs/decisoes.md`: D16, com teste crítico.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+
