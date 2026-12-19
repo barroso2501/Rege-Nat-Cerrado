@@ -252,3 +252,15 @@ Fica como [L] para trabalho futuro.
   - **[H]** para o detector, 1a_adens deve ter sinal espectral mais claro (aumento de NDVI na seca e de cobertura lenhosa) que 1a_herb.
 - **Aprovação (Mario, 2026-12-18):** regras R0–R7 e subtipos aprovados **sem veto** nos 45 casos fora do padrão. A `categoria_final` de `results/fase2_rotulo/etapa2/etapa2_categoria_final.csv` é o rótulo de projeto da Etapa 3.
 
+## D14 — Fechar a Fase 2 com o diagnóstico; abrir a Fase 3 exploratória (Mario, 2026-12-19)
+
+**Decisão:**
+- A Fase 2 é encerrada sem a Etapa 4, pela regra aprovada (o melhor detector, C, teve 74,0% de precisão na validação cruzada, contra o mínimo de 80%). O resultado é o diagnóstico (`results/fase2_rotulo/RESUMO_fase2.md`).
+- O caminho continua numa **Fase 3**, com regras próprias fixadas antes de qualquer cálculo (`docs/plano_fase3_rascunho.md`).
+
+**Teste crítico:**
+1. **Alcance do "não passou".** O resultado vale para os candidatos testados (produtos de pastagem do MapBiomas C11 e índices sazonais Landsat, em regressão logística). Não prova que a regeneração seja indetectável por sensoriamento remoto. O white paper deve dizer exatamente isso.
+2. **O diagnóstico depende de um intérprete.** κ intra-intérprete de 0,48, referência sensível ao histórico de alta resolução e critério que amadureceu durante a P1. **[L]** Sem um segundo intérprete, a fronteira do que é "regeneração" é a de uma pessoa.
+3. **Risco da Fase 3: tentativas repetidas nos mesmos pontos.** Os 484 eventos rotulados já foram usados para escolher um detector. Cada novo candidato comparado neles aumenta o otimismo da escolha. **Mitigação:** a Fase 3 conta as tentativas, fixa os candidatos antes e exige validação numa amostra nova. O holdout continua trancado para a P3.
+4. **Custo:** a Fase 3 não tem prazo garantido. O white paper não depende dela.
+
