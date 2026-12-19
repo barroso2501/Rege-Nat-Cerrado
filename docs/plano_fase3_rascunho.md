@@ -1,6 +1,6 @@
 # Fase 3 — Continuação exploratória do detector (rascunho para aprovação)
 
-**Situação:** rascunho (2026-12-19, D14). Nada é calculado antes de Mario aprovar as regras.
+**Situação:** tentativa 2 **registrada e aprovada** por Mario em 2026-12-19 (D15), antes de qualquer cálculo. Sem segundo intérprete, por decisão de Mario.
 
 ## Objetivo
 
@@ -29,8 +29,43 @@ Testar se outras fontes de informação filtram os eventos de regeneração com 
 | F. Série intra-anual densa | Harmônicos ou CCDC do Landsat/Sentinel-2 (amplitude e fase sazonal) | A macega e as lenhosas alteram a fenologia | Mais processamento; o NDVI de novo (circularidade) |
 | G. Idade da pastagem + D ou E | Combinar a variável mais forte da Fase 2 com uma fonte nova | Aproveita o sinal já visto | Usa informação vista na tentativa 1 |
 
-## Decisões que Mario precisa tomar antes de começar
+## Tentativa 2 — registrada em 2026-12-19, antes de qualquer cálculo (D15)
 
-1. Quais candidatos entram na tentativa 2 (recomendado: no máximo 2–3).
-2. Como reduzir a dimensão dos embeddings, se D entrar (fixar antes).
-3. Se haverá um segundo intérprete numa subamostra da validação.
+**Dados:** `GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL` (2017–2024; 64 dimensões; 10 m; norma 1).
+- **Restrição:** o período antes de t (t−3..t−1) não é coberto para quase todos os pontos.
+- O embedding mede só o estado e a mudança **dentro da janela** t..t+3.
+
+**Variáveis do candidato D** (fixadas agora; nada é ajustado aos rótulos):
+
+| Variável | Cálculo |
+|---|---|
+| D1 — mudança na janela | 1 − cos(e_t, e_t+3) |
+| D2_t3 — semelhança com savana no fim | cos(e_t+3, savana local) − cos(e_t+3, pastagem local) |
+| D3 — deslocamento rumo à savana | D2(t+3) − D2(t) |
+
+- **e_ano:** média dos pixels de 10 m dentro do pixel de 30 m do ponto.
+- **Protótipos locais:** mediana banda a banda dos pixels de savana estável (classe 4 em todos os anos de 2017 a 2024) e de pastagem estável (classe 15), num anel de 60 m a 2 km do ponto, a 30 m.
+- **Mínimo:** 20 pixels de cada classe; abaixo disso, D2 e D3 ficam vazios.
+- **Faltantes no modelo:** mediana + indicador de faltante, como no candidato A.
+- **Scripts:** `src/python/f3_24_gerar_embeddings.py` → `src/gee/24_embeddings_p1.js` (exporta os vetores crus) → `src/python/f3_25_variaveis_embeddings.py` (calcula D1–D3).
+
+**Candidatos da tentativa 2:**
+- **D:** D1, D2_t3, D3;
+- **G:** D + as variáveis do candidato A da Fase 2 (idade da pastagem em t−1, vigor e biomassa antes de t, fogo na janela).
+
+**Regras de comparação:** as mesmas da Fase 2 (`docs/plano_etapa3_detector.md`):
+- só eventos (estrato E);
+- regressão logística padronizada, sem seleção de variáveis;
+- validação cruzada por blocos de 1° (5 grupos, 20 repetições, mesma semente);
+- precisão no limiar de sensibilidade ≥ 50%;
+- fica o mais simples se a diferença for < 3 p.p. (D < G);
+- teste de viabilidade ≥ 80%;
+- mesmas sensibilidades.
+
+**Comparação com a tentativa 1:** o relatório mostra lado a lado os 5 candidatos (A, B, C, D, G). O teste de viabilidade só é aplicado ao escolhido da tentativa 2.
+
+**Riscos declarados:**
+- **[L]** Os protótipos usam classes do MapBiomas, embora de áreas estáveis.
+- **[L]** O estado anterior à regeneração não é medido pelo embedding. G compensa em parte, com as variáveis do mapa.
+- **[L]** Intérprete único (D14), mantido por decisão de Mario.
+- **[C]** Tentativa 2: cada comparação nos mesmos 484 pontos aumenta o otimismo da escolha.

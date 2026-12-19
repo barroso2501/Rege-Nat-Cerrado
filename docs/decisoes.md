@@ -264,3 +264,17 @@ Fica como [L] para trabalho futuro.
 3. **Risco da Fase 3: tentativas repetidas nos mesmos pontos.** Os 484 eventos rotulados já foram usados para escolher um detector. Cada novo candidato comparado neles aumenta o otimismo da escolha. **Mitigação:** a Fase 3 conta as tentativas, fixa os candidatos antes e exige validação numa amostra nova. O holdout continua trancado para a P3.
 4. **Custo:** a Fase 3 não tem prazo garantido. O white paper não depende dela.
 
+## D15 — Tentativa 2 da Fase 3: embeddings reduzidos a 3 variáveis (Mario, 2026-12-19)
+
+**Decisão:**
+- Candidatos D (D1, D2_t3, D3, a partir do embedding anual do Google e de protótipos locais de savana e pastagem estáveis) e G (D + candidato A).
+- Sem PCA e sem uso dos 64 valores direto.
+- Sem segundo intérprete por enquanto.
+- Regras detalhadas em `docs/plano_fase3_rascunho.md`.
+
+**Teste crítico:**
+1. **Cobertura temporal.** O embedding começa em 2017, então as variáveis medem a janela t..t+3, não o antes. Se D falhar, não se pode concluir que o embedding é inútil para a mudança completa.
+2. **Protótipos dependem do MapBiomas.** Classes estáveis são mais confiáveis (acurácia de nível 1 de ~90%), mas o "parecer savana" é o do mapa. Uma savana mal mapeada contamina o protótipo.
+3. **Redução fixada antes:** 3 variáveis definidas sem olhar os rótulos. Isso evita o sobreajuste da redução, mas pode descartar informação útil dos 64 valores. É uma troca aceita.
+4. **Tentativa 2.** Os mesmos 484 pontos, de novo. O relatório informa as 2 tentativas e os 5 candidatos.
+
