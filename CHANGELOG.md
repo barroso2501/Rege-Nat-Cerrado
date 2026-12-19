@@ -553,3 +553,18 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum.
 
+## 2026-12-19 · pacote 1.33
+**Fase 3, tentativa 2 executada: o candidato D (embeddings) não passa no teste de viabilidade** (73,3%; G: 76,0%; mínimo de 80%).
+
+**Novos:**
+- `src/python/f3_26_comparar_tentativa2.py`.
+- `results/fase3/tentativa2/variaveis_embeddings.csv` (D1–D3 por ponto).
+- `results/fase3/tentativa2/tentativa2_comparacao.md` e `.json`.
+
+**Alterados:**
+- `data/manifestos/manifesto.csv`: CSV do GEE 24 (hash; o arquivo fica em `data/f3_gee/`, fora do git).
+- `docs/plano_fase3_rascunho.md`: resultado da tentativa 2.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+
