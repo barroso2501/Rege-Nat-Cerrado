@@ -19,7 +19,7 @@ O QUE FAZ
          - results/f1/reinterpretacao/reinterp_registro.json (semente, hashes, data mínima).
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f1_14_preparar_reinterpretacao.py /mnt/user-data/outputs/f1_privado/amostra_p1_CHAVE.csv /mnt/user-data/outputs/f1_privado
+    python src/python/f1_14_preparar_reinterpretacao.py results/f1/por_ponto/amostra_p1_CHAVE.csv results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - "Hash da CHAVE não confere": a CHAVE mudou desde o sorteio. Pare e investigue.

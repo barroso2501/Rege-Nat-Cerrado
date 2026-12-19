@@ -31,7 +31,7 @@ O QUE FAZ
       sens_indet — principal + "indet" contado como 1a.
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f2_22_categoria_final_etapa2.py /mnt/user-data/outputs/f1_privado
+    python src/python/f2_22_categoria_final_etapa2.py results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - Rode antes o f2_21 (gera etapa2_reclassificacao_normalizada.csv e a tabela privada).

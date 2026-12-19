@@ -20,7 +20,7 @@ O QUE FAZ (plano P1 §4; desvios de 2026-11-07 e 2026-11-12)
          - <pasta privada>/p1_reinterp_comparacao.csv (por ponto, com estrato).
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f1_21_consistencia_reinterpretacao.py results/f1/reinterpretacao/p1_reinterpretacao_bruta_2026-11-22.csv /mnt/user-data/outputs/f1_privado
+    python src/python/f1_21_consistencia_reinterpretacao.py results/f1/reinterpretacao/p1_reinterpretacao_bruta_2026-11-22.csv results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - "Hash do mapa não confere": o mapa R → P mudou desde a preparação. Pare.

@@ -79,3 +79,7 @@ Os candidatos ficam em `data/f1_candidatos/`, fora do git até o fim da interpre
 - `src/python/f1_21_consistencia_reinterpretacao.py` → `criterio/p1_consistencia.md` e `.json`: concordância de 76% e kappa binário de 0,48 (IC 0,26–0,67).
 - **Ressalva:** a 2ª rodada não usou o histórico de alta resolução (desvio de 2026-11-22). A P1 deixa de ser "preliminar quanto à consistência", mas com essa limitação declarada.
 
+## Situação em 2026-12-19 — CHAVE no repositório
+
+A CHAVE, o mapa R → P e as tabelas por ponto com estrato estão em `por_ponto/`, com os hashes conferidos. O script `src/gee/10d_f1_pixel_por_celula.js` está em `src/gee/`. A interpretação e a reinterpretação da P1 terminaram, e não há mais cegamento a preservar.
+

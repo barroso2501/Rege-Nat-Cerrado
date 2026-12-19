@@ -1,0 +1,413 @@
+codigo,lon,lat,ano_referencia_t,alta_resolucao_na_janela,n_datas_alta_resolucao,Q1_convertida,Q1_ano_aprox,Q1b_intensidade,Q2_era_savana,Q3_pastagem_implantada,Q4_arboreo_presente,Q4_trajetoria_lenhosas,Q4_pastoreio,categoria_v3,evidencia_decisiva,assinatura_curva,comentario,data_interpretacao,categoria_marcada,categoria_derivada,confere,estrato
+P255,-49.962814,-12.97064,2018,sim,2,sim,2006,corte_raso,sim,sim,ralo,aumenta,ativo,1c,alta_res,ascendente,,22/11/2026,1c,1c,1,N
+P264,-56.815522,-15.7432,2019,sim,2,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,reconvertido 2024,22/11/2026,1a,1a,1,E
+P408,-53.448457,-20.145394,2018,sim,2,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,parcial ascendente,,22/11/2026,1a,1a,1,E
+P258,-44.124214,-12.604935,2021,sim,4,sim,2004,parcial,sim,sim,ralo,estavel,reduzido,1c,alta_res,parcial ascendente,,22/11/2026,1c,1a,0,P
+P234,-56.202422,-15.507123,2017,sim,13,sim,pre 2003,corte_raso,sim,sim,ralo,estavel,reduzido,1a,alta_res,ascendente,reconvertido 2020,22/11/2026,1a,1a,1,E
+P596,-44.04067,-19.16093,2017,sim,12,sim,2002,parcial,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,,22/11/2026,1a,1a,1,E
+P257,-48.302188,-15.76988,2018,sim,6,sim,1990,corte_raso,sim,sim,ausente,estavel,reduzido,2,alta_res,estavel,não é regeneração,22/11/2026,2,2,1,E
+P282,-48.958138,-14.997778,2021,sim,3,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1a,alta_res,parcial ascendente,borda,22/11/2026,1a,1a,1,E
+P102,-44.677486,-15.275627,2018,sim,2,sim,2004,parcial,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,,22/11/2026,1a,1a,1,E
+P237,-47.049308,-15.133064,2021,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,alta_res,estavel,,22/11/2026,1c,1a,0,N
+P289,-48.182533,-7.775323,2018,sim,5,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,alta_res,ascendente,,22/11/2026,1c,1a,0,E
+P190,-42.626632,-15.131986,2019,sim,2,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,parcial ascendente,,22/11/2026,1a,1a,1,E
+P612,-52.827272,-15.818658,2018,sim,1,sim,2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res_fora_janela,,,22/11/2026,1a,1a,1,P
+P659,-52.762593,-15.566411,2020,sim,2,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,parcialmente ascendente,,22/11/2026,1c,1a,0,E
+P493,-53.006486,-14.817217,2018,sim,2,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente,,22/11/2026,1c,1a,0,P
+P253,-54.453941,-17.051327,2017,sim,1,sim,2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res_fora_janela,ascendente,,22/11/2026,1a,1a,1,E
+P269,-42.424511,-16.018623,2021,sim,2,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,alta_res,parcialmente ascendente,,22/11/2026,1c,1a,0,P
+P654,-43.36882,-16.595342,2019,sim,2,sim,pre 2004,corte_raso,sim,talvez,ralo,aumenta,indeterminado,2,alta_res,ascendente,"área de reflorestamento, sem confirmação de pastagem",22/11/2026,2,indet.,0,E
+P353,-46.297149,-6.307925,2019,não,0,sim,2004,corte_raso,sim,sim,ralo,aumenta,indeterminado,1a,curva,ascendente,,22/11/2026,1a,1?,0,E
+P073,-52.672851,-16.021588,2017,sim,2,sim,2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente,,23/11/2026,1a,1a,1,P
+P658,-47.248734,-12.74642,2019,sim,5,sim,pre 2008,parcial,sim,sim,ralo,aumenta,indeterminado,1a,curva+alta_res,ascendente,,23/11/2026,1a,indet.,0,P
+P472,-44.475904,-9.25916,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,ausente,estavel,ativo,1c,curva+alta_res,ascendente até 2021,fraco sinal de regeneração (aumento de arbustivas),23/11/2026,1c,2,0,E
+P301,-49.006647,-9.859594,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,ausente,estavel,ativo,1c,curva+alta_res,estavel,fraco sinal de regeneração (aumento de arbustivas),23/11/2026,1c,2,0,N
+P058,-49.071865,-11.560913,2020,sim,8,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,indeterminado,1a/c,alta_res,ascendente,regeneracao arbustivo,23/11/2026,1a/c,indet.,0,E
+P709,-56.182749,-15.248677,2020,sim,6,sim,pre 2002,parcial,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P566,-53.109972,-16.034254,2019,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P124,-43.906732,-6.573916,2020,sim,2,sim,pre 2004,parcial,sim,sim,sim,aumenta,ativo,1c,alta_res,estavel,fraco sinal de regeneracao,23/11/2026,1c,1c,1,E
+P261,-47.043649,-15.184538,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,ativo,1c,alta_res,instavel,,23/11/2026,1c,1c,1,P
+P349,-56.38999,-15.910826,2017,sim,7,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,estavel,,23/11/2026,1a,1a,1,E
+P516,-42.476524,-16.382711,2018,sim,1,sim,2014?,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,instavel,,23/11/2026,1a,1a,1,E
+P373,-51.901827,-16.087345,2019,não,0,sim,pre 2003,parcial,sim,sim,sim,aumenta,indeterminado,1c,curva,ascendente,alta_res fora do periodo,23/11/2026,1c,1?,0,E
+P274,-47.856714,-8.747121,2019,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,23/11/2026,1a,1a,1,E
+P219,-48.113003,-17.522134,2018,sim,6,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P222,-45.465488,-4.628974,2021,sim,3,sim,pre 2008,parcial,sim,sim,sim,aumenta,indeterminado,1a,alta_res,estavel,,23/11/2026,1a,indet.,0,N
+P195,-48.873247,-17.766835,2021,sim,7,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P094,-49.070517,-14.487894,2017,sim,14,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P666,-56.896101,-15.335724,2019,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,23/11/2026,1a,1a,1,E
+P249,-52.263489,-15.101264,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente,,23/11/2026,1a,1a,1,E
+P174,-52.667462,-15.523831,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,borda floresta,23/11/2026,1a,1a,1,E
+P668,-48.241821,-12.768519,2020,sim,5,sim,pre 2002,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,23/11/2026,1a,1a,1,E
+P137,-48.782428,-14.59677,2020,sim,4,talvez,indefinido,parcial,sim,talvez,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,26/11/2026,1c,1a,0,E
+P433,-53.265201,-16.015659,2018,sim,1,talvez,indefinido,parcial,sim,sim,ralo,estavel,ativo,1c,sentinel2,instavel,sinal fraco de regeneração,26/11/2026,1c,2,0,E
+P677,-44.627091,-18.431408,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,26/11/2026,1c,1a,0,N
+P546,-44.708208,-12.275613,2018,sim,2,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,26/11/2026,1a,1a,1,E
+P254,-48.447176,-8.578956,2020,sim,6,sim,antes 1985,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,26/11/2026,1a,1a,1,E
+P151,-47.739214,-9.087223,2019,sim,2,sim,2005,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,26/11/2026,1a,1a,1,E
+P039,-55.07297,-15.000203,2020,sim,2,sim,1985,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,26/11/2026,1a,1a,1,E
+P313,-55.353245,-15.214452,2020,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,ativo,1a,curva,ascendente,,27/11/2026,1a,1c,0,E
+P342,-54.70538,-17.876789,2018,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,ativo,1a,curva,ascendente,,27/11/2026,1a,1c,0,E
+P432,-46.147849,-6.781158,2020,sim,2,sim,indefinido antes 2004,corte_raso,sim,sim,ausente,estavel,ativo,2,curva,estavel,,27/11/2026,2,2,1,E
+P240,-45.353648,-8.547695,2017,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,27/11/2026,1c,1a,0,E
+P061,-46.95229,-15.4923,2017,sim,2,sim,pre 2003,corte_raso,sim,sim,ralo,estavel,ativo,2,curva,instavel,,27/11/2026,2,2,1,E
+P333,-57.203864,-21.614139,2019,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,sentinel2,instavel,,27/11/2026,1a,1a,1,E
+P706,-56.097858,-14.518347,2017,sim,2,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,27/11/2026,1a,1a,1,E
+P018,-52.02849,-15.959065,2020,sim,3,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,E
+P307,-47.702563,-7.891745,2019,sim,1,sim,2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente,,01/dez/2026,1a,1a,1,E
+P035,-55.044943,-16.294855,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,P
+P606,-48.468736,-10.327167,2018,sim,9,sim,2008,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente,,01/dez/2026,1c,1a,0,E
+P593,-48.865162,-10.718473,2019,sim,8,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,E
+P509,-45.09116,-18.146283,2021,sim,7,talvez,pre 2004,parcial,sim,talvez,ralo,estavel,indeterminado,2,curva+alta_res,ascendente suave,area de reflorestamento,01/dez/2026,2,indet.,0,E
+P292,-47.27757,-7.854015,2017,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,indeterminado,1a,curva,ascendente,,01/dez/2026,1a,1?,0,E
+P699,-42.292998,-4.350047,2020,sim,4,sim,pre 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente suave,,01/dez/2026,1c,1a,0,N
+P230,-55.818662,-14.296284,2018,sim,3,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,01/dez/2026,1c,1a,0,E
+P169,-48.531528,-12.653445,2020,sim,3,sim,2016,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,E
+P625,-46.086404,-16.137201,2021,sim,5,sim,2012,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,E
+P043,-51.857091,-17.137565,2018,sim,3,talvez,2010,parcial,sim,sim,ralo,estavel,indeterminado,2,curva+alta_res,instavel,,01/dez/2026,2,indet.,0,E
+P685,-55.763146,-14.639889,2021,sim,3,sim,1999,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,01/dez/2026,1a,1a,1,E
+P674,-49.995423,-7.819251,2017,sim,1,sim,pre 1985,corte_raso,sim,sim,sim,estavel,reduzido,1a,curva,ascendente suave,,01/dez/2026,1a,1a,1,E
+P326,-52.94046,-20.062659,2017,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,2,curva,instavel,borda estrada,01/dez/2026,2,1a,0,E
+P441,-53.599104,-17.271773,2017,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,indeterminado,1a,curva,ascendente,,01/dez/2026,1a,indet.,0,E
+P125,-42.403221,-16.534706,2020,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,indeterminado,1a,curva+alta_res,ascendente,,02/dez/2026,1a,indet.,0,E
+P565,-52.306608,-18.053308,2017,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,imagens de 2010 e 2021,02/dez/2026,1a,1?,0,E
+P236,-55.649419,-15.224962,2018,sim,3,sim,2014,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,P
+P558,-53.016727,-16.193525,2018,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P189,-53.546283,-16.088422,2018,sim,1,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P552,-49.647505,-12.518697,2017,sim,3,sim,pos 2008,corte_raso,sim,sim,ralo,aumenta,reduzido,1c,curva+alta_res,ascendente,,02/dez/2026,1c,1a,0,E
+P448,-44.90979,-18.58502,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P737,-56.612593,-16.055005,2017,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P176,-52.886291,-16.942181,2021,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P064,-42.503204,-15.190197,2021,sim,6,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,indeterminado,1c,alta_res,instavel,,02/dez/2026,1c,indet.,0,E
+P188,-42.40403,-17.084474,2021,sim,3,sim,pre 2005,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,parcialmente ascendente,,02/dez/2026,1a,1a,1,P
+P377,-46.455881,-20.170726,2018,sim,4,sim,pre 2004,parcial,sim,sim,ralo,aumenta,reduzido,1c,curva+alta_res,ascendente,,02/dez/2026,1c,1a,0,E
+P367,-46.475015,-16.695324,2020,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,parcialmente ascendente,,02/dez/2026,1a,1a,1,E
+P199,-52.345146,-18.048726,2020,sim,2,sim,2008,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P243,-49.336778,-12.198538,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,ativo,2,curva+alta_res,estavel,,02/dez/2026,2,2,1,E
+P386,-53.61204,-16.486735,2021,sim,3,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,estavel,,02/dez/2026,1a,1a,1,E
+P577,-47.661869,-16.684545,2021,sim,9,sim,pos 2004,corte_raso,sim,sim,ralo,estavel,ativo,possivel 1c,curva+alta_res,parcialmente ascendente,,02/dez/2026,possivel 1c,2,0,E
+P370,-55.25434,-19.916863,2021,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,instavel,,02/dez/2026,1a,1a,1,E
+P479,-42.492424,-16.637922,2021,sim,2,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,parcialmente ascendente,,02/dez/2026,1c,1a,0,E
+P287,-55.52087,-15.327639,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,02/dez/2026,1a,1a,1,E
+P021,-48.343421,-8.882407,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P279,-50.890414,-16.639808,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,ativo,1a,curva,ascendente,,02/dez/2026,1a,1c,0,E
+P651,-54.067486,-15.945051,2020,sim,1,sim,pre 2003,corte_raso,sim,sim,ralo,estavel,ativo,possivel 1c,curva,ascendente,,02/dez/2026,possivel 1c,2,0,E
+P223,-47.433607,-9.030898,2017,sim,1,sim,2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente,,02/dez/2026,1a,1a,1,E
+P505,-51.930124,-15.914598,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,indeterminado,1a,curva,ascendente suave,,02/dez/2026,1a,indet.,0,E
+P126,-46.848265,-14.761701,2020,sim,2,sim,2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,instavel,,02/dez/2026,1c,1a,0,E
+P217,-48.616419,-10.119656,2021,sim,4,sim,2012,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,02/dez/2026,1c,1a,0,E
+P620,-44.72896,-18.171346,2018,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,indeterminado,1c,curva+alta_res,ascendente,,02/dez/2026,1c,indet.,0,E
+P144,-54.524818,-19.057714,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1a,curva+alta_res,ascendente suave,recuperação maior após 2021,02/dez/2026,1a,1a,1,E
+P131,-47.991191,-15.00182,2017,sim,5,sim,pre 2000,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,02/dez/2026,1a,1a,1,E
+P092,-51.813972,-17.118161,2017,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,02/dez/2026,1c,1a,0,E
+P098,-52.4392,-18.103164,2021,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,03/dez/2026,1a,1a,1,E
+P604,-46.160784,-17.404095,2017,não,0,sim,pre 2003,corte_raso,sim,sim,ralo,indeterminada,indeterminado,1a,curva,ascendente,área de incerteza,03/dez/2026,1a,1?,0,E
+P316,-48.263381,-7.676958,2017,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,03/dez/2026,1a,1a,1,E
+P288,-51.987257,-19.00624,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,03/dez/2026,1a,1a,1,E
+P550,-50.539802,-14.781643,2017,sim,3,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,03/dez/2026,1c,1a,0,E
+P045,-53.218578,-14.774906,2020,sim,1,sim,pos 2000,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,03/dez/2026,1c,1a,0,E
+P091,-46.261845,-17.773033,2019,sim,4,sim,pre 2003,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,03/dez/2026,1c,1a,0,P
+P489,-53.907406,-20.097963,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,indeterminado,1a,alta_res,instavel,,03/dez/2026,1a,indet.,0,E
+P154,-47.442231,-18.446231,2021,sim,5,talvez,pre 2004,parcial,sim,talvez,ralo,aumenta,reduzido,1c,curva+alta_res,ascendente,,03/dez/2026,1c,1a,0,E
+P687,-45.821221,-20.081254,2020,sim,8,sim,pre 2002,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,borda,03/dez/2026,1c,1a,0,N
+P248,-49.703291,-8.961369,2021,sim,1,não,,,sim,não,ralo,aumenta,indeterminado,2,curva+alta_res,ascendente,,03/dez/2026,2,indet.,0,E
+P394,-45.467644,-17.00147,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,03/dez/2026,1c,1a,0,E
+P022,-49.134657,-12.549959,2018,sim,2,sim,pre 2005,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,03/dez/2026,1a,1a,1,E
+P281,-53.506668,-20.345628,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,indeterminado,1c,curva+alta_res,ascendente suave,,03/dez/2026,1c,indet.,0,N
+P407,-54.024367,-17.856307,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,indeterminado,1c,curva+alta_res,ascendente instavel,pasto sujo,03/dez/2026,1c,indet.,0,E
+P200,-48.324017,-13.221809,2017,sim,2,sim,pos 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,pasto sujo,04/dez/2026,1c,1a,0,P
+P025,-50.072498,-12.913237,2019,não,0,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,indeterminado,1c,curva,ascendente instavel,,04/dez/2026,1c,1?,0,E
+P101,-55.024731,-20.186357,2017,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,04/dez/2026,1a,1a,1,E
+P587,-49.572586,-12.973604,2020,sim,2,sim,pos 2004,corte_raso,sim,sim,ralo,estavel,indeterminado,1c,curva+alta_res,ascendente suave,,04/dez/2026,1c,indet.,0,E
+P096,-48.865971,-8.933341,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,04/dez/2026,1a,1a,1,E
+P416,-48.504579,-17.762792,2019,sim,9,sim,2008,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,04/dez/2026,1a,1a,1,E
+P413,-46.059454,-16.138818,2017,sim,4,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,04/dez/2026,1c,1a,0,E
+P617,-52.105565,-18.087533,2018,não,0,sim,pre 2000,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,04/dez/2026,1c,1?,0,E
+P366,-46.598713,-16.823604,2021,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,instavel,,04/dez/2026,1a,1a,1,E
+P692,-45.903956,-6.404674,2019,não,0,sim,pre 2002,corte_raso,sim,sim,ralo,estavel,indeterminado,1c,curva,instavel,,05/dez/2026,1c,1?,0,E
+P414,-52.862845,-16.363037,2021,sim,1,sim,pre 2000,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente,,05/dez/2026,1a,1a,1,E
+P149,-46.620003,-17.248866,2019,sim,1,sim,pre 2003,corte_raso,sim,sim,ralo,aumenta,ativo,1a,curva,instavel,,05/dez/2026,1a,1c,0,E
+P327,-49.276142,-13.173839,2020,sim,2,sim,2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,instavel,borda,05/dez/2026,1c,1a,0,E
+P051,-53.105121,-16.013772,2018,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,instavel,,05/dez/2026,1a,1a,1,E
+P107,-55.445951,-16.085728,2018,sim,3,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,P
+P104,-57.022764,-21.184565,2017,sim,1,sim,pre 2004,incerta,talvez,sim,ausente,estavel,indeterminado,2,curva+alta_res,instavel,campo e não savana,05/dez/2026,2,2,1,E
+P629,-58.270523,-14.685973,2021,sim,1,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,N
+P665,-44.477791,-12.295286,2018,sim,5,sim,pos 2006,corte_raso,sim,sim,sim,estavel,ativo,2,curva+alta_res,estavel,"sem regeneração, borda pequena em area de regeneração",05/dez/2026,2,2,1,E
+P241,-49.065397,-14.205733,2021,sim,8,sim,pre 2002,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,05/dez/2026,1c,1a,0,E
+P482,-52.587691,-15.775809,2018,sim,1,sim,2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,E
+P205,-43.997012,-18.943448,2021,sim,10,sim,2010,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,E
+P002,-46.113892,-17.187691,2018,sim,2,sim,pre 2002,parcial,sim,talvez,sim,estavel,reduzido,1c,curva,estavel,,05/dez/2026,1c,1a,0,E
+P450,-46.228427,-16.28192,2017,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,E
+P670,-46.332722,-15.236011,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,05/dez/2026,1a,1a,1,E
+P422,-46.790054,-11.620741,2017,sim,12,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,05/dez/2026,1c,1a,0,E
+P158,-55.690921,-14.120843,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,ativo,1c,curva+alta_res,ascendente suave,pasto sujo,06/dez/2026,1c,2,0,P
+P081,-46.878987,-6.815922,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,ativo,1c,curva+alta_res,instavel,pasto sujo,06/dez/2026,1c,2,0,P
+P662,-51.680572,-16.237992,2021,sim,1,sim,pre2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,06/dez/2026,1a,1a,1,E
+P630,-48.153966,-14.180131,2019,sim,6,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,06/dez/2026,1a,1a,1,E
+P622,-48.677055,-19.663268,2021,sim,1,sim,pre 2000,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,06/dez/2026,1a,1a,1,E
+P146,-49.146784,-9.747754,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,06/dez/2026,1a,1a,1,E
+P462,-49.272369,-10.463532,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,06/dez/2026,1c,1a,0,E
+P067,-49.331927,-9.44565,2020,sim,2,sim,pos 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,instavel,,06/dez/2026,1c,1a,0,E
+P663,-41.986313,-4.390202,2019,sim,4,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,indeterminado,1a,curva+alta_res,ascendente,,06/dez/2026,1a,indet.,0,E
+P350,-49.206612,-13.248489,2017,sim,6,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,06/dez/2026,1c,1a,0,N
+P284,-45.149102,-15.64699,2020,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,estavel,ativo,2,curva+alta_res,estavel,sem regeneração,06/dez/2026,2,2,1,E
+P017,-47.19753,-14.28227,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,06/dez/2026,1a,1a,1,E
+P661,-42.709637,-13.623356,2020,sim,4,sim,2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,06/dez/2026,1a,1a,1,E
+P128,-56.574055,-15.000473,2018,sim,2,sim,pre 2002,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,06/dez/2026,1a,1a,1,P
+P305,-48.371987,-9.213077,2018,sim,1,sim,pos 2004,parcial,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,06/dez/2026,1a,1a,1,E
+P568,-57.081783,-21.398005,2020,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,instavel,,06/dez/2026,1a,1a,1,E
+P354,-48.124052,-7.272446,2017,sim,13,sim,pre 2005,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,sinal fraco de regeneração,07/dez/2026,1c,1a,0,E
+P561,-48.751166,-15.532186,2020,sim,5,sim,pos 2002,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P311,-43.26749,-3.330549,2020,sim,1,sim,pre 2002,parcial,sim,sim,sim,estavel,reduzido,1c,curva,estavel,sinal fraco de regeneração,07/dez/2026,1c,1a,0,E
+P086,-46.130331,-14.957084,2017,sim,3,sim,pre 2002,corte_raso,sim,sim,ralo,estavel,reduzido,1a,curva+alta_res,ascendente,sinal fraco de regeneração,07/dez/2026,1a,1a,1,P
+P435,-46.953368,-16.74033,2020,sim,2,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P068,-50.394814,-15.610609,2021,sim,2,sim,pos 2011,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P551,-46.80299,-19.379221,2021,sim,2,sim,pos 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,P
+P145,-43.834507,-19.547924,2021,sim,12,sim,2004,parcial,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P242,-54.819915,-15.038472,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P226,-46.827783,-11.561183,2018,sim,9,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P481,-53.962653,-17.660654,2020,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P155,-56.159033,-14.269604,2017,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,borda,07/dez/2026,1a,1a,1,P
+P476,-48.485714,-15.732151,2021,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1a,curva+alta_res,ascendente,borda,07/dez/2026,1a,1a,1,E
+P184,-46.565026,-12.387723,2017,sim,5,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P132,-48.518862,-12.080499,2019,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,07/dez/2026,1c,1a,0,E
+P567,-52.025256,-17.219761,2021,sim,2,sim,pre 2000,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,N
+P405,-53.119943,-19.909586,2020,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,P
+P263,-52.852335,-16.612859,2020,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P397,-46.966573,-14.935255,2017,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P724,-47.872883,-10.360315,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P409,-46.079397,-16.103514,2017,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P522,-46.697348,-12.396616,2021,sim,1,sim,pre 2003,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P730,-56.913888,-21.953433,2019,sim,8,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,07/dez/2026,1a,1a,1,N
+P603,-48.131598,-15.980086,2021,sim,17,sim,2012,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P741,-45.090621,-12.674465,2017,sim,6,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P115,-44.468358,-13.240134,2018,sim,7,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P186,-52.494177,-18.680421,2018,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P532,-46.319247,-14.730978,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P163,-60.164801,-12.633232,2018,sim,9,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,07/dez/2026,1a,1a,1,E
+P643,-44.564568,-18.365921,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P362,-47.951037,-7.060893,2021,sim,2,sim,2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,E
+P136,-54.68894,-17.928532,2017,sim,1,sim,2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,possivel campo umido,07/dez/2026,1a,1a,1,N
+P291,-53.11644,-15.345156,2020,não,0,sim,2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,07/dez/2026,1a,1?,0,E
+P485,-47.201842,-13.453304,2018,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,07/dez/2026,1a,1?,0,P
+P160,-53.062271,-16.620135,2021,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,07/dez/2026,1c,1a,0,E
+P387,-46.666087,-7.091346,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,07/dez/2026,1a,1a,1,E
+P396,-42.397831,-13.645993,2018,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P097,-49.077524,-10.084083,2019,sim,4,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,07/dez/2026,1c,1a,0,E
+P116,-54.602972,-20.013342,2020,sim,8,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,2,curva+alta_res,instavel,cultivo agricola e não regeneração,07/dez/2026,2,1a,0,N
+P148,-48.730954,-10.766982,2018,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P743,-50.078158,-16.622291,2021,sim,5,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P322,-43.607593,-17.370678,2019,sim,6,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P276,-49.448079,-14.003882,2019,sim,2,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P495,-44.846459,-20.209264,2019,sim,13,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,ipe amarelo Aug 30 2014,07/dez/2026,1a,1a,1,E
+P141,-42.71314,-17.555012,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,E
+P175,-45.467105,-18.748065,2021,sim,8,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P649,-46.646683,-14.229988,2018,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P309,-48.249906,-11.45635,2018,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,E
+P538,-55.512785,-15.143574,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,07/dez/2026,1c,1a,0,E
+P338,-55.820818,-15.627048,2021,sim,8,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,2,curva+alta_res,instavel,pomar,07/dez/2026,2,1a,0,P
+P159,-54.802398,-15.272932,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,07/dez/2026,1a,1a,1,E
+P109,-49.354026,-12.051124,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P447,-48.645524,-11.191436,2019,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente instavel,,07/dez/2026,1a,1?,0,E
+P252,-46.806224,-16.88936,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P283,-45.772443,-17.946318,2017,sim,3,sim,pre 2003,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,P
+P563,-48.750358,-9.494968,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,ativo,2,curva+alta_res,estavel,sem sinal de regeneração,07/dez/2026,2,2,1,P
+P686,-44.149816,-12.409821,2020,sim,3,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P624,-47.738945,-17.849839,2020,sim,4,sim,2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P521,-56.375707,-14.467682,2019,sim,9,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,P
+P308,-53.416656,-19.174135,2018,não,0,sim,2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,07/dez/2026,1a,1?,0,E
+P641,-49.001527,-10.461376,2021,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P383,-53.845692,-15.690379,2021,sim,2,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P726,-45.271183,-15.864742,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P299,-48.794016,-15.429239,2020,sim,3,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P553,-48.369292,-11.416464,2018,sim,1,sim,pre 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P239,-53.519064,-16.409121,2018,sim,3,sim,2013,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P388,-46.606798,-14.609167,2020,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P052,-49.377202,-19.522053,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P497,-48.459843,-18.117178,2018,sim,4,sim,2010,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,07/dez/2026,1a,1a,1,N
+P173,-49.550757,-14.558502,2020,sim,6,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P693,-55.024192,-14.977566,2020,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,E
+P191,-56.484313,-15.000203,2021,sim,5,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,07/dez/2026,1a,1a,1,E
+P680,-48.261495,-7.631952,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P139,-56.471917,-15.602254,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,P
+P329,-48.871361,-11.571424,2019,sim,2,sim,pre 2008,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,07/dez/2026,1c,1a,0,E
+P079,-47.04284,-11.839301,2019,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P016,-42.016227,-15.586893,2018,sim,1,sim,pre 2002,corte_raso,não,sim,ralo,estavel,reduzido,2,curva+alta_res,estavel,pousio reflorestamento,07/dez/2026,2,1a,0,E
+P027,-46.63752,-6.859311,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,N
+P701,-46.167791,-16.961046,2020,sim,2,sim,pre 2003,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P143,-42.135883,-5.338822,2018,sim,5,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P488,-45.803973,-16.303479,2020,sim,4,sim,2013,parcial,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,07/dez/2026,1a,1a,1,E
+P721,-45.862993,-16.81471,2019,não,0,sim,2004,parcial,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente instavel,,07/dez/2026,1a,1?,0,E
+P619,-43.343488,-16.605583,2018,não,0,sim,pre 2004,corte_raso,sim,não,ralo,estavel,indeterminado,2,,,pousio reflorestamento,07/dez/2026,2,1?,0,E
+P537,-53.803381,-20.752296,2017,sim,1,sim,2012,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,07/dez/2026,1a,1a,1,P
+P559,-52.181024,-18.314717,2021,sim,1,sim,pre 2000,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,07/dez/2026,1c,1a,0,E
+P531,-47.486428,-12.754774,2021,sim,2,sim,pos 2008,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,P
+P379,-52.624073,-16.964549,2021,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,08/dez/2026,1c,1a,0,E
+P696,-53.363297,-17.290638,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P527,-54.851176,-19.123201,2021,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,08/dez/2026,1a,1a,1,E
+P392,-52.828889,-21.346531,2017,sim,3,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P153,-42.850852,-16.835731,2017,sim,2,sim,2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P639,-48.388427,-11.649308,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,ipes-amarelo 13 aug 2019 17 aug 2017,08/dez/2026,1a,1a,1,E
+P033,-47.036911,-15.188311,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,pastagem cresce em reflorestamento.  Algumas arvores de eucalipto permanecem na area em regeneração,08/dez/2026,1a,1a,1,E
+P157,-46.412223,-13.162789,2021,sim,4,sim,pre 2003,parcial,sim,sim,sim,aumenta,reduzido,1a,alta_res,estavel,,08/dez/2026,1a,1a,1,P
+P215,-45.446085,-17.40679,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,08/dez/2026,1a,1a,1,E
+P162,-52.677163,-16.160108,2020,sim,2,sim,pre 2000,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P391,-52.196116,-18.402842,2019,sim,1,sim,pre 2000,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,08/dez/2026,1a,1a,1,E
+P054,-55.023114,-20.389287,2020,sim,13,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,instavel,,08/dez/2026,1a,1a,1,E
+P633,-46.653151,-12.337327,2020,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,alta_res,instavel,,08/dez/2026,1a,1a,1,E
+P590,-46.83506,-8.091979,2018,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,08/dez/2026,1a,1a,1,P
+P520,-52.261064,-18.421707,2019,sim,1,sim,pre 2000,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,08/dez/2026,1c,1a,0,E
+P235,-53.725767,-20.915879,2019,sim,2,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P347,-45.74172,-15.693343,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente,,08/dez/2026,1c,1a,0,E
+P090,-45.029177,-18.373467,2020,sim,9,não,,,,,,,,2,curva+alta_res,estavel,"cerrado aberto com efeito de queimadas, aparentemente sem conversão",08/dez/2026,2,indet.,0,E
+P218,-50.353312,-13.864553,2020,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P502,-48.383306,-11.405685,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,alta_res,estavel,,08/dez/2026,1c,1a,0,E
+P431,-46.510858,-17.746084,2018,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P177,-45.141825,-17.567409,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P727,-48.63717,-11.977552,2017,sim,3,sim,pre 2003,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P046,-46.259689,-17.461228,2021,sim,2,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,08/dez/2026,1c,1a,0,P
+P135,-44.222849,-19.015134,2017,sim,12,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,possivel pasto sujo,08/dez/2026,1c,1a,0,N
+P698,-52.690369,-17.931765,2020,sim,3,sim,2003,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P193,-45.078494,-15.254606,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,P
+P403,-48.72233,-9.404687,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P099,-44.821935,-9.649927,2018,sim,1,sim,2008,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,08/dez/2026,1c,1a,0,P
+P637,-54.483316,-21.226337,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P691,-47.388871,-18.116369,2017,sim,4,sim,pre 2004,corte_raso,sim,sim,ausente,estavel,reduzido,2,alta_res,ascendente,sem regeneração (area entorno casas),08/dez/2026,2,2,1,E
+P232,-42.082523,-3.599504,2018,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,08/dez/2026,1c,1a,0,E
+P318,-53.816856,-16.486197,2018,sim,1,sim,pre 2003,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P048,-46.99999,-14.056433,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,08/dez/2026,1a,1a,1,E
+P298,-46.23759,-15.766107,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente instavel,,08/dez/2026,1c,1a,0,E
+P601,-55.717062,-14.629379,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,08/dez/2026,1a,1a,1,E
+P271,-44.258691,-19.087358,2019,sim,10,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,08/dez/2026,1a,1a,1,E
+P455,-56.043959,-15.496882,2017,sim,24,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,12/dez/2026,1a,1a,1,E
+P610,-52.123891,-15.944243,2017,sim,4,sim,pre 2004,parcial,sim,sim,sim,aumenta,ativo,1a,curva+alta_res,ascendente,,12/dez/2026,1a,1c,0,E
+P406,-54.929869,-15.002898,2019,sim,4,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,12/dez/2026,1a,1a,1,E
+P361,-49.706255,-12.894373,2018,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,12/dez/2026,1a,1a,1,E
+P106,-48.35474,-13.496693,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,12/dez/2026,1c,1a,0,E
+P626,-52.647788,-15.880373,2020,não,0,sim,pre 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva,ascendente instavel,,12/dez/2026,1a,1?,0,E
+P512,-51.128378,-16.174391,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,12/dez/2026,1a,1a,1,E
+P611,-49.003952,-9.705713,2018,sim,1,sim,pre 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,14/dez/2026,1c,1a,0,E
+P083,-47.509874,-14.833386,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,14/dez/2026,1c,1a,0,E
+P331,-45.582718,-17.117353,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,14/dez/2026,1c,1a,0,E
+P711,-43.154842,-16.06821,2021,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,14/dez/2026,1a,1a,1,E
+P112,-47.557844,-11.976744,2018,sim,2,sim,2010,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,14/dez/2026,1c,1a,0,E
+P463,-50.603672,-16.377051,2020,sim,3,sim,2012,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,14/dez/2026,1c,1a,0,N
+P074,-47.191332,-13.389704,2018,não,0,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente suave,,14/dez/2026,1c,1?,0,E
+P040,-46.417613,-13.105387,2020,sim,2,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,14/dez/2026,1a,1a,1,E
+P735,-48.168249,-8.867585,2020,sim,4,sim,2015,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,14/dez/2026,1a,1a,1,E
+P664,-52.045468,-18.102625,2019,não,0,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,14/dez/2026,1c,1?,0,E
+P260,-43.07049,-4.36972,2020,sim,2,sim,pre 2001,corte_raso,sim,não,ralo,estavel,reduzido,2,curva,,"não foi pastagem, sinal de cultivo",14/dez/2026,2,1a,0,P
+P008,-49.268326,-11.92554,2019,sim,5,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P123,-48.223765,-7.028823,2021,sim,6,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,talvez desconsiderar,14/dez/2026,1c,1a,0,N
+P372,-48.828781,-10.834895,2021,sim,5,sim,2010,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,P
+P323,-43.739375,-19.303762,2019,sim,4,sim,pos 2004,corte_raso,sim,sim,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,P
+P598,-53.423933,-18.762887,2018,não,0,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,14/dez/2026,1a,1?,0,E
+P534,-55.836987,-15.165943,2020,sim,1,sim,pre 2001,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P341,-43.141367,-16.347946,2021,sim,3,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P057,-53.053378,-16.607469,2020,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P713,-48.804526,-10.020213,2019,sim,13,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,14/dez/2026,1a,1a,1,E
+P712,-52.24166,-16.395107,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,14/dez/2026,1a,1a,1,P
+P182,-47.245769,-14.498674,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P734,-46.990019,-15.580964,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,14/dez/2026,1c,1a,0,E
+P265,-45.491629,-17.16155,2020,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,14/dez/2026,1c,1a,0,E
+P209,-52.416293,-16.978833,2020,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,14/dez/2026,1c,1a,0,E
+P554,-46.611379,-6.723755,2017,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,14/dez/2026,1a,1?,0,E
+P023,-46.290142,-17.093368,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,14/dez/2026,1a,1a,1,E
+P623,-44.490726,-12.313073,2019,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,14/dez/2026,1c,1a,0,E
+P031,-44.957221,-15.591205,2017,sim,2,sim,pos 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,14/dez/2026,1c,1a,0,E
+P588,-49.969551,-7.876383,2019,sim,2,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,14/dez/2026,1a,1a,1,E
+P684,-49.907029,-14.416748,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,14/dez/2026,1c,1a,0,E
+P072,-55.741586,-14.661179,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P010,-42.644688,-14.162884,2017,sim,5,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,alta_res,ascendente instavel,,14/dez/2026,1a,1a,1,E
+P059,-46.071582,-16.085189,2020,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,14/dez/2026,1a,1a,1,E
+P646,-48.210021,-8.142644,2017,sim,3,sim,pre 2003,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,talvez desconsiderar (não convertido),15/dez/2026,1c,1a,0,E
+P423,-58.766124,-15.082669,2020,sim,1,sim,pos 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,15/dez/2026,1a,1a,1,P
+P196,-48.972421,-8.821771,2017,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,15/dez/2026,1a,1a,1,E
+P475,-56.225599,-14.70322,2021,sim,6,sim,pre 2003,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,15/dez/2026,1c,1a,0,E
+P579,-48.014368,-10.054978,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,15/dez/2026,1c,1a,0,P
+P343,-49.83157,-7.632491,2021,não,0,sim,pos 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,15/dez/2026,1a,1?,0,E
+P332,-46.315474,-15.273471,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,15/dez/2026,1a,1a,1,E
+P259,-55.492573,-15.307697,2019,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,15/dez/2026,1a,1a,1,E
+P642,-46.938546,-14.781643,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,15/dez/2026,1a,1a,1,E
+P745,-49.41574,-12.912698,2019,sim,1,sim,2009,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,ipe-rosa jul 18 2017,15/dez/2026,1a,1a,1,P
+P503,-51.771392,-18.845083,2021,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,15/dez/2026,1a,1a,1,E
+P398,-46.763374,-19.468154,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,15/dez/2026,1c,1a,0,E
+P676,-56.705838,-16.130194,2019,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,15/dez/2026,1a,1a,1,E
+P609,-42.423433,-16.913615,2021,sim,4,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,15/dez/2026,1c,1a,0,P
+P336,-55.326295,-14.862492,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,15/dez/2026,1c,1a,0,P
+P212,-52.700879,-15.635133,2020,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,15/dez/2026,1a,1a,1,E
+P364,-43.365317,-17.765757,2020,sim,4,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,15/dez/2026,1c,1a,0,E
+P584,-48.507543,-17.96653,2019,sim,10,sim,pre 2002,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,15/dez/2026,1c,1a,0,E
+P251,-46.070504,-15.831325,2020,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,16/dez/2026,1a,1a,1,E
+P270,-53.162254,-16.94299,2021,sim,1,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva,ascendente suave,,16/dez/2026,1c,1a,0,P
+P583,-46.552629,-16.491317,2017,sim,2,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,16/dez/2026,1a,1a,1,E
+P627,-42.647383,-15.370758,2017,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,16/dez/2026,1a,1a,1,P
+P167,-49.091268,-10.092707,2021,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,16/dez/2026,1a,1a,1,E
+P119,-51.752258,-20.697858,2017,sim,6,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,talvez desconsiderar (sem regeneração evidente),16/dez/2026,1a,1a,1,E
+P359,-49.117948,-11.105198,2020,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,talvez desconsiderar (sem regeneração evidente),16/dez/2026,1c,1a,0,E
+P003,-54.279309,-15.975774,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,ipe-rosa jul 19 2019,16/dez/2026,1c,1a,0,E
+P714,-48.674899,-9.562342,2017,sim,4,sim,pre 2004,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,16/dez/2026,1c,1a,0,E
+P434,-52.369131,-16.139357,2019,sim,3,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,16/dez/2026,1a,1a,1,E
+P750,-48.30111,-18.337355,2019,sim,5,sim,pre 2003,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,ipe-rosa 17 jun 2003,16/dez/2026,1a,1a,1,N
+P390,-49.495241,-12.85826,2020,sim,2,sim,pos 2003,parcial,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,16/dez/2026,1c,1a,0,E
+P673,-48.304075,-18.346518,2017,sim,8,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,ativo,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1c,0,E
+P084,-55.32899,-15.857735,2021,sim,6,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P544,-44.596638,-18.998964,2017,sim,6,sim,pre 2004,corte_raso,sim,talvez,ralo,aumenta,reduzido,1a,curva+alta_res,ascendente,area de cultivo de arborea abandonada,18/dez/2026,1a,1a,1,E
+P152,-56.695867,-15.406871,2018,sim,1,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,P
+P113,-55.525452,-15.943165,2017,sim,3,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P339,-52.429767,-17.991054,2019,sim,1,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P201,-52.73753,-14.829883,2018,não,0,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,18/dez/2026,1a,1?,0,E
+P498,-44.385084,-18.96932,2021,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P483,-41.990356,-4.793904,2019,sim,5,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,18/dez/2026,1c,1a,0,P
+P216,-46.681717,-19.937883,2018,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P134,-42.08414,-5.601849,2017,não,0,sim,pre 2002,parcial,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,18/dez/2026,1c,1?,0,E
+P171,-55.255688,-16.525004,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P147,-43.070759,-16.195681,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,carvoaria,18/dez/2026,1a,1a,1,E
+P418,-45.375208,-19.16659,2019,sim,7,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P340,-48.017871,-17.75336,2019,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,18/dez/2026,1c,1a,0,E
+P746,-45.758698,-18.071094,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,18/dez/2026,1c,1a,0,P
+P723,-49.983026,-7.80901,2017,sim,1,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P005,-48.96757,-9.84046,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P530,-42.397292,-16.665949,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P194,-47.225827,-14.474958,2021,sim,3,sim,pre 2001,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,ipe-roxo jul 10 2024; ip-rosa jun 8 2023,18/dez/2026,1c,1a,0,P
+P166,-47.526852,-5.326695,2017,sim,9,sim,pre 2002,parcial,duvida (campo umido),sim,ausente,estavel,reduzido,1c,curva+alta_res,ascendente instavel,talvez desconsiderar (sem regeneração evidente),18/dez/2026,1c,2,0,N
+P181,-49.834265,-12.831041,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,18/dez/2026,1a,1a,1,E
+P402,-45.519657,-16.785874,2021,sim,1,talvez,pre 2004,parcial,sim,talvez,sim,estavel,reduzido,1c,curva,ascendente instavel,talvez desconsiderar,18/dez/2026,1c,1a,0,E
+P122,-44.759951,-13.026695,2017,sim,5,sim,pre 2003,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P600,-44.436558,-18.312292,2021,sim,9,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,N
+P395,-55.592556,-15.461039,2018,sim,7,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,18/dez/2026,1c,1a,0,E
+P344,-41.783653,-15.962299,2017,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P375,-42.141812,-4.2789,2020,sim,4,sim,2015 (e pre 2004),corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,E
+P523,-54.047813,-19.629581,2018,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P192,-56.539021,-15.779582,2019,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,P
+P037,-50.575106,-16.053658,2017,sim,1,sim,pre 2001,parcial,sim,sim,sim,estavel,reduzido,1c,curva,ascendente instavel,,18/dez/2026,1c,1a,0,E
+P655,-52.005313,-15.626509,2017,sim,2,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,18/dez/2026,1c,1a,0,E
+P221,-42.435561,-16.958351,2021,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P511,-57.436168,-15.98332,2020,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P306,-56.134779,-14.926631,2018,sim,1,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente suave,,18/dez/2026,1c,1a,0,E
+P513,-49.729701,-12.450246,2021,sim,2,sim,pre 2004,parcial,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P376,-46.113353,-15.783624,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente instavel,,18/dez/2026,1c,1a,0,E
+P716,-49.7677,-14.252086,2017,não,0,sim,2007,parcial,sim,sim,sim,estavel,reduzido,1c,curva,ascendente,,18/dez/2026,1c,1?,0,N
+P514,-48.185228,-13.145811,2020,sim,4,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P213,-47.281073,-18.039294,2021,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,E
+P715,-44.936201,-17.559324,2021,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P310,-49.886547,-7.994422,2021,sim,4,sim,pre 2002,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,N
+P733,-42.676758,-3.732365,2019,sim,2,sim,pre 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente suave,,18/dez/2026,1c,1a,0,E
+P586,-49.167535,-9.065663,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,ralo,estavel,reduzido,1c,curva,ascendente,,18/dez/2026,1c,1a,0,E
+P442,-47.317725,-18.298278,2020,sim,7,sim,pre 2004,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,E
+P470,-48.036467,-7.848895,2020,sim,2,sim,pre 2005,parcial,sim,sim,ralo,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,E
+P707,-42.337734,-5.735519,2018,sim,3,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente suave,,18/dez/2026,1a,1a,1,E
+P007,-43.204159,-17.071808,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P638,-57.086364,-15.91918,2019,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente instavel,,18/dez/2026,1a,1?,0,E
+P168,-49.002874,-9.370192,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,18/dez/2026,1c,1a,0,N
+P445,-47.043649,-14.664683,2017,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente instavel,,18/dez/2026,1a,1?,0,E
+P013,-42.170108,-4.800103,2020,sim,4,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P524,-44.14227,-8.739036,2019,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente instavel,,18/dez/2026,1a,1a,1,E
+P273,-47.768319,-9.41924,2017,sim,1,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente suave,,18/dez/2026,1c,1a,0,E
+P602,-48.502692,-10.336061,2021,sim,2,sim,pre 2004,corte_raso,sim,sim,sim,estavel,reduzido,1c,curva+alta_res,ascendente,,18/dez/2026,1c,1a,0,E
+P443,-54.041345,-17.528063,2018,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente suave,,18/dez/2026,1a,1?,0,E
+P286,-48.474934,-10.292672,2020,sim,6,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P345,-47.17085,-14.968403,2021,sim,5,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P592,-46.549126,-12.207161,2018,sim,5,sim,pre 2002,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P187,-55.344082,-14.839046,2018,sim,2,sim,2011,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva+alta_res,ascendente,,18/dez/2026,1a,1a,1,E
+P185,-53.719029,-19.7902,2019,não,0,sim,pre 2004,corte_raso,sim,sim,sim,aumenta,reduzido,1a,curva,ascendente,,18/dez/2026,1a,1?,0,E

@@ -28,7 +28,7 @@ O QUE FAZ (regras aprovadas por Mario em 2026-12-18: docs/plano_etapa3_detector.
        detector_escolhido.json.
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f2_23_comparar_detectores.py /mnt/user-data/outputs/f1_privado
+    python src/python/f2_23_comparar_detectores.py results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - KeyError numa coluna AAAA: um CSV do GEE 20 não tem aquele ano.

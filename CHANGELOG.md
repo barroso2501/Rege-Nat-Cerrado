@@ -525,3 +525,17 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum.
 
+## 2026-12-19 · pacote 1.31
+**CHAVE e arquivos privados da P1 no repositório** (decisão de Mario). Hashes conferidos com os registros feitos antes da interpretação.
+
+**Novos:**
+- `results/f1/por_ponto/` — `amostra_p1_CHAVE.csv`, `reinterp_mapa_R_P.csv`, `p1_pontos_com_estrato.csv`, `p1_pontos_distancia_biomas.csv`, `p1_pontos_sistemas_terra.csv`, `p1_reinterp_comparacao.csv`, `etapa2_com_estrato.csv` e `README.md`.
+- `src/gee/10d_f1_pixel_por_celula.js`.
+
+**Alterados:**
+- `src/python/f1_14`, `f1_15`, `f1_17`, `f1_18`, `f1_21`, `f2_21`, `f2_22`, `f2_23`: o caminho da "pasta privada" no "COMO RODAR" passa a ser `results/f1/por_ponto`.
+- `results/f1/README.md`.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum. Os CSVs de candidatos (`data/f1_candidatos/`, ~43 MB) continuam fora do git.
+

@@ -20,7 +20,7 @@ SAÍDAS
     - <pasta privada>/p1_pontos_distancia_biomas.csv (por ponto, com estrato).
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f1_17_vies_espacial_biomas.py <csv_gee16> /mnt/user-data/outputs/f1_privado
+    python src/python/f1_17_vies_espacial_biomas.py <csv_gee16> results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - "Códigos não batem": o CSV do GEE não tem os 750 pontos.

@@ -1,0 +1,76 @@
+codigo_R,codigo_P,estrato,fase_1a_rodada,cat_1a_bruta,cat_1a_principal,cat_2a,conf_1a,conf_2a,coment_1a,coment_2a
+R01,P553,E,P400–750 (consistente),1,1,1,alta,alta,área em regeneração,
+R02,P175,E,P101–399 (transição),1,1,1,alta,media,área em regeneração,area em borda
+R03,P655,E,P400–750 (consistente),1,1,1,baixa,media,área em regeneração (possivem monodominancia),possivel conversão fora da janela de analise (curva)
+R04,P487,E,P400–750 (consistente),2,2,2,baixa,media,área com sinal fraco de regeneração,"possivel conversão fora da janela de analise (curva), sem sinal de regeneração entre 2019 e 2021"
+R05,P309,E,P101–399 (transição),1,1,1,alta,media,"área com sinais fracos em regeneração, mas com sinais fortes apenas após 2022",algum sinal de regeneração na janela de analise
+R06,P122,E,P101–399 (transição),1,1,1,alta,alta,área em regeneração,
+R07,P592,E,P400–750 (consistente),1,1,1,baixa,media,área com sinal fraco de regeneração,area em borda
+R08,P050,E,P001–100 (frouxo),2,2,2,alta,alta,area de uso sem regeneração,área sem sinal de regeneração
+R09,P382,N,P101–399 (transição),2,2,2,media,media,área sem sinal de regeneração,aumento de arborea mas sem sinal de redução de pastejo. Herbaceo como de pasto plantado
+R10,P001,N,P001–100 (frouxo),2,2,2,alta,alta,"pastagem com alteração de estado, mas sem mudança de classe",sem sinal de regeneração
+R11,P511,E,P400–750 (consistente),1,1,1,alta,baixa,área em regeneração,"sem sinal de conversão pelas imagens, mas há uma possibilidade pela curva"
+R12,P748,E,P400–750 (consistente),2,2,1,media,media,"área com transição para cultivo, classe 21",area em borda
+R13,P070,E,P001–100 (frouxo),3,3,1,media,media,"pequena area alterda perto de estrada. Não é uma área real de pastagem, mas uma área perturbada, com regeneração. Pode ser 1 dependendo do critério",
+R14,P697,N,P400–750 (consistente),2,2,1,media,baixa,área sem sinal claro de conversão,"area com possivel adensamento de arvoreas, mas dificil saber se houve corte raso na area"
+R15,P444,N,P400–750 (consistente),2,2,1,baixa,baixa,área sem sinal de conversão evidente,algum sinal de regeneração
+R16,P547,N,P400–750 (consistente),2,2,2,alta,alta,área sem sinal de regeneração,sem sinal de regeneração
+R17,P061,E,P001–100 (frouxo),1,1,1,media,media,"regeneração de árboras, mas não intensa","a imagem mostra regeneração, mas a curva não."
+R18,P242,E,P101–399 (transição),1,1,1,alta,media,área em regeneração,Possivel conversão e abandono. a regeneração possivelmente começa antes de 2017
+R19,P253,E,P101–399 (transição),1,1,1,alta,alta,área em regeneração,
+R20,P364,E,P101–399 (transição),1,1,2,media,media,área em regeneração,"área sem sinal de conversão, borda"
+R21,P272,E,P101–399 (transição),2,2,2,alta,media,área sem sinal de regeneração,área sem sinal de regeneracao
+R22,P318,E,P101–399 (transição),1,1,1,alta,media,área em regeneração com conversão após 2023,
+R23,P606,E,P400–750 (consistente),1,1,1,media,media,área em regeneração,
+R24,P219,E,P101–399 (transição),1,1,1,media,media,área em regeneração,
+R25,P445,E,P400–750 (consistente),1,1,1,baixa,media,área com sinal fraco de regeneração,
+R26,P011,N,P001–100 (frouxo),2,2,2,alta,baixa,"area de pastagem consolidada antiga, sem sinal de regeneração",sem sinal claro de regeneração
+R27,P172,N,P101–399 (transição),2,2,2,media,media,sem sinal de regeneração,sem sinal claro de regeneração
+R28,P436,E,P400–750 (consistente),2,2,1,media,baixa,área sem sinal de regeneração,o sinal de regeneração some em 2021
+R29,P509,E,P400–750 (consistente),1,1,2,baixa,media,"área em regeneração, mas possivelmente nunca usado como pastagem (em reflorestamento)",não parece ter sido area de pastagem
+R30,P250,N,P101–399 (transição),2,2,2,alta,media,sem sinal de regeneração,"sinal muito fraco, possivelmente nao chegou a ser regeneração"
+R31,P637,E,P400–750 (consistente),1,1,1,media,media,área em regeneração,
+R32,P680,E,P400–750 (consistente),1,1,2,media,media,área com sinal de regeneração,o sinal de regeneração aparece entre 2017 e 2020
+R33,P306,E,P101–399 (transição),1,1,2,baixa,baixa,área com sinal fraco de regeneração,sinal fraco de regeneração
+R34,P377,E,P101–399 (transição),1,1,1,alta,media,área em regeneração,
+R35,P664,E,P400–750 (consistente),1,1,2,baixa,baixa,área com sinal fraco de regeneração,sinal fraco de regeneracao
+R36,P743,E,P400–750 (consistente),1,1,1,baixa,alta,área em regeneração,
+R37,P012,E,P001–100 (frouxo),2,2,2,alta,baixa,sem sinal de regeneração,2021 tem reconversão
+R38,P525,P,P400–750 (consistente),2,2,2,media,media,área sem sinal de regeneração,sem sinal de regeneracao
+R39,P140,E,P101–399 (transição),2,2,1,media,alta,"área natural não convertida, mas possivelmente usada como pasto natural. Sinais de degradação",
+R40,P363,E,P101–399 (transição),2,2,1,media,alta,área sem sinal de conversão total. aparentemente um capão de mata com historico de degradação e recuperação,borda
+R41,P461,E,P400–750 (consistente),2,2,1,media,baixa,área sem sinal de regeneração,
+R42,P341,E,P101–399 (transição),1,1,1,alta,alta,área em regeneração,otimo exemplo de regeneracao detectada
+R43,P453,E,P400–750 (consistente),2,2,2,baixa,media,área sem sinal claro de regeneração,sem regeneracao aparente
+R44,P589,E,P400–750 (consistente),2,2,1,baixa,baixa,área sem sinal de conversão,
+R45,P007,E,P001–100 (frouxo),1,1,1,alta,media,area com aparente regeneração de borda,
+R46,P395,E,P101–399 (transição),1,1,1,baixa,media,área com sinal fraco de regeneração,
+R47,P435,E,P400–750 (consistente),1,1,1,media,media,área em regeneração,
+R48,P423,P,P400–750 (consistente),1,1,1,alta,alta,área em regeneração,
+R49,P693,E,P400–750 (consistente),1,1,1,alta,media,área em regeneração,
+R50,P576,N,P400–750 (consistente),2,2,2,alta,media,área sem sinal de regeneração,sem regeneracao aparente
+R51,P583,E,P400–750 (consistente),1,1,1,alta,alta,área em regeneração,
+R52,P443,E,P400–750 (consistente),1,1,1,media,media,área em regeneração,borda
+R53,P585,N,P400–750 (consistente),2,2,1,media,baixa,área sem sinal de regeneração,regeneracao fraca
+R54,P146,E,P101–399 (transição),1,1,1,media,media,área em regeneração,
+R55,P375,E,P101–399 (transição),1,1,1,baixa,baixa,área com sinal fraco de regeneração,sinal fraco de regeneracao
+R56,P103,E,P101–399 (transição),3,3,1,baixa,baixa,"não é regeneração, é possivelmente agrofloresta",sinal fraco de regeneracao
+R57,P239,E,P101–399 (transição),1,1,1,alta,alta,área em regeneração,
+R58,P104,E,P101–399 (transição),1,1,1,alta,baixa,área em estagio inicial de regeneração,
+R59,P492,E,P400–750 (consistente),2,2,2,media,baixa,área sem sinal de conversão,sem sinal de conversão
+R60,P179,N,P101–399 (transição),2,2,2,alta,alta,sem sinal de regeneração,sem regeneracao
+R61,P727,E,P400–750 (consistente),1,1,1,baixa,media,área em regeneração,
+R62,P261,P,P101–399 (transição),1,1,1,media,media,área em regeneração (borda),
+R63,P125,E,P101–399 (transição),1,1,1,baixa,baixa,"área de alteração, possivelmente sem corte raso, alto grau de degradação, em processo de recuperação de lenhosas",a curva não mostra regeneracao
+R64,P712,P,P400–750 (consistente),1,1,1,alta,media,área em regeneração,
+R65,P073,P,P001–100 (frouxo),1,1,1,media,media,em regeneração aparentemente inicial,
+R66,P704,E,P400–750 (consistente),2,2,1,media,baixa,área sem sinal de regeneração,
+R67,P092,E,P001–100 (frouxo),1,1,1,alta,media,área em regeneração,
+R68,P293,P,P101–399 (transição),2,2,2,baixa,media,área sem sinal de conversão,area sem sinal de conversao
+R69,P336,P,P101–399 (transição),1,1,1,alta,media,"área em regeneração, com nova conversão em 2023",
+R70,P403,E,P400–750 (consistente),1,1,1,media,baixa,área com sinal fraco de regeneração,sinal fraco de regeneracao
+R71,P199,E,P101–399 (transição),1,1,1,baixa,alta,sinal fraco de conversão,
+R72,P023,E,P001–100 (frouxo),1,1,1,baixa,alta,"área com sinais de recuperação, mas com duvidas se a area foi pastagem",
+R73,P557,N,P400–750 (consistente),2,2,2,alta,media,área sem sinal de regeneração,sem regeneracao aparente
+R74,P476,E,P400–750 (consistente),1,1,1,baixa,alta,área sem sinal fraco de regeneração,
+R75,P732,E,P400–750 (consistente),3,3,1,media,baixa,"área alterada, sem implementação de pastagem, com regeneração",area de duvida

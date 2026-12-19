@@ -27,7 +27,7 @@ SAÍDAS
     - <pasta privada>/p1_pontos_sistemas_terra.csv (por ponto, com estrato).
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f1_18_vies_sistemas_terra.py <ST_landscape_wgs84.shp> /mnt/user-data/outputs/f1_privado
+    python src/python/f1_18_vies_sistemas_terra.py <ST_landscape_wgs84.shp> results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - Geometrias inválidas no shapefile: corrigidas com make_valid (o resumo informa).

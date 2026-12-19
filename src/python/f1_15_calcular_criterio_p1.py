@@ -21,7 +21,7 @@ O QUE FAZ (docs/plano_validacao_P1.md §3; desvios de 2026-11-07 e 2026-11-12)
        a tabela unida p1_pontos_com_estrato.csv.
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f1_15_calcular_criterio_p1.py /mnt/user-data/outputs/f1_privado/amostra_p1_CHAVE.csv /mnt/user-data/outputs/f1_privado
+    python src/python/f1_15_calcular_criterio_p1.py results/f1/por_ponto/amostra_p1_CHAVE.csv results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - "Hash da CHAVE não confere": a CHAVE mudou desde o sorteio. Pare.

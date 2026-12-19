@@ -1,0 +1,751 @@
+codigo,estrato,lon,lat,ano_referencia_t,categoria,acerto,bioma_vizinho,dist_km,classe_dist,transicao,ja_foi_convertida,ja_foi_pastagem_plantada,confianca
+P001,N,-45.561428,-18.865025,2019,2,0,Mata Atlântica,97.36129213362749,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P002,E,-46.113892,-17.187691,2018,1,1,Caatinga,169.0378259408709,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P003,E,-54.279309,-15.975774,2020,1,1,Pantanal,89.22934398918528,2: 50–150 km,Pantanal,sim,sim,alta
+P004,E,-46.05649,-15.893039,2019,2,0,Caatinga,105.56071105417205,2: 50–150 km,Caatinga,sim,sim,alta
+P005,E,-48.96757,-9.84046,2017,1,1,Amazônia,76.74872729008061,2: 50–150 km,Amazônia,sim,sim,alta
+P006,N,-51.958152,-18.248961,2020,2,0,Mata Atlântica,102.85171468645686,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P007,E,-43.204159,-17.071808,2021,1,1,Caatinga,54.06995457833027,2: 50–150 km,Caatinga,sim,sim,alta
+P008,E,-49.268326,-11.92554,2019,1,1,Amazônia,195.0623316801151,3: >150 km (core),core (>150 km),sim,sim,alta
+P009,P,-45.605625,-17.492489,2020,3,0,Caatinga,170.71300244033017,3: >150 km (core),core (>150 km),sim,não,media
+P010,E,-42.644688,-14.162884,2017,1,1,Caatinga,0.4879120065544788,1: ≤50 km,Caatinga,sim,sim,alta
+P011,N,-48.629355,-9.3392,2017,2,0,Amazônia,13.366710401167918,1: ≤50 km,Amazônia,sim,sim,alta
+P012,E,-44.654849,-15.645912,2019,2,0,Caatinga,5.601890343712473,1: ≤50 km,Caatinga,sim,sim,alta
+P013,E,-42.170108,-4.800103,2020,1,1,Caatinga,65.87136158800777,2: 50–150 km,Caatinga,talvez,talvez,media
+P014,N,-50.090285,-19.391887,2018,2,0,Mata Atlântica,38.10709200963018,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P015,E,-47.180821,-8.985623,2021,2,0,Amazônia,152.3544631296405,3: >150 km (core),core (>150 km),talvez,não,alta
+P016,E,-42.016227,-15.586893,2018,1,1,Mata Atlântica,2.5095882241248684,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P017,E,-47.19753,-14.28227,2019,1,1,Caatinga,267.956809620955,3: >150 km (core),core (>150 km),sim,sim,media
+P018,E,-52.02849,-15.959065,2020,1,1,Amazônia,278.8097730788116,3: >150 km (core),core (>150 km),sim,sim,baixa
+P019,N,-49.732396,-7.817903,2018,2,0,Amazônia,6.666882377663611,1: ≤50 km,Amazônia,talvez,não,media
+P020,E,-45.927671,-16.032098,2018,2,0,Caatinga,91.13603219374981,2: 50–150 km,Caatinga,talvez,não,media
+P021,E,-48.343421,-8.882407,2017,1,1,Amazônia,28.862265583657926,1: ≤50 km,Amazônia,sim,sim,alta
+P022,E,-49.134657,-12.549959,2018,1,1,Amazônia,207.69216800712255,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P023,E,-46.290142,-17.093368,2021,1,1,Caatinga,174.81649800356072,3: >150 km (core),core (>150 km),sim,talvez,baixa
+P024,N,-47.189984,-11.884307,2021,2,0,Caatinga,245.3418833891168,3: >150 km (core),core (>150 km),não,não,media
+P025,E,-50.072498,-12.913237,2019,1,1,Amazônia,120.51547865586303,2: 50–150 km,Amazônia,sim,sim,media
+P026,E,-48.035928,-12.655331,2021,2,0,Amazônia,327.6385376032977,3: >150 km (core),core (>150 km),não,não,media
+P027,N,-46.63752,-6.859311,2018,1,1,Amazônia,147.53465346492064,2: 50–150 km,Amazônia,sim,sim,alta
+P028,N,-50.027223,-19.57703,2019,2,0,Mata Atlântica,19.579729733472686,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P029,N,-43.179635,-16.681311,2017,3,0,Caatinga,32.40706145496937,1: ≤50 km,Caatinga,talvez,não,media
+P030,P,-52.452135,-15.243826,2019,2,0,Amazônia,188.1440179931865,3: >150 km (core),core (>150 km),não,não,alta
+P031,E,-44.957221,-15.591205,2017,1,1,Caatinga,30.381676804228896,1: ≤50 km,Caatinga,talvez,talvez,baixa
+P032,E,-45.593498,-17.654725,2021,2,0,Caatinga,186.11332239418243,3: >150 km (core),core (>150 km),sim,sim,alta
+P033,E,-47.036911,-15.188311,2021,1,1,Caatinga,228.61383315637937,3: >150 km (core),core (>150 km),sim,sim,alta
+P034,N,-47.450316,-21.633543,2019,2,0,Mata Atlântica,30.632138880931656,1: ≤50 km,Mata Atlântica,sim,não,alta
+P035,P,-55.044943,-16.294855,2021,1,1,Pantanal,20.623747994385358,1: ≤50 km,Pantanal,sim,sim,alta
+P036,E,-54.465799,-17.237817,2018,2,0,Pantanal,49.09783520031121,1: ≤50 km,Pantanal,talvez,talvez,baixa
+P037,E,-50.575106,-16.053658,2017,1,1,Mata Atlântica,250.2043391186319,3: >150 km (core),core (>150 km),sim,sim,alta
+P038,E,-43.194188,-16.380016,2020,2,0,Caatinga,23.347108744656925,1: ≤50 km,Caatinga,talvez,não,media
+P039,E,-55.07297,-15.000203,2020,1,1,Pantanal,120.46475555932992,2: 50–150 km,Pantanal,sim,sim,alta
+P040,E,-46.417613,-13.105387,2020,1,1,Caatinga,187.30759056736238,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P041,N,-51.063699,-18.12149,2021,2,0,Mata Atlântica,43.71310174104997,1: ≤50 km,Mata Atlântica,sim,talvez,alta
+P042,N,-45.964323,-18.381013,2018,2,0,Mata Atlântica,165.65231337899846,3: >150 km (core),core (>150 km),sim,sim,alta
+P043,E,-51.857091,-17.137565,2018,1,1,Mata Atlântica,179.07398247647305,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P044,E,-46.878179,-14.563892,2020,2,0,Caatinga,233.0828346741202,3: >150 km (core),core (>150 km),não,não,alta
+P045,E,-53.218578,-14.774906,2020,1,1,Amazônia,123.06522094514857,2: 50–150 km,Amazônia,sim,sim,alta
+P046,P,-46.259689,-17.461228,2021,1,1,Caatinga,202.1888159314744,3: >150 km (core),core (>150 km),talvez,talvez,media
+P047,E,-47.136894,-6.218722,2020,4,0,Amazônia,79.01242740788817,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P048,E,-46.99999,-14.056433,2020,1,1,Caatinga,249.93427640511868,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P049,P,-46.717021,-14.786764,2020,4,0,Caatinga,218.4818295699352,3: >150 km (core),core (>150 km),não,talvez,baixa
+P050,E,-43.979765,-6.520556,2018,2,0,Caatinga,95.72524809533923,2: 50–150 km,Caatinga,sim,sim,alta
+P051,E,-53.105121,-16.013772,2018,1,1,Pantanal,202.52744236136436,3: >150 km (core),core (>150 km),sim,sim,alta
+P052,E,-49.377202,-19.522053,2021,1,1,Mata Atlântica,22.860148696395484,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P053,E,-48.442325,-15.385311,2020,2,0,Mata Atlântica,278.5732771670757,3: >150 km (core),core (>150 km),não,não,media
+P054,E,-55.023114,-20.389287,2020,1,1,Pantanal,68.04501066231111,2: 50–150 km,Pantanal,sim,sim,alta
+P055,P,-42.436369,-3.694097,2020,2,0,Caatinga,88.46029233571053,2: 50–150 km,Caatinga,não,não,media
+P056,E,-47.277839,-12.444586,2018,2,0,Caatinga,257.0711460016848,3: >150 km (core),core (>150 km),não,não,media
+P057,E,-53.053378,-16.607469,2020,1,1,Pantanal,200.65519064444794,3: >150 km (core),core (>150 km),sim,sim,alta
+P058,E,-49.071865,-11.560913,2020,1,1,Amazônia,197.88707888815924,3: >150 km (core),core (>150 km),sim,sim,alta
+P059,E,-46.071582,-16.085189,2020,1,1,Caatinga,106.86973010905889,2: 50–150 km,Caatinga,sim,sim,alta
+P060,N,-44.423622,-18.735668,2019,2,0,Mata Atlântica,40.01480696201999,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P061,E,-46.95229,-15.4923,2017,1,1,Caatinga,208.7074923525245,3: >150 km (core),core (>150 km),sim,sim,media
+P062,E,-44.94213,-15.831055,2017,4,0,Caatinga,11.482233012946834,1: ≤50 km,Caatinga,sim,sim,baixa
+P063,P,-42.439873,-4.919758,2019,4,0,Caatinga,95.3005687171748,2: 50–150 km,Caatinga,sim,sim,baixa
+P064,E,-42.503204,-15.190197,2021,1,1,Caatinga,16.8359969845954,1: ≤50 km,Caatinga,sim,sim,media
+P065,P,-42.512367,-16.997428,2018,2,0,Mata Atlântica,16.410632457875327,1: ≤50 km,Mata Atlântica,não,não,media
+P066,N,-48.006822,-5.693747,2020,2,0,Amazônia,8.618161792768054,1: ≤50 km,Amazônia,sim,sim,alta
+P067,E,-49.331927,-9.44565,2020,1,1,Amazônia,68.74467686569092,2: 50–150 km,Amazônia,sim,sim,alta
+P068,E,-50.394814,-15.610609,2021,1,1,Mata Atlântica,280.88898013461613,3: >150 km (core),core (>150 km),sim,sim,media
+P069,N,-52.033071,-20.439952,2017,2,0,Mata Atlântica,35.30668563701045,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P070,E,-47.18675,-17.674937,2017,3,0,Mata Atlântica,138.91037578209608,2: 50–150 km,Mata Atlântica,sim,sim,media
+P071,E,-51.275522,-16.781293,2021,2,0,Mata Atlântica,180.99167864619986,3: >150 km (core),core (>150 km),não,talvez,alta
+P072,E,-55.741586,-14.661179,2021,1,1,Amazônia,87.15533706563016,2: 50–150 km,Amazônia,sim,sim,alta
+P073,P,-52.672851,-16.021588,2017,1,1,Pantanal,247.37946424068352,3: >150 km (core),core (>150 km),sim,sim,media
+P074,E,-47.191332,-13.389704,2018,1,1,Caatinga,265.78283008026597,3: >150 km (core),core (>150 km),sim,sim,media
+P075,P,-47.759157,-10.292133,2017,4,0,Amazônia,153.39315547012617,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P076,E,-46.881413,-20.208456,2020,2,0,Mata Atlântica,39.43617740851193,1: ≤50 km,Mata Atlântica,não,não,alta
+P077,E,-47.362461,-14.578714,2018,2,0,Caatinga,285.2890912600891,3: >150 km (core),core (>150 km),sim,sim,alta
+P078,N,-54.156958,-16.322883,2017,2,0,Pantanal,85.20609818703683,2: 50–150 km,Pantanal,não,não,media
+P079,E,-47.04284,-11.839301,2019,1,1,Caatinga,229.90283860538213,3: >150 km (core),core (>150 km),sim,sim,media
+P080,E,-47.340093,-7.786372,2017,2,0,Amazônia,115.32331252763359,2: 50–150 km,Amazônia,sim,sim,alta
+P081,P,-46.878987,-6.815922,2018,1,1,Amazônia,120.42095795881562,2: 50–150 km,Amazônia,sim,sim,media
+P082,E,-43.66203,-7.653781,2019,2,0,Caatinga,2.9248079418310753,1: ≤50 km,Caatinga,não,não,alta
+P083,E,-47.509874,-14.833386,2018,1,1,Caatinga,291.3365155889263,3: >150 km (core),core (>150 km),sim,sim,media
+P084,E,-55.32899,-15.857735,2021,1,1,Pantanal,34.9407186252883,1: ≤50 km,Pantanal,sim,sim,alta
+P085,N,-46.816465,-16.997697,2019,4,0,Caatinga,214.38298814438676,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P086,P,-46.130331,-14.957084,2017,1,1,Caatinga,161.57366811355422,3: >150 km (core),core (>150 km),sim,sim,alta
+P087,E,-44.085137,-18.737554,2018,2,0,Mata Atlântica,37.00439205153396,1: ≤50 km,Mata Atlântica,não,não,media
+P088,E,-44.219615,-19.058792,2018,2,0,Mata Atlântica,12.87657109932688,1: ≤50 km,Mata Atlântica,talvez,talvez,baixa
+P089,E,-42.474637,-17.037582,2021,2,0,Mata Atlântica,11.932231927047258,1: ≤50 km,Mata Atlântica,sim,talvez,media
+P090,E,-45.029177,-18.373467,2020,1,1,Mata Atlântica,105.4427335430207,2: 50–150 km,Mata Atlântica,talvez,talvez,baixa
+P091,P,-46.261845,-17.773033,2019,1,1,Mata Atlântica,226.02976202400026,3: >150 km (core),core (>150 km),sim,sim,media
+P092,E,-51.813972,-17.118161,2017,1,1,Mata Atlântica,177.60663151152562,3: >150 km (core),core (>150 km),sim,sim,alta
+P093,P,-47.220706,-11.613195,2018,2,0,Caatinga,253.08040350662517,3: >150 km (core),core (>150 km),não,não,media
+P094,E,-49.070517,-14.487894,2017,1,1,Amazônia,315.31637750775957,3: >150 km (core),core (>150 km),sim,sim,media
+P095,E,-43.965481,-6.142186,2020,2,0,Caatinga,125.66949102750732,2: 50–150 km,Caatinga,sim,sim,alta
+P096,E,-48.865971,-8.933341,2021,1,1,Amazônia,7.489742505781022,1: ≤50 km,Amazônia,sim,sim,alta
+P097,E,-49.077524,-10.084083,2019,1,1,Amazônia,106.19095162647105,2: 50–150 km,Amazônia,sim,sim,alta
+P098,E,-52.4392,-18.103164,2021,1,1,Mata Atlântica,155.95125490582413,3: >150 km (core),core (>150 km),sim,sim,alta
+P099,P,-44.821935,-9.649927,2018,1,1,Caatinga,30.519292115453162,1: ≤50 km,Caatinga,sim,sim,media
+P100,P,-45.089004,-15.97793,2017,2,0,Caatinga,2.801047852076217,1: ≤50 km,Caatinga,sim,sim,media
+P101,E,-55.024731,-20.186357,2017,1,1,Pantanal,54.69079174644043,2: 50–150 km,Pantanal,sim,sim,alta
+P102,E,-44.677486,-15.275627,2018,1,1,Caatinga,21.05679464886926,1: ≤50 km,Caatinga,sim,sim,media
+P103,E,-47.786915,-8.325092,2020,3,0,Amazônia,81.64837789587641,2: 50–150 km,Amazônia,sim,sim,baixa
+P104,E,-57.022764,-21.184565,2017,1,1,Pantanal,7.846547253164828,1: ≤50 km,Pantanal,sim,sim,alta
+P105,E,-48.587853,-11.252073,2018,2,0,Amazônia,224.92108428630803,3: >150 km (core),core (>150 km),não,não,media
+P106,E,-48.35474,-13.496693,2019,1,1,Amazônia,316.5552334103776,3: >150 km (core),core (>150 km),talvez,talvez,media
+P107,P,-55.445951,-16.085728,2018,1,1,Pantanal,7.372861910677597,1: ≤50 km,Pantanal,sim,sim,alta
+P108,E,-49.668256,-8.382494,2017,2,0,Amazônia,3.614133131124558,1: ≤50 km,Amazônia,não,não,media
+P109,E,-49.354026,-12.051124,2021,1,1,Amazônia,183.63314471715236,3: >150 km (core),core (>150 km),sim,sim,alta
+P110,N,-51.832837,-18.509562,2019,2,0,Mata Atlântica,81.35087758753085,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P111,N,-54.467146,-17.501922,2018,2,0,Pantanal,50.812583285956244,2: 50–150 km,Pantanal,sim,sim,alta
+P112,E,-47.557844,-11.976744,2018,1,1,Caatinga,284.6684612194529,3: >150 km (core),core (>150 km),sim,sim,baixa
+P113,E,-55.525452,-15.943165,2017,1,1,Pantanal,12.882951325937485,1: ≤50 km,Pantanal,sim,sim,alta
+P114,E,-42.749522,-13.425277,2020,2,0,Caatinga,4.687207352675857,1: ≤50 km,Caatinga,não,não,alta
+P115,E,-44.468358,-13.240134,2018,1,1,Caatinga,0.7296049261188603,1: ≤50 km,Caatinga,sim,sim,alta
+P116,N,-54.602972,-20.013342,2020,1,1,Pantanal,85.60260430484888,2: 50–150 km,Pantanal,sim,sim,baixa
+P117,E,-46.896504,-17.408137,2019,2,0,Mata Atlântica,180.65630159682817,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P118,P,-52.906773,-15.549433,2019,2,0,Amazônia,209.5732547942958,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P119,E,-51.752258,-20.697858,2017,1,1,Mata Atlântica,0.6889444544476416,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P120,N,-49.494702,-15.136568,2019,2,0,Mata Atlântica,301.4229909499732,3: >150 km (core),core (>150 km),sim,sim,alta
+P121,P,-47.972596,-12.148951,2020,2,0,Caatinga,329.636066995386,3: >150 km (core),core (>150 km),não,não,media
+P122,E,-44.759951,-13.026695,2017,1,1,Caatinga,12.878693714213316,1: ≤50 km,Caatinga,sim,sim,alta
+P123,N,-48.223765,-7.028823,2021,1,1,Amazônia,1.1696737032751645,1: ≤50 km,Amazônia,sim,sim,baixa
+P124,E,-43.906732,-6.573916,2020,1,1,Caatinga,87.0118824302105,2: 50–150 km,Caatinga,sim,sim,baixa
+P125,E,-42.403221,-16.534706,2020,1,1,Mata Atlântica,8.743127720558762,1: ≤50 km,Mata Atlântica,sim,talvez,baixa
+P126,E,-46.848265,-14.761701,2020,1,1,Caatinga,232.0080224815692,3: >150 km (core),core (>150 km),sim,sim,media
+P127,E,-54.178787,-18.952072,2017,2,0,Pantanal,85.43923716140466,2: 50–150 km,Pantanal,não,não,media
+P128,P,-56.574055,-15.000473,2018,1,1,Amazônia,28.662215601048743,1: ≤50 km,Amazônia,talvez,talvez,baixa
+P129,E,-49.679306,-7.717921,2018,2,0,Amazônia,7.123276839116418,1: ≤50 km,Amazônia,não,não,media
+P130,N,-55.072431,-23.232454,2020,2,0,Mata Atlântica,11.545051480654235,1: ≤50 km,Mata Atlântica,talvez,talvez,baixa
+P131,E,-47.991191,-15.00182,2017,1,1,Mata Atlântica,329.93580300424634,3: >150 km (core),core (>150 km),sim,sim,alta
+P132,E,-48.518862,-12.080499,2019,1,1,Amazônia,273.7984186644772,3: >150 km (core),core (>150 km),sim,sim,media
+P133,N,-54.742031,-21.745114,2019,2,0,Mata Atlântica,8.325525715919623,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P134,E,-42.08414,-5.601849,2017,1,1,Caatinga,68.6033018253568,2: 50–150 km,Caatinga,sim,sim,media
+P135,N,-44.222849,-19.015134,2017,1,1,Mata Atlântica,14.781043998956736,1: ≤50 km,Mata Atlântica,sim,sim,media
+P136,N,-54.68894,-17.928532,2017,1,1,Pantanal,13.674653710855315,1: ≤50 km,Pantanal,sim,sim,media
+P137,E,-48.782428,-14.59677,2020,1,1,Amazônia,345.7711285264753,3: >150 km (core),core (>150 km),sim,sim,media
+P138,P,-43.162927,-16.336627,2020,2,0,Caatinga,19.3045734699707,1: ≤50 km,Caatinga,talvez,talvez,baixa
+P139,P,-56.471917,-15.602254,2021,1,1,Pantanal,44.4183587935066,1: ≤50 km,Pantanal,sim,talvez,baixa
+P140,E,-48.056679,-15.277783,2020,2,0,Mata Atlântica,298.62454861170255,3: >150 km (core),core (>150 km),não,não,media
+P141,E,-42.71314,-17.555012,2017,1,1,Mata Atlântica,4.466536040344029,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P142,E,-56.376516,-15.545391,2021,2,0,Pantanal,40.81117951983129,1: ≤50 km,Pantanal,talvez,talvez,media
+P143,E,-42.135883,-5.338822,2018,1,1,Caatinga,69.17467036068413,2: 50–150 km,Caatinga,sim,sim,alta
+P144,E,-54.524818,-19.057714,2017,1,1,Pantanal,54.669432739135736,2: 50–150 km,Pantanal,sim,sim,alta
+P145,E,-43.834507,-19.547924,2021,1,1,Mata Atlântica,19.65836880540421,1: ≤50 km,Mata Atlântica,sim,talvez,baixa
+P146,E,-49.146784,-9.747754,2021,1,1,Amazônia,76.29030001004253,2: 50–150 km,Amazônia,sim,sim,media
+P147,E,-43.070759,-16.195681,2018,1,1,Caatinga,3.6534422385811003,1: ≤50 km,Caatinga,sim,sim,media
+P148,E,-48.730954,-10.766982,2018,1,1,Amazônia,171.43330506670753,3: >150 km (core),core (>150 km),sim,sim,media
+P149,E,-46.620003,-17.248866,2019,1,1,Caatinga,212.71211183040748,3: >150 km (core),core (>150 km),sim,sim,alta
+P150,E,-50.314774,-15.043592,2019,2,0,Amazônia,275.9937128519033,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P151,E,-47.739214,-9.087223,2019,1,1,Amazônia,98.31719127643535,2: 50–150 km,Amazônia,sim,sim,alta
+P152,P,-56.695867,-15.406871,2018,1,1,Amazônia,41.49131966728991,1: ≤50 km,Amazônia,sim,sim,media
+P153,E,-42.850852,-16.835731,2017,1,1,Mata Atlântica,48.89534782350283,1: ≤50 km,Mata Atlântica,sim,sim,media
+P154,E,-47.442231,-18.446231,2021,1,1,Mata Atlântica,83.65792685990247,2: 50–150 km,Mata Atlântica,sim,sim,media
+P155,P,-56.159033,-14.269604,2017,1,1,Amazônia,37.633492928099265,1: ≤50 km,Amazônia,talvez,talvez,baixa
+P156,E,-56.577019,-15.272123,2020,2,0,Amazônia,44.252911796940346,1: ≤50 km,Amazônia,sim,sim,alta
+P157,P,-46.412223,-13.162789,2021,1,1,Caatinga,185.5485429763853,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P158,P,-55.690921,-14.120843,2019,1,1,Amazônia,49.0866690158441,1: ≤50 km,Amazônia,sim,sim,baixa
+P159,E,-54.802398,-15.272932,2017,1,1,Pantanal,118.93044928533412,2: 50–150 km,Pantanal,sim,talvez,media
+P160,E,-53.062271,-16.620135,2021,1,1,Pantanal,199.53581881242795,3: >150 km (core),core (>150 km),sim,sim,media
+P161,P,-47.718732,-7.799847,2017,2,0,Amazônia,80.63183590426077,2: 50–150 km,Amazônia,não,não,media
+P162,E,-52.677163,-16.160108,2020,1,1,Pantanal,244.2392840414563,3: >150 km (core),core (>150 km),sim,sim,alta
+P163,E,-60.164801,-12.633232,2018,1,1,Amazônia,8.16058477363536,1: ≤50 km,Amazônia,sim,sim,alta
+P164,N,-52.795202,-21.854259,2017,2,0,Mata Atlântica,23.59082121651748,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P165,E,-46.826975,-14.498404,2017,2,0,Caatinga,227.3141151870478,3: >150 km (core),core (>150 km),não,não,media
+P166,N,-47.526852,-5.326695,2017,1,1,Amazônia,7.049048987682506,1: ≤50 km,Amazônia,sim,sim,alta
+P167,E,-49.091268,-10.092707,2021,1,1,Amazônia,107.61865071330381,2: 50–150 km,Amazônia,sim,sim,alta
+P168,N,-49.002874,-9.370192,2021,1,1,Amazônia,33.860166013476594,1: ≤50 km,Amazônia,sim,sim,alta
+P169,E,-48.531528,-12.653445,2020,1,1,Amazônia,274.1105888112324,3: >150 km (core),core (>150 km),sim,sim,media
+P170,P,-45.689169,-17.094715,2018,2,0,Caatinga,134.3420193215146,2: 50–150 km,Caatinga,não,não,media
+P171,E,-55.255688,-16.525004,2021,1,1,Pantanal,6.34253968765957,1: ≤50 km,Pantanal,sim,sim,alta
+P172,N,-49.391755,-12.862303,2020,2,0,Amazônia,187.0209164258434,3: >150 km (core),core (>150 km),sim,sim,media
+P173,E,-49.550757,-14.558502,2020,1,1,Amazônia,288.18009321487125,3: >150 km (core),core (>150 km),sim,sim,alta
+P174,E,-52.667462,-15.523831,2018,1,1,Amazônia,210.9074675353066,3: >150 km (core),core (>150 km),sim,sim,alta
+P175,E,-45.467105,-18.748065,2021,1,1,Mata Atlântica,103.59180993528356,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P176,E,-52.886291,-16.942181,2021,1,1,Pantanal,216.75032962234815,3: >150 km (core),core (>150 km),sim,sim,alta
+P177,E,-45.141825,-17.567409,2021,1,1,Caatinga,161.10061158888786,3: >150 km (core),core (>150 km),sim,sim,alta
+P178,N,-46.144345,-17.190386,2018,2,0,Caatinga,171.411609949554,3: >150 km (core),core (>150 km),sim,sim,alta
+P179,N,-51.307861,-18.330617,2019,2,0,Mata Atlântica,42.05772051811791,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P180,N,-54.517003,-17.980005,2020,2,0,Pantanal,29.4323970681705,1: ≤50 km,Pantanal,sim,sim,media
+P181,E,-49.834265,-12.831041,2017,1,1,Amazônia,140.29434689132523,2: 50–150 km,Amazônia,sim,sim,alta
+P182,E,-47.245769,-14.498674,2018,1,1,Caatinga,272.45271449468356,3: >150 km (core),core (>150 km),sim,sim,alta
+P183,N,-47.306945,-20.249688,2018,2,0,Mata Atlântica,34.5455867496349,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P184,E,-46.565026,-12.387723,2017,1,1,Caatinga,179.63785590794947,3: >150 km (core),core (>150 km),sim,sim,alta
+P185,E,-53.719029,-19.7902,2019,1,1,Pantanal,160.22917263828043,3: >150 km (core),core (>150 km),sim,sim,alta
+P186,E,-52.494177,-18.680421,2018,1,1,Mata Atlântica,149.90188343039125,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P187,E,-55.344082,-14.839046,2018,1,1,Pantanal,117.2497604744999,2: 50–150 km,Pantanal,sim,sim,alta
+P188,P,-42.40403,-17.084474,2021,1,1,Mata Atlântica,6.41200940580881,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P189,E,-53.546283,-16.088422,2018,1,1,Pantanal,154.80837920669924,3: >150 km (core),core (>150 km),sim,sim,alta
+P190,E,-42.626632,-15.131986,2019,1,1,Caatinga,8.598653053234708,1: ≤50 km,Caatinga,sim,sim,alta
+P191,E,-56.484313,-15.000203,2021,1,1,Amazônia,37.895494327374806,1: ≤50 km,Amazônia,sim,sim,alta
+P192,P,-56.539021,-15.779582,2019,1,1,Pantanal,25.878055046954696,1: ≤50 km,Pantanal,sim,sim,baixa
+P193,P,-45.078494,-15.254606,2017,1,1,Caatinga,58.52547682395228,2: 50–150 km,Caatinga,sim,sim,baixa
+P194,P,-47.225827,-14.474958,2021,1,1,Caatinga,270.27650299386414,3: >150 km (core),core (>150 km),sim,sim,baixa
+P195,E,-48.873247,-17.766835,2021,1,1,Mata Atlântica,13.604738407128053,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P196,E,-48.972421,-8.821771,2017,1,1,Amazônia,18.538406428014,1: ≤50 km,Amazônia,sim,sim,media
+P197,N,-50.411792,-15.648607,2021,2,0,Mata Atlântica,278.0801300177061,3: >150 km (core),core (>150 km),sim,sim,media
+P198,E,-43.117651,-6.88087,2020,2,0,Caatinga,31.694833568010093,1: ≤50 km,Caatinga,não,não,media
+P199,E,-52.345146,-18.048726,2020,1,1,Mata Atlântica,149.35579389723227,2: 50–150 km,Mata Atlântica,talvez,talvez,baixa
+P200,P,-48.324017,-13.221809,2017,1,1,Amazônia,309.37776775950346,3: >150 km (core),core (>150 km),sim,sim,media
+P201,E,-52.73753,-14.829883,2018,1,1,Amazônia,134.70730268358653,2: 50–150 km,Amazônia,sim,sim,baixa
+P202,E,-48.268771,-7.338203,2018,2,0,Amazônia,1.5495776693596508,1: ≤50 km,Amazônia,sim,sim,alta
+P203,E,-47.717924,-11.656584,2018,2,0,Amazônia,288.0608910314352,3: >150 km (core),core (>150 km),sim,sim,alta
+P204,N,-45.28304,-19.634432,2017,2,0,Mata Atlântica,23.55096104950351,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P205,E,-43.997012,-18.943448,2021,1,1,Mata Atlântica,29.76907730730954,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P206,P,-48.094677,-11.305972,2020,2,0,Amazônia,238.54458609272393,3: >150 km (core),core (>150 km),sim,sim,alta
+P207,P,-43.749886,-18.454585,2020,2,0,Mata Atlântica,23.2110804190602,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P208,P,-48.737961,-15.944512,2017,2,0,Mata Atlântica,211.77881077449553,3: >150 km (core),core (>150 km),sim,sim,alta
+P209,E,-52.416293,-16.978833,2020,1,1,Mata Atlântica,232.3298829737698,3: >150 km (core),core (>150 km),sim,sim,media
+P210,N,-51.140236,-20.144585,2021,2,0,Mata Atlântica,11.244463313458969,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P211,P,-42.995301,-5.007883,2021,2,0,Caatinga,151.28311755900378,3: >150 km (core),core (>150 km),sim,não,alta
+P212,E,-52.700879,-15.635133,2020,1,1,Amazônia,222.2109132085802,3: >150 km (core),core (>150 km),sim,sim,alta
+P213,E,-47.281073,-18.039294,2021,1,1,Mata Atlântica,114.08426829051231,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P214,N,-48.694303,-18.592566,2020,2,0,Mata Atlântica,6.249336537750333,1: ≤50 km,Mata Atlântica,sim,não,baixa
+P215,E,-45.446085,-17.40679,2018,1,1,Caatinga,154.62056420439612,3: >150 km (core),core (>150 km),sim,sim,baixa
+P216,E,-46.681717,-19.937883,2018,1,1,Mata Atlântica,75.30467180698105,2: 50–150 km,Mata Atlântica,sim,sim,media
+P217,E,-48.616419,-10.119656,2021,1,1,Amazônia,99.625015315319,2: 50–150 km,Amazônia,sim,sim,baixa
+P218,E,-50.353312,-13.864553,2020,1,1,Amazônia,177.42940308473183,3: >150 km (core),core (>150 km),sim,sim,media
+P219,E,-48.113003,-17.522134,2018,1,1,Mata Atlântica,77.08339192988353,2: 50–150 km,Mata Atlântica,sim,sim,media
+P220,E,-48.139144,-15.082938,2017,2,0,Mata Atlântica,317.38068975846704,3: >150 km (core),core (>150 km),talvez,não,media
+P221,E,-42.435561,-16.958351,2021,1,1,Mata Atlântica,8.017286862347753,1: ≤50 km,Mata Atlântica,sim,sim,media
+P222,N,-45.465488,-4.628974,2021,1,1,Amazônia,9.26956893647397,1: ≤50 km,Amazônia,sim,sim,alta
+P223,E,-47.433607,-9.030898,2017,1,1,Amazônia,126.91087062732699,2: 50–150 km,Amazônia,sim,sim,alta
+P224,N,-52.232497,-15.104498,2017,2,0,Amazônia,184.71357669537295,3: >150 km (core),core (>150 km),sim,sim,alta
+P225,E,-47.390219,-10.878014,2018,2,0,Amazônia,229.3078225161568,3: >150 km (core),core (>150 km),sim,talvez,alta
+P226,E,-46.827783,-11.561183,2018,1,1,Caatinga,212.78909611651798,3: >150 km (core),core (>150 km),sim,sim,baixa
+P227,E,-47.873961,-7.405307,2020,2,0,Amazônia,45.60450550302652,1: ≤50 km,Amazônia,não,não,media
+P228,E,-51.441531,-15.757214,2018,2,0,Amazônia,273.6574097265815,3: >150 km (core),core (>150 km),não,não,media
+P229,N,-44.542739,-18.811935,2020,2,0,Mata Atlântica,36.32646505042135,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P230,E,-55.818662,-14.296284,2018,1,1,Amazônia,58.67679315861402,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P231,E,-46.295801,-19.51855,2017,2,0,Mata Atlântica,108.46044638974917,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P232,E,-42.082523,-3.599504,2018,1,1,Caatinga,53.206460709589635,2: 50–150 km,Caatinga,sim,sim,baixa
+P233,E,-42.430171,-16.868879,2017,2,0,Mata Atlântica,4.64990066619856,1: ≤50 km,Mata Atlântica,não,não,baixa
+P234,E,-56.202422,-15.507123,2017,1,1,Pantanal,35.8369927069291,1: ≤50 km,Pantanal,sim,sim,media
+P235,E,-53.725767,-20.915879,2019,1,1,Mata Atlântica,97.99128308692512,2: 50–150 km,Mata Atlântica,sim,sim,media
+P236,P,-55.649419,-15.224962,2018,1,1,Pantanal,64.5204791135032,2: 50–150 km,Pantanal,sim,sim,alta
+P237,N,-47.049308,-15.133064,2021,1,1,Caatinga,232.32030234502514,3: >150 km (core),core (>150 km),sim,sim,baixa
+P238,N,-48.290061,-11.110319,2019,2,0,Amazônia,212.7430258047396,3: >150 km (core),core (>150 km),sim,sim,media
+P239,E,-53.519064,-16.409121,2018,1,1,Pantanal,151.92497727232592,3: >150 km (core),core (>150 km),sim,sim,alta
+P240,E,-45.353648,-8.547695,2017,1,1,Caatinga,123.5120029966362,2: 50–150 km,Caatinga,sim,sim,baixa
+P241,E,-49.065397,-14.205733,2021,1,1,Amazônia,293.831976677217,3: >150 km (core),core (>150 km),sim,sim,media
+P242,E,-54.819915,-15.038472,2018,1,1,Pantanal,136.13380814932782,2: 50–150 km,Pantanal,sim,sim,alta
+P243,E,-49.336778,-12.198538,2021,1,1,Amazônia,184.1588359884821,3: >150 km (core),core (>150 km),sim,sim,baixa
+P244,E,-48.429659,-13.513941,2019,2,0,Amazônia,309.8330671370963,3: >150 km (core),core (>150 km),sim,sim,media
+P245,N,-53.861323,-20.825059,2018,2,0,Mata Atlântica,98.98083552988341,2: 50–150 km,Mata Atlântica,sim,sim,media
+P246,N,-51.135924,-18.383977,2017,2,0,Mata Atlântica,28.668991989272897,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P247,N,-51.394369,-19.212134,2020,2,0,Mata Atlântica,39.56288709356873,1: ≤50 km,Mata Atlântica,sim,sim,media
+P248,E,-49.703291,-8.961369,2021,1,1,Amazônia,24.57974049627648,1: ≤50 km,Amazônia,sim,sim,baixa
+P249,E,-52.263489,-15.101264,2018,1,1,Amazônia,182.73367847166278,3: >150 km (core),core (>150 km),sim,sim,alta
+P250,N,-53.834373,-19.114847,2021,2,0,Pantanal,124.80743288393568,2: 50–150 km,Pantanal,sim,sim,alta
+P251,E,-46.070504,-15.831325,2020,1,1,Caatinga,108.0382824356243,2: 50–150 km,Caatinga,sim,sim,alta
+P252,E,-46.806224,-16.88936,2018,1,1,Caatinga,207.76341698032508,3: >150 km (core),core (>150 km),sim,sim,alta
+P253,E,-54.453941,-17.051327,2017,1,1,Pantanal,49.63189703959029,1: ≤50 km,Pantanal,sim,sim,alta
+P254,E,-48.447176,-8.578956,2020,1,1,Amazônia,10.593498984440489,1: ≤50 km,Amazônia,sim,sim,alta
+P255,N,-49.962814,-12.97064,2018,1,1,Amazônia,134.00452735667983,2: 50–150 km,Amazônia,sim,sim,media
+P256,N,-57.333491,-21.867464,2021,2,0,Pantanal,13.243762704599755,1: ≤50 km,Pantanal,sim,sim,media
+P257,E,-48.302188,-15.76988,2018,1,1,Mata Atlântica,239.38079781565733,3: >150 km (core),core (>150 km),sim,sim,media
+P258,P,-44.124214,-12.604935,2021,1,1,Caatinga,6.734020294694519,1: ≤50 km,Caatinga,sim,sim,baixa
+P259,E,-55.492573,-15.307697,2019,1,1,Pantanal,64.98429428718522,2: 50–150 km,Pantanal,sim,sim,alta
+P260,P,-43.07049,-4.36972,2020,1,1,Amazônia,134.76522304619712,2: 50–150 km,Amazônia,sim,sim,alta
+P261,P,-47.043649,-15.184538,2020,1,1,Caatinga,229.44415413306652,3: >150 km (core),core (>150 km),sim,sim,media
+P262,E,-56.31561,-15.099647,2021,3,0,Amazônia,58.449750855413555,2: 50–150 km,Amazônia,sim,sim,media
+P263,E,-52.852335,-16.612859,2020,1,1,Pantanal,221.87095291460514,3: >150 km (core),core (>150 km),sim,sim,alta
+P264,E,-56.815522,-15.7432,2019,1,1,Pantanal,38.28845541576085,1: ≤50 km,Pantanal,sim,sim,alta
+P265,E,-45.491629,-17.16155,2020,1,1,Caatinga,132.31448301146037,2: 50–150 km,Caatinga,sim,sim,baixa
+P266,E,-47.018855,-12.53298,2019,2,0,Caatinga,231.21954459305422,3: >150 km (core),core (>150 km),sim,sim,alta
+P267,P,-46.929113,-15.383155,2017,2,0,Caatinga,209.97853912352113,3: >150 km (core),core (>150 km),sim,sim,baixa
+P268,E,-42.668673,-15.7114,2020,3,0,Caatinga,19.858097820750427,1: ≤50 km,Caatinga,sim,sim,media
+P269,P,-42.424511,-16.018623,2021,1,1,Mata Atlântica,7.749476974276499,1: ≤50 km,Mata Atlântica,sim,talvez,baixa
+P270,P,-53.162254,-16.94299,2021,1,1,Pantanal,187.3874424925323,3: >150 km (core),core (>150 km),sim,sim,media
+P271,E,-44.258691,-19.087358,2019,1,1,Mata Atlântica,8.19239709318815,1: ≤50 km,Mata Atlântica,talvez,talvez,baixa
+P272,E,-43.633464,-6.627007,2018,2,0,Caatinga,74.38599573998887,2: 50–150 km,Caatinga,sim,sim,alta
+P273,E,-47.768319,-9.41924,2017,1,1,Amazônia,97.74635400115217,2: 50–150 km,Amazônia,sim,sim,baixa
+P274,E,-47.856714,-8.747121,2019,1,1,Amazônia,74.47957248530813,2: 50–150 km,Amazônia,sim,sim,alta
+P275,N,-49.547253,-12.435693,2017,2,0,Amazônia,161.90950524404502,3: >150 km (core),core (>150 km),sim,sim,baixa
+P276,E,-49.448079,-14.003882,2019,1,1,Amazônia,248.61212864612753,3: >150 km (core),core (>150 km),sim,sim,alta
+P277,E,-47.673996,-6.627546,2018,2,0,Amazônia,30.270091772779015,1: ≤50 km,Amazônia,sim,sim,baixa
+P278,P,-47.550837,-15.40741,2019,2,0,Caatinga,273.188261325601,3: >150 km (core),core (>150 km),sim,sim,alta
+P279,E,-50.890414,-16.639808,2021,1,1,Mata Atlântica,187.34737200248946,3: >150 km (core),core (>150 km),sim,sim,media
+P280,N,-55.002363,-19.289479,2020,2,0,Pantanal,14.76786293820336,1: ≤50 km,Pantanal,sim,sim,alta
+P281,N,-53.506668,-20.345628,2018,1,1,Mata Atlântica,163.5370658074495,3: >150 km (core),core (>150 km),sim,sim,media
+P282,E,-48.958138,-14.997778,2021,1,1,Mata Atlântica,313.9737458492242,3: >150 km (core),core (>150 km),sim,sim,media
+P283,P,-45.772443,-17.946318,2017,1,1,Mata Atlântica,194.36678369300392,3: >150 km (core),core (>150 km),sim,sim,media
+P284,E,-45.149102,-15.64699,2020,1,1,Caatinga,38.35422323206629,1: ≤50 km,Caatinga,sim,sim,baixa
+P285,E,-55.457808,-14.647704,2017,2,0,Amazônia,110.91929396258092,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P286,E,-48.474934,-10.292672,2020,1,1,Amazônia,120.17312115655281,2: 50–150 km,Amazônia,sim,sim,alta
+P287,E,-55.52087,-15.327639,2018,1,1,Pantanal,61.3796143166618,2: 50–150 km,Pantanal,sim,sim,alta
+P288,E,-51.987257,-19.00624,2017,1,1,Mata Atlântica,104.5198113531666,2: 50–150 km,Mata Atlântica,sim,sim,media
+P289,E,-48.182533,-7.775323,2018,1,1,Amazônia,37.80170368027101,1: ≤50 km,Amazônia,sim,sim,alta
+P290,N,-47.75215,-5.682428,2019,2,0,Amazônia,18.351015416498,1: ≤50 km,Amazônia,sim,sim,alta
+P291,E,-53.11644,-15.345156,2020,1,1,Amazônia,185.83154206999149,3: >150 km (core),core (>150 km),sim,sim,alta
+P292,E,-47.27757,-7.854015,2017,1,1,Amazônia,124.82484274055061,2: 50–150 km,Amazônia,sim,sim,alta
+P293,P,-56.118879,-14.536403,2019,2,0,Amazônia,44.29016717501782,1: ≤50 km,Amazônia,não,não,baixa
+P294,E,-48.619922,-13.200788,2019,2,0,Amazônia,278.1325210228675,3: >150 km (core),core (>150 km),sim,sim,baixa
+P295,E,-46.044093,-15.874444,2020,2,0,Caatinga,104.50099807620566,2: 50–150 km,Caatinga,talvez,talvez,baixa
+P296,E,-47.970979,-7.207498,2020,2,0,Amazônia,31.749529102049106,1: ≤50 km,Amazônia,sim,sim,baixa
+P297,P,-52.531636,-16.501019,2020,2,0,Pantanal,257.20415923775124,3: >150 km (core),core (>150 km),não,não,baixa
+P298,E,-46.23759,-15.766107,2018,1,1,Caatinga,126.99158194379775,2: 50–150 km,Caatinga,sim,sim,baixa
+P299,E,-48.794016,-15.429239,2020,1,1,Mata Atlântica,267.52772566137486,3: >150 km (core),core (>150 km),sim,sim,alta
+P300,N,-48.334258,-14.18606,2021,3,0,Amazônia,354.7041635610629,3: >150 km (core),core (>150 km),sim,sim,media
+P301,N,-49.006647,-9.859594,2018,1,1,Amazônia,80.22632584146058,2: 50–150 km,Amazônia,sim,sim,baixa
+P302,N,-49.848279,-15.230621,2018,2,0,Mata Atlântica,298.57840950838056,3: >150 km (core),core (>150 km),sim,sim,alta
+P303,N,-55.667475,-21.361623,2018,2,0,Mata Atlântica,74.60473574380379,2: 50–150 km,Mata Atlântica,sim,sim,media
+P304,N,-47.604736,-18.583942,2020,2,0,Mata Atlântica,63.17917481826187,2: 50–150 km,Mata Atlântica,sim,sim,media
+P305,E,-48.371987,-9.213077,2018,1,1,Amazônia,28.319396799672475,1: ≤50 km,Amazônia,sim,sim,alta
+P306,E,-56.134779,-14.926631,2018,1,1,Amazônia,68.42720194224574,2: 50–150 km,Amazônia,sim,sim,baixa
+P307,E,-47.702563,-7.891745,2019,1,1,Amazônia,87.69237697942543,2: 50–150 km,Amazônia,sim,sim,alta
+P308,E,-53.416656,-19.174135,2018,1,1,Pantanal,169.01626755019714,3: >150 km (core),core (>150 km),sim,sim,alta
+P309,E,-48.249906,-11.45635,2018,1,1,Amazônia,251.18862127807154,3: >150 km (core),core (>150 km),sim,sim,alta
+P310,N,-49.886547,-7.994422,2021,1,1,Amazônia,10.789977802973736,1: ≤50 km,Amazônia,sim,sim,alta
+P311,E,-43.26749,-3.330549,2020,1,1,Amazônia,69.40566312734754,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P312,E,-47.91708,-8.370098,2021,2,0,Amazônia,68.30314790871974,2: 50–150 km,Amazônia,não,não,media
+P313,E,-55.353245,-15.214452,2020,1,1,Pantanal,82.52145064049101,2: 50–150 km,Pantanal,sim,sim,alta
+P314,P,-47.72008,-12.393921,2021,2,0,Caatinga,303.9852716833991,3: >150 km (core),core (>150 km),não,não,media
+P315,E,-47.054698,-11.727731,2021,2,0,Caatinga,232.93385735399886,3: >150 km (core),core (>150 km),não,não,media
+P316,E,-48.263381,-7.676958,2017,1,1,Amazônia,23.74289112986472,1: ≤50 km,Amazônia,sim,sim,media
+P317,E,-55.765571,-15.959065,2020,3,0,Pantanal,0.43315103574860775,1: ≤50 km,Pantanal,sim,talvez,media
+P318,E,-53.816856,-16.486197,2018,1,1,Pantanal,119.97465403856658,2: 50–150 km,Pantanal,sim,sim,alta
+P319,E,-43.848521,-18.613048,2018,3,0,Mata Atlântica,20.88518928746282,1: ≤50 km,Mata Atlântica,sim,não,alta
+P320,N,-55.171875,-22.168759,2017,2,0,Mata Atlântica,16.97860073616265,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P321,E,-55.645646,-15.896812,2018,2,0,Pantanal,8.65079467337153,1: ≤50 km,Pantanal,não,não,media
+P322,E,-43.607593,-17.370678,2019,1,1,Caatinga,73.25857619881953,2: 50–150 km,Caatinga,sim,sim,alta
+P323,P,-43.739375,-19.303762,2019,1,1,Mata Atlântica,25.54165999253872,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P324,N,-48.105996,-8.134829,2019,2,0,Amazônia,44.74700987924245,1: ≤50 km,Amazônia,sim,sim,alta
+P325,E,-52.710581,-17.898348,2019,2,0,Mata Atlântica,191.4476807541933,3: >150 km (core),core (>150 km),sim,sim,baixa
+P326,E,-52.94046,-20.062659,2017,1,1,Mata Atlântica,137.6139085913936,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P327,E,-49.276142,-13.173839,2020,1,1,Amazônia,210.74555840543104,3: >150 km (core),core (>150 km),sim,sim,baixa
+P328,E,-42.764075,-13.824937,2019,2,0,Caatinga,4.369945793636281,1: ≤50 km,Caatinga,não,não,media
+P329,E,-48.871361,-11.571424,2019,1,1,Amazônia,216.78872748898823,3: >150 km (core),core (>150 km),sim,sim,media
+P330,E,-43.855528,-18.599843,2017,2,0,Mata Atlântica,22.462461412333113,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P331,E,-45.582718,-17.117353,2021,1,1,Caatinga,131.4377756823187,2: 50–150 km,Caatinga,sim,sim,baixa
+P332,E,-46.315474,-15.273471,2017,1,1,Caatinga,155.2719488407611,3: >150 km (core),core (>150 km),sim,sim,alta
+P333,E,-57.203864,-21.614139,2019,1,1,Pantanal,13.221027160429976,1: ≤50 km,Pantanal,sim,sim,alta
+P334,N,-54.153455,-17.253987,2021,2,0,Pantanal,82.05107714137354,2: 50–150 km,Pantanal,sim,sim,alta
+P335,E,-53.100809,-17.889994,2020,2,0,Pantanal,179.79679173452467,3: >150 km (core),core (>150 km),sim,não,alta
+P336,P,-55.326295,-14.862492,2018,1,1,Pantanal,115.92421702817157,2: 50–150 km,Pantanal,sim,sim,alta
+P337,N,-56.617174,-22.206489,2021,2,0,Pantanal,92.62639793584044,2: 50–150 km,Pantanal,sim,sim,media
+P338,P,-55.820818,-15.627048,2021,1,1,Pantanal,16.38787902658044,1: ≤50 km,Pantanal,sim,sim,baixa
+P339,E,-52.429767,-17.991054,2019,1,1,Mata Atlântica,160.22140711787605,3: >150 km (core),core (>150 km),sim,sim,alta
+P340,E,-48.017871,-17.75336,2019,1,1,Mata Atlântica,66.84005384439212,2: 50–150 km,Mata Atlântica,sim,sim,media
+P341,E,-43.141367,-16.347946,2021,1,1,Caatinga,20.147047645529845,1: ≤50 km,Caatinga,sim,sim,alta
+P342,E,-54.70538,-17.876789,2018,1,1,Pantanal,16.2713466371085,1: ≤50 km,Pantanal,sim,sim,alta
+P343,E,-49.83157,-7.632491,2021,1,1,Amazônia,5.664865809285653,1: ≤50 km,Amazônia,sim,sim,media
+P344,E,-41.783653,-15.962299,2017,1,1,Mata Atlântica,0.6408692767651925,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P345,E,-47.17085,-14.968403,2021,1,1,Caatinga,252.04624390138537,3: >150 km (core),core (>150 km),sim,sim,alta
+P346,N,-55.413072,-23.586301,2021,2,0,Mata Atlântica,8.365320388157672,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P347,E,-45.74172,-15.693343,2017,1,1,Caatinga,78.91089724537046,2: 50–150 km,Caatinga,sim,sim,baixa
+P348,E,-49.812975,-8.847372,2017,2,0,Amazônia,7.1839687865695865,1: ≤50 km,Amazônia,sim,sim,alta
+P349,E,-56.38999,-15.910826,2017,1,1,Pantanal,10.744105305952843,1: ≤50 km,Pantanal,sim,sim,baixa
+P350,N,-49.206612,-13.248489,2017,1,1,Amazônia,221.05029733784204,3: >150 km (core),core (>150 km),sim,sim,baixa
+P351,E,-43.145409,-5.4256,2021,2,0,Caatinga,110.94335542799855,2: 50–150 km,Caatinga,sim,sim,media
+P352,E,-48.081472,-18.075137,2018,2,0,Mata Atlântica,35.69798975512854,1: ≤50 km,Mata Atlântica,não,não,media
+P353,E,-46.297149,-6.307925,2019,1,1,Amazônia,100.24651381127964,2: 50–150 km,Amazônia,sim,sim,alta
+P354,E,-48.124052,-7.272446,2017,1,1,Amazônia,14.92495492636903,1: ≤50 km,Amazônia,sim,sim,baixa
+P355,N,-48.86112,-10.440624,2018,2,0,Amazônia,137.13694148197663,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P356,E,-46.586047,-19.576221,2020,2,0,Mata Atlântica,115.89332362323329,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P357,N,-51.306244,-16.584832,2020,2,0,Mata Atlântica,202.6334823144515,3: >150 km (core),core (>150 km),sim,sim,baixa
+P358,P,-46.800295,-16.858099,2021,3,0,Caatinga,205.65951131497505,3: >150 km (core),core (>150 km),sim,sim,alta
+P359,E,-49.117948,-11.105198,2020,1,1,Amazônia,168.97723510206387,3: >150 km (core),core (>150 km),sim,sim,media
+P360,N,-52.20447,-19.355505,2021,2,0,Mata Atlântica,115.72241635035095,2: 50–150 km,Mata Atlântica,sim,sim,media
+P361,E,-49.706255,-12.894373,2018,1,1,Amazônia,155.76860669442803,3: >150 km (core),core (>150 km),sim,sim,alta
+P362,E,-47.951037,-7.060893,2021,1,1,Amazônia,26.652094369259956,1: ≤50 km,Amazônia,sim,sim,alta
+P363,E,-52.850718,-17.659037,2019,2,0,Pantanal,209.4408735552507,3: >150 km (core),core (>150 km),talvez,talvez,media
+P364,E,-43.365317,-17.765757,2020,1,1,Mata Atlântica,27.10280788233015,1: ≤50 km,Mata Atlântica,sim,sim,media
+P365,P,-46.089368,-7.140933,2018,2,0,Amazônia,194.41468528517794,3: >150 km (core),core (>150 km),sim,sim,media
+P366,E,-46.598713,-16.823604,2021,1,1,Caatinga,184.77766941685977,3: >150 km (core),core (>150 km),sim,sim,alta
+P367,E,-46.475015,-16.695324,2020,1,1,Caatinga,166.5959883869848,3: >150 km (core),core (>150 km),sim,sim,media
+P368,E,-52.143295,-15.192353,2019,2,0,Amazônia,197.15868114123202,3: >150 km (core),core (>150 km),não,não,media
+P369,P,-46.694384,-17.848492,2018,2,0,Mata Atlântica,179.63035605470404,3: >150 km (core),core (>150 km),não,não,media
+P370,E,-55.25434,-19.916863,2021,1,1,Pantanal,21.657484164692,1: ≤50 km,Pantanal,sim,sim,alta
+P371,P,-42.402413,-16.165228,2020,2,0,Mata Atlântica,0.1597997898302784,1: ≤50 km,Mata Atlântica,não,não,media
+P372,P,-48.828781,-10.834895,2021,1,1,Amazônia,179.81689029801444,3: >150 km (core),core (>150 km),sim,sim,alta
+P373,E,-51.901827,-16.087345,2019,1,1,Mata Atlântica,278.12799276889893,3: >150 km (core),core (>150 km),sim,sim,alta
+P374,E,-44.417154,-18.637302,2019,2,0,Mata Atlântica,50.621167069649765,2: 50–150 km,Mata Atlântica,não,não,media
+P375,E,-42.141812,-4.2789,2020,1,1,Caatinga,45.997054276795915,1: ≤50 km,Caatinga,sim,sim,baixa
+P376,E,-46.113353,-15.783624,2020,1,1,Caatinga,113.56901267901765,2: 50–150 km,Caatinga,sim,sim,alta
+P377,E,-46.455881,-20.170726,2018,1,1,Mata Atlântica,68.39101646918195,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P378,N,-48.228077,-22.919571,2018,2,0,Mata Atlântica,4.312068927636069,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P379,E,-52.624073,-16.964549,2021,1,1,Pantanal,244.55839504370522,3: >150 km (core),core (>150 km),sim,sim,alta
+P380,N,-49.897866,-17.172599,2019,2,0,Mata Atlântica,109.63555863509292,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P381,E,-47.500172,-17.96114,2017,2,0,Mata Atlântica,94.92522721744217,2: 50–150 km,Mata Atlântica,não,não,alta
+P382,N,-49.594415,-12.859338,2021,2,0,Amazônia,165.90590296466968,3: >150 km (core),core (>150 km),não,não,media
+P383,E,-53.845692,-15.690379,2021,1,1,Pantanal,145.33141232389255,2: 50–150 km,Pantanal,sim,sim,alta
+P384,E,-54.905884,-15.032004,2017,2,0,Pantanal,130.9285352643363,2: 50–150 km,Pantanal,não,não,media
+P385,N,-52.631888,-21.962326,2020,2,0,Mata Atlântica,5.889674292524772,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P386,E,-53.61204,-16.486735,2021,1,1,Pantanal,141.8422057831162,2: 50–150 km,Pantanal,sim,sim,alta
+P387,E,-46.666087,-7.091346,2021,1,1,Amazônia,151.13173248619526,3: >150 km (core),core (>150 km),sim,sim,alta
+P388,E,-46.606798,-14.609167,2020,1,1,Caatinga,204.2343631912822,3: >150 km (core),core (>150 km),sim,sim,media
+P389,P,-55.482871,-15.74293,2018,2,0,Pantanal,30.899433245754803,1: ≤50 km,Pantanal,sim,sim,media
+P390,E,-49.495241,-12.85826,2020,1,1,Amazônia,176.1288406166379,3: >150 km (core),core (>150 km),sim,sim,media
+P391,E,-52.196116,-18.402842,2019,1,1,Mata Atlântica,121.30859323457241,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P392,E,-52.828889,-21.346531,2017,1,1,Mata Atlântica,53.464816636850756,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P393,E,-42.577045,-17.147536,2019,2,0,Mata Atlântica,25.614263880738278,1: ≤50 km,Mata Atlântica,não,não,baixa
+P394,E,-45.467644,-17.00147,2017,1,1,Caatinga,114.8361839175912,2: 50–150 km,Caatinga,sim,sim,media
+P395,E,-55.592556,-15.461039,2018,1,1,Pantanal,45.05974275132484,1: ≤50 km,Pantanal,sim,sim,baixa
+P396,E,-42.397831,-13.645993,2018,1,1,Caatinga,0.929358044047047,1: ≤50 km,Caatinga,sim,sim,alta
+P397,E,-46.966573,-14.935255,2017,1,1,Caatinga,234.55225650275432,3: >150 km (core),core (>150 km),sim,sim,media
+P398,E,-46.763374,-19.468154,2017,1,1,Mata Atlântica,121.79539635872365,2: 50–150 km,Mata Atlântica,sim,sim,media
+P399,N,-49.968743,-18.90491,2021,2,0,Mata Atlântica,1.6172963588616673,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P400,E,-53.669173,-15.859083,2020,2,0,Pantanal,151.72832062282566,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P401,N,-52.657221,-16.549258,2020,2,0,Pantanal,243.41468125822263,3: >150 km (core),core (>150 km),não,não,alta
+P402,E,-45.519657,-16.785874,2021,1,1,Caatinga,95.70601588694764,2: 50–150 km,Caatinga,talvez,talvez,baixa
+P403,E,-48.72233,-9.404687,2019,1,1,Amazônia,22.177022396203668,1: ≤50 km,Amazônia,sim,sim,media
+P404,N,-54.342909,-20.224086,2019,2,0,Pantanal,120.5819190427376,2: 50–150 km,Pantanal,não,não,media
+P405,P,-53.119943,-19.909586,2020,1,1,Mata Atlântica,162.31596172433026,3: >150 km (core),core (>150 km),sim,sim,alta
+P406,E,-54.929869,-15.002898,2019,1,1,Pantanal,131.5972876113926,2: 50–150 km,Pantanal,sim,sim,alta
+P407,E,-54.024367,-17.856307,2018,1,1,Pantanal,83.09168540332287,2: 50–150 km,Pantanal,sim,sim,baixa
+P408,E,-53.448457,-20.145394,2018,1,1,Mata Atlântica,182.97771143366174,3: >150 km (core),core (>150 km),sim,sim,alta
+P409,E,-46.079397,-16.103514,2017,1,1,Caatinga,107.88820997303755,2: 50–150 km,Caatinga,sim,sim,alta
+P410,N,-52.170783,-15.621927,2017,2,0,Amazônia,238.5467816350331,3: >150 km (core),core (>150 km),sim,sim,alta
+P411,P,-46.562331,-13.809307,2020,2,0,Caatinga,199.4616621806016,3: >150 km (core),core (>150 km),sim,sim,media
+P412,E,-43.245661,-18.104242,2017,3,0,Mata Atlântica,8.66324714346418,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P413,E,-46.059454,-16.138818,2017,1,1,Caatinga,106.13586032255567,2: 50–150 km,Caatinga,sim,sim,media
+P414,E,-52.862845,-16.363037,2021,1,1,Pantanal,222.19726765152876,3: >150 km (core),core (>150 km),sim,sim,alta
+P415,E,-44.050103,-18.828374,2019,2,0,Mata Atlântica,32.13341992776172,1: ≤50 km,Mata Atlântica,sim,sim,media
+P416,E,-48.504579,-17.762792,2019,1,1,Mata Atlântica,30.726579079215092,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P417,E,-46.548317,-20.05673,2021,2,0,Mata Atlântica,72.31700063078033,2: 50–150 km,Mata Atlântica,sim,sim,media
+P418,E,-45.375208,-19.16659,2019,1,1,Mata Atlântica,58.80526675474024,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P419,E,-44.976086,-18.767199,2020,2,0,Mata Atlântica,72.21231334812376,2: 50–150 km,Mata Atlântica,talvez,talvez,baixa
+P420,P,-42.103274,-4.49234,2017,2,0,Caatinga,42.088151621219176,1: ≤50 km,Caatinga,sim,não,alta
+P421,E,-47.513378,-9.746676,2019,2,0,Amazônia,136.83809470885961,2: 50–150 km,Amazônia,sim,sim,baixa
+P422,E,-46.790054,-11.620741,2017,1,1,Caatinga,207.1195535939139,3: >150 km (core),core (>150 km),sim,sim,baixa
+P423,P,-58.766124,-15.082669,2020,1,1,Amazônia,0.5076532299864869,1: ≤50 km,Amazônia,sim,sim,alta
+P424,E,-56.091121,-15.420884,2021,2,0,Pantanal,41.11052503686427,1: ≤50 km,Pantanal,sim,sim,baixa
+P425,E,-47.748916,-15.343809,2017,2,0,Caatinga,295.5364348538386,3: >150 km (core),core (>150 km),sim,sim,media
+P426,N,-46.615691,-13.433631,2020,2,0,Caatinga,203.25999992070186,3: >150 km (core),core (>150 km),sim,sim,alta
+P427,N,-45.240191,-18.215274,2021,2,0,Mata Atlântica,133.28823933883092,2: 50–150 km,Mata Atlântica,não,não,media
+P428,N,-48.361208,-19.751662,2021,2,0,Mata Atlântica,77.44019899138213,2: 50–150 km,Mata Atlântica,sim,talvez,alta
+P429,N,-44.561873,-5.335319,2018,2,0,Amazônia,91.60415616500502,2: 50–150 km,Amazônia,sim,sim,alta
+P430,N,-51.989952,-15.917563,2018,2,0,Amazônia,276.40607726292586,3: >150 km (core),core (>150 km),sim,sim,baixa
+P431,E,-46.510858,-17.746084,2018,1,1,Mata Atlântica,201.569835912608,3: >150 km (core),core (>150 km),sim,sim,media
+P432,E,-46.147849,-6.781158,2020,1,1,Amazônia,154.88113952949027,3: >150 km (core),core (>150 km),sim,sim,baixa
+P433,E,-53.265201,-16.015659,2018,1,1,Pantanal,185.9411991934311,3: >150 km (core),core (>150 km),sim,sim,baixa
+P434,E,-52.369131,-16.139357,2019,1,1,Pantanal,277.1790808992506,3: >150 km (core),core (>150 km),sim,sim,alta
+P435,E,-46.953368,-16.74033,2020,1,1,Caatinga,215.4449870450688,3: >150 km (core),core (>150 km),sim,sim,media
+P436,E,-48.300032,-10.431192,2019,2,0,Amazônia,139.27935756119544,2: 50–150 km,Amazônia,sim,sim,media
+P437,N,-56.36331,-20.390634,2017,2,0,Pantanal,2.8223563823305313,1: ≤50 km,Pantanal,sim,sim,alta
+P438,E,-52.30014,-16.774825,2020,3,0,Mata Atlântica,240.68579550382302,3: >150 km (core),core (>150 km),sim,sim,alta
+P439,E,-55.817045,-15.117164,2019,2,0,Pantanal,71.43100358548358,2: 50–150 km,Pantanal,sim,sim,media
+P440,N,-52.205278,-16.115641,2020,2,0,Amazônia,287.7524600510089,3: >150 km (core),core (>150 km),sim,sim,media
+P441,E,-53.599104,-17.271773,2017,1,1,Pantanal,140.76807818894815,2: 50–150 km,Pantanal,sim,sim,baixa
+P442,E,-47.317725,-18.298278,2020,1,1,Mata Atlântica,101.9852936007383,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P443,E,-54.041345,-17.528063,2018,1,1,Pantanal,94.42299483811134,2: 50–150 km,Pantanal,sim,sim,media
+P444,N,-47.621984,-17.462306,2018,2,0,Mata Atlântica,118.0223810295715,2: 50–150 km,Mata Atlântica,talvez,talvez,baixa
+P445,E,-47.043649,-14.664683,2017,1,1,Caatinga,251.65147713746288,3: >150 km (core),core (>150 km),sim,sim,baixa
+P446,E,-48.489756,-16.22856,2021,2,0,Mata Atlântica,185.6148198492602,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P447,E,-48.645524,-11.191436,2019,1,1,Amazônia,218.12586559945743,3: >150 km (core),core (>150 km),sim,talvez,baixa
+P448,E,-44.90979,-18.58502,2019,1,1,Mata Atlântica,79.53617602859842,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P449,N,-53.107277,-22.019729,2020,2,0,Mata Atlântica,8.703518854004967,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P450,E,-46.228427,-16.28192,2017,1,1,Caatinga,126.51824630934816,2: 50–150 km,Caatinga,sim,sim,alta
+P451,E,-46.869286,-6.606256,2020,2,0,Amazônia,119.08723557318638,2: 50–150 km,Amazônia,sim,sim,baixa
+P452,N,-48.619922,-10.648944,2019,2,0,Amazônia,158.14342100744292,3: >150 km (core),core (>150 km),sim,sim,baixa
+P453,E,-44.173801,-6.471778,2019,2,0,Caatinga,111.15538160182055,2: 50–150 km,Caatinga,sim,sim,baixa
+P454,E,-44.77127,-17.857115,2021,2,0,Mata Atlântica,143.6068180782432,2: 50–150 km,Mata Atlântica,sim,sim,media
+P455,E,-56.043959,-15.496882,2017,1,1,Pantanal,31.561397696153982,1: ≤50 km,Pantanal,sim,sim,alta
+P456,P,-51.621014,-16.769435,2019,2,0,Mata Atlântica,197.40455170030756,3: >150 km (core),core (>150 km),não,não,media
+P457,E,-45.646858,-17.330523,2019,3,0,Caatinga,155.77407717573266,3: >150 km (core),core (>150 km),sim,sim,alta
+P458,P,-46.887342,-18.15329,2020,2,0,Mata Atlântica,150.09268211887925,3: >150 km (core),core (>150 km),não,não,media
+P459,N,-54.416481,-17.725063,2019,2,0,Pantanal,50.289918848695066,2: 50–150 km,Pantanal,sim,sim,media
+P460,E,-47.931364,-12.599276,2017,2,0,Caatinga,329.946231042485,3: >150 km (core),core (>150 km),não,não,media
+P461,E,-46.327332,-20.181776,2020,2,0,Mata Atlântica,76.1489540523513,2: 50–150 km,Mata Atlântica,sim,sim,media
+P462,E,-49.272369,-10.463532,2019,1,1,Amazônia,129.4912984675527,2: 50–150 km,Amazônia,sim,sim,alta
+P463,N,-50.603672,-16.377051,2020,1,1,Mata Atlântica,215.42685154968976,3: >150 km (core),core (>150 km),sim,sim,media
+P464,P,-49.25054,-12.808943,2021,2,0,Amazônia,200.35015786743614,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P465,N,-46.821046,-16.601001,2017,2,0,Caatinga,196.97088036929784,3: >150 km (core),core (>150 km),sim,sim,alta
+P466,E,-55.202328,-15.03416,2019,2,0,Pantanal,108.21069515033355,2: 50–150 km,Pantanal,não,não,media
+P467,P,-47.53359,-10.963713,2020,2,0,Amazônia,228.1860868912467,3: >150 km (core),core (>150 km),sim,sim,media
+P468,N,-54.116264,-21.105064,2019,2,0,Mata Atlântica,59.088303208966494,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P469,N,-45.697523,-20.841768,2018,2,0,Mata Atlântica,16.322536571515087,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P470,E,-48.036467,-7.848895,2020,1,1,Amazônia,54.816052661693476,2: 50–150 km,Amazônia,sim,sim,media
+P471,N,-52.306339,-19.531755,2020,2,0,Mata Atlântica,123.15754887453409,2: 50–150 km,Mata Atlântica,não,não,media
+P472,E,-44.475904,-9.25916,2019,1,1,Caatinga,34.31537945599412,1: ≤50 km,Caatinga,sim,sim,media
+P473,N,-44.946442,-19.821461,2019,2,0,Mata Atlântica,7.559551455975045,1: ≤50 km,Mata Atlântica,não,não,media
+P474,E,-48.768414,-13.436596,2021,2,0,Amazônia,272.86615003167896,3: >150 km (core),core (>150 km),sim,sim,baixa
+P475,E,-56.225599,-14.70322,2021,1,1,Amazônia,46.33503679237122,1: ≤50 km,Amazônia,sim,sim,alta
+P476,E,-48.485714,-15.732151,2021,1,1,Mata Atlântica,239.91976424254744,3: >150 km (core),core (>150 km),sim,sim,baixa
+P477,E,-52.880901,-16.896367,2017,2,0,Pantanal,217.3990816678136,3: >150 km (core),core (>150 km),sim,sim,baixa
+P478,N,-47.115604,-19.871048,2020,2,0,Mata Atlântica,73.26463371457791,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P479,E,-42.492424,-16.637922,2021,1,1,Mata Atlântica,15.020667312473218,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P480,E,-45.924707,-16.880467,2021,2,0,Caatinga,130.38811573197313,2: 50–150 km,Caatinga,não,não,alta
+P481,E,-53.962653,-17.660654,2020,1,1,Pantanal,95.81492335541813,2: 50–150 km,Pantanal,sim,sim,alta
+P482,E,-52.587691,-15.775809,2018,1,1,Amazônia,240.00203774407498,3: >150 km (core),core (>150 km),sim,sim,alta
+P483,P,-41.990356,-4.793904,2019,1,1,Caatinga,47.00565782984626,1: ≤50 km,Caatinga,sim,sim,alta
+P484,N,-43.062136,-17.778423,2017,2,0,Mata Atlântica,11.347846687728694,1: ≤50 km,Mata Atlântica,sim,talvez,media
+P485,P,-47.201842,-13.453304,2018,1,1,Caatinga,266.5679403577267,3: >150 km (core),core (>150 km),sim,sim,alta
+P486,E,-42.469517,-5.490817,2019,2,0,Caatinga,100.11233883058776,2: 50–150 km,Caatinga,talvez,não,baixa
+P487,E,-50.593162,-14.289277,2019,2,0,Amazônia,199.12292352583805,3: >150 km (core),core (>150 km),sim,sim,baixa
+P488,E,-45.803973,-16.303479,2020,1,1,Caatinga,83.57351914612266,2: 50–150 km,Caatinga,sim,sim,baixa
+P489,E,-53.907406,-20.097963,2018,1,1,Pantanal,155.06580901616343,3: >150 km (core),core (>150 km),sim,sim,alta
+P490,P,-47.321767,-12.931563,2020,2,0,Caatinga,275.21543241050205,3: >150 km (core),core (>150 km),não,não,media
+P491,P,-55.153819,-14.77814,2020,2,0,Pantanal,133.7769655732137,2: 50–150 km,Pantanal,não,não,media
+P492,E,-56.627684,-15.648607,2019,2,0,Pantanal,42.828498924993575,1: ≤50 km,Pantanal,não,não,media
+P493,P,-53.006486,-14.817217,2018,1,1,Amazônia,127.91742036225891,2: 50–150 km,Amazônia,sim,sim,alta
+P494,N,-50.737341,-18.916229,2017,2,0,Mata Atlântica,0.40175759615151574,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P495,E,-44.846459,-20.209264,2019,1,1,Mata Atlântica,13.032865890566933,1: ≤50 km,Mata Atlântica,sim,sim,media
+P496,N,-44.405297,-19.754088,2018,2,0,Mata Atlântica,2.9956670551780546,1: ≤50 km,Mata Atlântica,sim,sim,media
+P497,N,-48.459843,-18.117178,2018,1,1,Mata Atlântica,11.036600632448366,1: ≤50 km,Mata Atlântica,sim,sim,media
+P498,E,-44.385084,-18.96932,2021,1,1,Mata Atlântica,13.921864127392341,1: ≤50 km,Mata Atlântica,sim,sim,media
+P499,E,-49.458859,-8.606175,2021,2,0,Amazônia,4.021082618933623,1: ≤50 km,Amazônia,não,não,media
+P500,P,-52.658029,-14.622641,2020,2,0,Amazônia,116.21006363212888,2: 50–150 km,Amazônia,não,não,alta
+P501,P,-47.998468,-9.810277,2017,2,0,Amazônia,96.50906123694983,2: 50–150 km,Amazônia,sim,sim,alta
+P502,E,-48.383306,-11.405685,2020,1,1,Amazônia,243.5207306226418,3: >150 km (core),core (>150 km),sim,sim,media
+P503,E,-51.771392,-18.845083,2021,1,1,Mata Atlântica,77.01935694113166,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P504,N,-54.183908,-17.590046,2017,2,0,Pantanal,78.63876404377554,2: 50–150 km,Pantanal,sim,sim,media
+P505,E,-51.930124,-15.914598,2021,1,1,Amazônia,278.9563537060876,3: >150 km (core),core (>150 km),sim,sim,baixa
+P506,N,-52.372634,-20.630754,2018,2,0,Mata Atlântica,61.434146099438216,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P507,E,-55.404179,-14.829074,2021,2,0,Pantanal,115.2905403694073,2: 50–150 km,Pantanal,não,não,media
+P508,N,-47.925165,-18.356219,2017,2,0,Mata Atlântica,42.2941884564712,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P509,E,-45.09116,-18.146283,2021,1,1,Mata Atlântica,129.4636493100325,2: 50–150 km,Mata Atlântica,sim,talvez,baixa
+P510,E,-46.622159,-6.619461,2019,2,0,Amazônia,126.00505091577392,2: 50–150 km,Amazônia,não,não,alta
+P511,E,-57.436168,-15.98332,2020,1,1,Pantanal,14.40092621505211,1: ≤50 km,Pantanal,sim,sim,alta
+P512,E,-51.128378,-16.174391,2017,1,1,Mata Atlântica,242.00574997841102,3: >150 km (core),core (>150 km),sim,sim,alta
+P513,E,-49.729701,-12.450246,2021,1,1,Amazônia,142.24452115139508,2: 50–150 km,Amazônia,sim,sim,alta
+P514,E,-48.185228,-13.145811,2020,1,1,Amazônia,321.53584413719557,3: >150 km (core),core (>150 km),sim,sim,media
+P515,N,-57.711322,-13.298884,2018,2,0,Amazônia,4.683489827004498,1: ≤50 km,Amazônia,talvez,talvez,media
+P516,E,-42.476524,-16.382711,2018,1,1,Mata Atlântica,4.054157557821027,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P517,E,-47.432799,-5.692669,2017,2,0,Amazônia,40.07711777653133,1: ≤50 km,Amazônia,sim,sim,media
+P518,N,-52.331941,-18.858018,2020,2,0,Mata Atlântica,134.85613735725786,2: 50–150 km,Mata Atlântica,sim,sim,media
+P519,N,-50.11939,-19.535528,2018,2,0,Mata Atlântica,22.02997601433324,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P520,E,-52.261064,-18.421707,2019,1,1,Mata Atlântica,127.59960108803456,2: 50–150 km,Mata Atlântica,sim,sim,media
+P521,P,-56.375707,-14.467682,2019,1,1,Amazônia,16.354585789059723,1: ≤50 km,Amazônia,sim,sim,media
+P522,E,-46.697348,-12.396616,2021,1,1,Caatinga,193.95844217912142,3: >150 km (core),core (>150 km),sim,sim,baixa
+P523,E,-54.047813,-19.629581,2018,1,1,Pantanal,121.60028728350562,2: 50–150 km,Pantanal,sim,sim,alta
+P524,E,-44.14227,-8.739036,2019,1,1,Caatinga,26.567855899932514,1: ≤50 km,Caatinga,sim,sim,alta
+P525,P,-48.962989,-15.648877,2020,2,0,Mata Atlântica,241.95873131401623,3: >150 km (core),core (>150 km),sim,sim,media
+P526,N,-46.855002,-19.60883,2018,2,0,Mata Atlântica,104.51480202184034,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P527,E,-54.851176,-19.123201,2021,1,1,Pantanal,23.512296587755305,1: ≤50 km,Pantanal,sim,sim,alta
+P528,E,-43.970063,-8.783502,2019,2,0,Caatinga,12.926612792415074,1: ≤50 km,Caatinga,não,não,media
+P529,E,-49.114714,-15.814347,2017,2,0,Mata Atlântica,223.4695086798503,3: >150 km (core),core (>150 km),talvez,talvez,media
+P530,E,-42.397292,-16.665949,2021,1,1,Mata Atlântica,5.898181093443362,1: ≤50 km,Mata Atlântica,sim,sim,media
+P531,P,-47.486428,-12.754774,2021,1,1,Caatinga,286.4055790392266,3: >150 km (core),core (>150 km),sim,sim,media
+P532,E,-46.319247,-14.730978,2018,1,1,Caatinga,175.22847194630137,3: >150 km (core),core (>150 km),sim,sim,alta
+P533,E,-46.362366,-15.48179,2021,2,0,Caatinga,149.2471863456044,2: 50–150 km,Caatinga,talvez,talvez,baixa
+P534,E,-55.836987,-15.165943,2020,1,1,Pantanal,65.84520243493475,2: 50–150 km,Pantanal,sim,sim,alta
+P535,E,-56.572708,-15.300151,2020,2,0,Amazônia,46.71488520726565,1: ≤50 km,Amazônia,sim,sim,media
+P536,N,-54.533712,-16.922778,2019,2,0,Pantanal,42.20203457256066,1: ≤50 km,Pantanal,sim,sim,alta
+P537,P,-53.803381,-20.752296,2017,1,1,Mata Atlântica,108.9987598867227,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P538,E,-55.512785,-15.143574,2018,1,1,Pantanal,78.98040552687236,2: 50–150 km,Pantanal,sim,sim,baixa
+P539,N,-44.092952,-4.572919,2017,2,0,Amazônia,77.22319741906227,2: 50–150 km,Amazônia,sim,sim,baixa
+P540,N,-48.396511,-22.775661,2017,2,0,Mata Atlântica,2.469469697960355,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P541,E,-42.996918,-3.375554,2019,2,0,Amazônia,98.48029004514535,2: 50–150 km,Amazônia,não,não,media
+P542,E,-47.114795,-13.419079,2019,2,0,Caatinga,257.31921976625,3: >150 km (core),core (>150 km),sim,sim,media
+P543,N,-49.768239,-16.540634,2020,2,0,Mata Atlântica,158.76122763390913,3: >150 km (core),core (>150 km),sim,sim,alta
+P544,E,-44.596638,-18.998964,2017,1,1,Mata Atlântica,24.74601188055916,1: ≤50 km,Mata Atlântica,sim,sim,media
+P545,E,-42.605073,-14.032448,2020,2,0,Caatinga,8.068952943634814,1: ≤50 km,Caatinga,sim,sim,media
+P546,E,-44.708208,-12.275613,2018,1,1,Caatinga,14.37832523124531,1: ≤50 km,Caatinga,sim,sim,media
+P547,N,-56.563545,-21.958284,2020,2,0,Pantanal,88.59974229880223,2: 50–150 km,Pantanal,sim,sim,alta
+P548,E,-49.367231,-8.964333,2018,2,0,Amazônia,34.63847746460568,1: ≤50 km,Amazônia,não,não,media
+P549,E,-47.052542,-14.801316,2019,2,0,Caatinga,250.16523524621496,3: >150 km (core),core (>150 km),não,não,media
+P550,E,-50.539802,-14.781643,2017,1,1,Amazônia,238.82392254661394,3: >150 km (core),core (>150 km),sim,sim,baixa
+P551,P,-46.80299,-19.379221,2021,1,1,Mata Atlântica,130.51054646620307,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P552,E,-49.647505,-12.518697,2017,1,1,Amazônia,151.93449300882597,3: >150 km (core),core (>150 km),sim,sim,alta
+P553,E,-48.369292,-11.416464,2018,1,1,Amazônia,244.8894154749786,3: >150 km (core),core (>150 km),sim,sim,alta
+P554,E,-46.611379,-6.723755,2017,1,1,Amazônia,137.57931200878815,2: 50–150 km,Amazônia,sim,sim,baixa
+P555,E,-48.650645,-10.966678,2018,2,0,Amazônia,193.26531086090205,3: >150 km (core),core (>150 km),não,não,media
+P556,N,-54.565242,-16.803122,2019,2,0,Pantanal,37.985635304807495,1: ≤50 km,Pantanal,sim,sim,alta
+P557,N,-54.80644,-19.871587,2019,2,0,Pantanal,59.79176901204407,2: 50–150 km,Pantanal,sim,sim,alta
+P558,E,-53.016727,-16.193525,2018,1,1,Pantanal,207.77862731405008,3: >150 km (core),core (>150 km),sim,sim,baixa
+P559,E,-52.181024,-18.314717,2021,1,1,Mata Atlântica,122.27436423033686,2: 50–150 km,Mata Atlântica,sim,sim,media
+P560,E,-48.206518,-13.105926,2020,2,0,Amazônia,318.19626238360297,3: >150 km (core),core (>150 km),sim,sim,media
+P561,E,-48.751166,-15.532186,2020,1,1,Mata Atlântica,256.7409175638883,3: >150 km (core),core (>150 km),sim,sim,baixa
+P562,E,-49.675533,-8.016251,2019,2,0,Amazônia,7.888322593383928,1: ≤50 km,Amazônia,sim,sim,media
+P563,P,-48.750358,-9.494968,2019,1,1,Amazônia,32.59525928676096,1: ≤50 km,Amazônia,sim,sim,media
+P564,E,-42.387591,-5.547681,2021,2,0,Caatinga,94.20194265510203,2: 50–150 km,Caatinga,sim,sim,media
+P565,E,-52.306608,-18.053308,2017,1,1,Mata Atlântica,145.4746266442703,2: 50–150 km,Mata Atlântica,sim,sim,media
+P566,E,-53.109972,-16.034254,2019,1,1,Pantanal,201.46332620862978,3: >150 km (core),core (>150 km),sim,sim,alta
+P567,N,-52.025256,-17.219761,2021,1,1,Mata Atlântica,185.51700768015235,3: >150 km (core),core (>150 km),sim,sim,baixa
+P568,E,-57.081783,-21.398005,2020,1,1,Pantanal,18.07737014801823,1: ≤50 km,Pantanal,sim,sim,media
+P569,N,-54.196304,-15.98332,2021,2,0,Pantanal,95.93971504207406,2: 50–150 km,Pantanal,sim,sim,alta
+P570,P,-57.543697,-16.256587,2017,2,0,Pantanal,14.174106051503538,1: ≤50 km,Pantanal,não,não,baixa
+P571,E,-50.559205,-16.676999,2020,2,0,Mata Atlântica,182.5631594717206,3: >150 km (core),core (>150 km),sim,sim,baixa
+P572,E,-47.761582,-12.28801,2018,2,0,Caatinga,307.4022422900422,3: >150 km (core),core (>150 km),sim,sim,baixa
+P573,N,-53.057151,-20.015498,2020,2,0,Mata Atlântica,150.83921963274088,3: >150 km (core),core (>150 km),sim,sim,alta
+P574,E,-49.593876,-9.814858,2018,2,0,Amazônia,64.75092695750084,2: 50–150 km,Amazônia,sim,sim,media
+P575,N,-44.914641,-5.077413,2017,2,0,Amazônia,50.28215845522993,2: 50–150 km,Amazônia,sim,sim,media
+P576,N,-49.051922,-19.512621,2021,2,0,Mata Atlântica,33.70235387620738,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P577,E,-47.661869,-16.684545,2021,1,1,Mata Atlântica,179.41961732069973,3: >150 km (core),core (>150 km),sim,sim,media
+P578,P,-45.442581,-17.320821,2019,2,0,Caatinga,145.86864722538508,2: 50–150 km,Caatinga,talvez,talvez,baixa
+P579,P,-48.014368,-10.054978,2021,1,1,Amazônia,115.48111473878556,2: 50–150 km,Amazônia,sim,sim,baixa
+P580,E,-56.478654,-14.403542,2017,2,0,Amazônia,3.4223002049788067,1: ≤50 km,Amazônia,sim,talvez,baixa
+P581,E,-47.192679,-11.69593,2017,2,0,Caatinga,248.3549043200922,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P582,E,-47.020472,-11.815586,2019,2,0,Caatinga,227.8044784131245,3: >150 km (core),core (>150 km),não,não,baixa
+P583,E,-46.552629,-16.491317,2017,1,1,Caatinga,165.97762650512576,3: >150 km (core),core (>150 km),sim,sim,alta
+P584,E,-48.507543,-17.96653,2019,1,1,Mata Atlântica,13.448739683334534,1: ≤50 km,Mata Atlântica,sim,talvez,alta
+P585,N,-44.073279,-18.990071,2019,2,0,Mata Atlântica,29.495959359083614,1: ≤50 km,Mata Atlântica,sim,sim,media
+P586,E,-49.167535,-9.065663,2017,1,1,Amazônia,41.615558827452304,1: ≤50 km,Amazônia,sim,sim,baixa
+P587,E,-49.572586,-12.973604,2020,1,1,Amazônia,172.4761248784285,3: >150 km (core),core (>150 km),sim,sim,baixa
+P588,E,-49.969551,-7.876383,2019,1,1,Amazônia,1.905268475251847,1: ≤50 km,Amazônia,sim,sim,baixa
+P589,E,-46.116318,-16.52689,2019,2,0,Caatinga,124.02471433939745,2: 50–150 km,Caatinga,não,não,baixa
+P590,P,-46.83506,-8.091979,2018,1,1,Amazônia,180.2495645915376,3: >150 km (core),core (>150 km),sim,sim,media
+P591,P,-48.064494,-12.123618,2017,2,0,Amazônia,322.86393878883956,3: >150 km (core),core (>150 km),sim,sim,baixa
+P592,E,-46.549126,-12.207161,2018,1,1,Caatinga,175.187098909693,3: >150 km (core),core (>150 km),sim,sim,baixa
+P593,E,-48.865162,-10.718473,2019,1,1,Amazônia,167.55419227529637,3: >150 km (core),core (>150 km),sim,sim,alta
+P594,E,-47.184055,-19.457374,2018,2,0,Mata Atlântica,119.21854338913109,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P595,N,-48.721522,-11.711291,2021,2,0,Amazônia,238.87486589948216,3: >150 km (core),core (>150 km),sim,sim,media
+P596,E,-44.04067,-19.16093,2017,1,1,Mata Atlântica,22.78211351901287,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P597,N,-48.940351,-10.790428,2019,2,0,Amazônia,174.74028887901363,3: >150 km (core),core (>150 km),sim,sim,alta
+P598,E,-53.423933,-18.762887,2018,1,1,Pantanal,157.7121020849831,3: >150 km (core),core (>150 km),sim,sim,alta
+P599,N,-54.099286,-21.232266,2021,2,0,Mata Atlântica,47.60723535903958,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P600,N,-44.436558,-18.312292,2021,1,1,Mata Atlântica,86.5681717104742,2: 50–150 km,Mata Atlântica,sim,sim,media
+P601,E,-55.717062,-14.629379,2021,1,1,Amazônia,88.46207100189294,2: 50–150 km,Amazônia,sim,sim,alta
+P602,E,-48.502692,-10.336061,2021,1,1,Amazônia,124.49697905443756,2: 50–150 km,Amazônia,sim,sim,media
+P603,E,-48.131598,-15.980086,2021,1,1,Mata Atlântica,221.93872269036225,3: >150 km (core),core (>150 km),sim,sim,media
+P604,E,-46.160784,-17.404095,2017,1,1,Caatinga,190.71646345296847,3: >150 km (core),core (>150 km),sim,sim,media
+P605,P,-48.928224,-16.468949,2021,3,0,Mata Atlântica,151.62160990136053,3: >150 km (core),core (>150 km),sim,sim,media
+P606,E,-48.468736,-10.327167,2018,1,1,Amazônia,124.04777051853186,2: 50–150 km,Amazônia,sim,sim,media
+P607,P,-52.638895,-14.805359,2018,2,0,Amazônia,135.64068649020228,2: 50–150 km,Amazônia,não,não,media
+P608,E,-49.178046,-10.371634,2018,3,0,Amazônia,132.549270691824,2: 50–150 km,Amazônia,sim,sim,media
+P609,P,-42.423433,-16.913615,2021,1,1,Mata Atlântica,3.4497498135377,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P610,E,-52.123891,-15.944243,2017,1,1,Amazônia,273.21061759449753,3: >150 km (core),core (>150 km),sim,sim,alta
+P611,E,-49.003952,-9.705713,2018,1,1,Amazônia,64.56931134719774,2: 50–150 km,Amazônia,sim,sim,media
+P612,P,-52.827272,-15.818658,2018,1,1,Pantanal,237.15224420567725,3: >150 km (core),core (>150 km),sim,sim,media
+P613,N,-54.816142,-19.13452,2018,2,0,Pantanal,27.296837183486737,1: ≤50 km,Pantanal,sim,sim,alta
+P614,N,-54.754428,-21.751043,2021,2,0,Mata Atlântica,7.5175895231654595,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P615,E,-46.582004,-17.304652,2020,2,0,Caatinga,213.5711870943982,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P616,N,-53.890697,-19.354697,2017,2,0,Pantanal,127.39165081164337,2: 50–150 km,Pantanal,sim,sim,baixa
+P617,E,-52.105565,-18.087533,2018,1,1,Mata Atlântica,124.89760750347645,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P618,E,-45.551996,-9.396063,2019,2,0,Caatinga,113.97509818921014,2: 50–150 km,Caatinga,sim,não,alta
+P619,E,-43.343488,-16.605583,2018,1,1,Caatinga,13.417436804788787,1: ≤50 km,Caatinga,sim,sim,alta
+P620,E,-44.72896,-18.171346,2018,1,1,Mata Atlântica,109.35792929795781,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P621,E,-45.502409,-17.310311,2019,2,0,Caatinga,147.7610044411421,2: 50–150 km,Caatinga,não,não,baixa
+P622,E,-48.677055,-19.663268,2021,1,1,Mata Atlântica,49.39258416400142,1: ≤50 km,Mata Atlântica,sim,sim,alta
+P623,E,-44.490726,-12.313073,2019,1,1,Caatinga,20.258177974952,1: ≤50 km,Caatinga,sim,sim,media
+P624,E,-47.738945,-17.849839,2020,1,1,Mata Atlântica,79.48303420158,2: 50–150 km,Mata Atlântica,sim,sim,media
+P625,E,-46.086404,-16.137201,2021,1,1,Caatinga,108.98493451397525,2: 50–150 km,Caatinga,sim,sim,baixa
+P626,E,-52.647788,-15.880373,2020,1,1,Amazônia,249.93648313790348,3: >150 km (core),core (>150 km),sim,sim,baixa
+P627,P,-42.647383,-15.370758,2017,1,1,Caatinga,14.31538399370148,1: ≤50 km,Caatinga,sim,sim,media
+P628,N,-43.083156,-5.964319,2020,2,0,Caatinga,53.826428019443306,2: 50–150 km,Caatinga,sim,sim,media
+P629,N,-58.270523,-14.685973,2021,1,1,Amazônia,16.1722630250425,1: ≤50 km,Amazônia,sim,sim,baixa
+P630,E,-48.153966,-14.180131,2019,1,1,Amazônia,370.68556852909813,3: >150 km (core),core (>150 km),sim,sim,baixa
+P631,N,-45.81637,-17.297914,2019,2,0,Caatinga,160.57819159475505,3: >150 km (core),core (>150 km),sim,sim,media
+P632,P,-46.782508,-12.479082,2018,2,0,Caatinga,204.84823198316724,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P633,E,-46.653151,-12.337327,2020,1,1,Caatinga,188.1232831645625,3: >150 km (core),core (>150 km),sim,sim,baixa
+P634,P,-50.325554,-19.445247,2019,3,0,Mata Atlântica,27.709983118650946,1: ≤50 km,Mata Atlântica,não,não,media
+P635,E,-49.90622,-7.854554,2017,2,0,Amazônia,8.45016298244661,1: ≤50 km,Amazônia,talvez,talvez,baixa
+P636,E,-48.390313,-13.312359,2020,2,0,Amazônia,305.676174852023,3: >150 km (core),core (>150 km),sim,sim,baixa
+P637,E,-54.483316,-21.226337,2017,1,1,Mata Atlântica,42.22768906137798,1: ≤50 km,Mata Atlântica,sim,sim,media
+P638,E,-57.086364,-15.91918,2019,1,1,Pantanal,3.832513736143134,1: ≤50 km,Pantanal,sim,sim,baixa
+P639,E,-48.388427,-11.649308,2021,1,1,Amazônia,266.80004381197443,3: >150 km (core),core (>150 km),sim,sim,media
+P640,E,-45.72582,-17.270426,2021,2,0,Caatinga,153.3214629938263,3: >150 km (core),core (>150 km),sim,sim,baixa
+P641,E,-49.001527,-10.461376,2021,1,1,Amazônia,142.8232828550776,2: 50–150 km,Amazônia,sim,sim,alta
+P642,E,-46.938546,-14.781643,2018,1,1,Caatinga,241.09713751612287,3: >150 km (core),core (>150 km),sim,sim,baixa
+P643,E,-44.564568,-18.365921,2017,1,1,Mata Atlântica,83.34119722367336,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P644,E,-44.196169,-18.758036,2019,2,0,Mata Atlântica,39.987954751717325,1: ≤50 km,Mata Atlântica,sim,sim,baixa
+P645,N,-54.445048,-20.811315,2021,2,0,Mata Atlântica,86.57387942159954,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P646,E,-48.210021,-8.142644,2017,1,1,Amazônia,33.25047642437654,1: ≤50 km,Amazônia,sim,sim,baixa
+P647,E,-42.048836,-4.334686,2017,2,0,Caatinga,35.02704261818244,1: ≤50 km,Caatinga,sim,sim,alta
+P648,N,-56.093007,-21.178636,2017,2,0,Pantanal,84.32868689753471,2: 50–150 km,Pantanal,sim,sim,alta
+P649,E,-46.646683,-14.229988,2018,1,1,Caatinga,209.3356101903557,3: >150 km (core),core (>150 km),sim,sim,alta
+P650,E,-52.293673,-15.830247,2018,2,0,Amazônia,254.8337952353749,3: >150 km (core),core (>150 km),sim,sim,media
+P651,E,-54.067486,-15.945051,2020,1,1,Pantanal,109.81344487695598,2: 50–150 km,Pantanal,sim,sim,media
+P652,E,-47.089193,-20.222739,2021,2,0,Mata Atlântica,34.517687699601346,1: ≤50 km,Mata Atlântica,não,não,media
+P653,E,-53.532809,-17.577919,2019,2,0,Pantanal,141.66544086638805,2: 50–150 km,Pantanal,sim,sim,media
+P654,E,-43.36882,-16.595342,2019,1,1,Caatinga,10.520124562297932,1: ≤50 km,Caatinga,sim,sim,baixa
+P655,E,-52.005313,-15.626509,2017,1,1,Amazônia,246.29580142641666,3: >150 km (core),core (>150 km),sim,sim,baixa
+P656,E,-47.939988,-18.953958,2018,3,0,Mata Atlântica,38.554042171373744,1: ≤50 km,Mata Atlântica,sim,não,alta
+P657,N,-46.501156,-15.634594,2021,2,0,Caatinga,157.86996589560178,3: >150 km (core),core (>150 km),sim,sim,media
+P658,P,-47.248734,-12.74642,2019,1,1,Caatinga,261.3010616590274,3: >150 km (core),core (>150 km),sim,sim,media
+P659,E,-52.762593,-15.566411,2020,1,1,Amazônia,213.5266639794009,3: >150 km (core),core (>150 km),sim,sim,alta
+P660,E,-48.243169,-15.634324,2017,3,0,Mata Atlântica,255.4262944344628,3: >150 km (core),core (>150 km),sim,não,alta
+P661,E,-42.709637,-13.623356,2020,1,1,Caatinga,13.601840775159724,1: ≤50 km,Caatinga,sim,sim,media
+P662,E,-51.680572,-16.237992,2021,1,1,Mata Atlântica,252.89136159947088,3: >150 km (core),core (>150 km),sim,sim,media
+P663,E,-41.986313,-4.390202,2019,1,1,Caatinga,27.63004684658291,1: ≤50 km,Caatinga,sim,sim,baixa
+P664,E,-52.045468,-18.102625,2019,1,1,Mata Atlântica,118.54624373188274,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P665,E,-44.477791,-12.295286,2018,1,1,Caatinga,18.081243559341495,1: ≤50 km,Caatinga,sim,sim,baixa
+P666,E,-56.896101,-15.335724,2019,1,1,Amazônia,18.75362715465141,1: ≤50 km,Amazônia,sim,sim,baixa
+P667,N,-49.6343,-14.007385,2020,3,0,Amazônia,234.91612450316353,3: >150 km (core),core (>150 km),sim,não,media
+P668,E,-48.241821,-12.768519,2020,1,1,Amazônia,307.01579796279754,3: >150 km (core),core (>150 km),sim,sim,media
+P669,E,-47.963973,-6.246211,2020,3,0,Amazônia,9.577263718880216,1: ≤50 km,Amazônia,sim,não,alta
+P670,E,-46.332722,-15.236011,2021,1,1,Caatinga,159.03220236924125,3: >150 km (core),core (>150 km),sim,sim,media
+P671,E,-52.051936,-15.826474,2018,2,0,Amazônia,264.44863429548536,3: >150 km (core),core (>150 km),não,não,baixa
+P672,N,-51.070706,-15.544313,2018,2,0,Amazônia,267.9848877265323,3: >150 km (core),core (>150 km),sim,sim,baixa
+P673,E,-48.304075,-18.346518,2017,1,1,Mata Atlântica,2.5782271451799006,1: ≤50 km,Mata Atlântica,sim,sim,media
+P674,E,-49.995423,-7.819251,2017,1,1,Amazônia,3.2644961783344786,1: ≤50 km,Amazônia,sim,sim,baixa
+P675,P,-56.540907,-15.22604,2019,2,0,Amazônia,44.187804006270504,1: ≤50 km,Amazônia,não,não,alta
+P676,E,-56.705838,-16.130194,2019,1,1,Pantanal,10.569507354904067,1: ≤50 km,Pantanal,sim,sim,alta
+P677,N,-44.627091,-18.431408,2020,1,1,Mata Atlântica,78.63224188216876,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P678,E,-52.763132,-14.740141,2018,2,0,Amazônia,124.40550408586667,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P679,E,-45.934409,-20.580358,2019,2,0,Mata Atlântica,40.15373073390519,1: ≤50 km,Mata Atlântica,talvez,talvez,baixa
+P680,E,-48.261495,-7.631952,2021,1,1,Amazônia,20.30723534836229,1: ≤50 km,Amazônia,sim,sim,media
+P681,N,-52.610059,-19.344726,2019,2,0,Mata Atlântica,157.66117132777165,3: >150 km (core),core (>150 km),sim,sim,alta
+P682,E,-55.286679,-15.993021,2017,2,0,Pantanal,27.2311450490383,1: ≤50 km,Pantanal,sim,talvez,alta
+P683,N,-49.025242,-13.995528,2020,3,0,Amazônia,281.9620832534248,3: >150 km (core),core (>150 km),não,não,alta
+P684,E,-49.907029,-14.416748,2021,1,1,Amazônia,254.1420408362461,3: >150 km (core),core (>150 km),sim,sim,alta
+P685,E,-55.763146,-14.639889,2021,1,1,Amazônia,84.15386719289714,2: 50–150 km,Amazônia,sim,sim,alta
+P686,E,-44.149816,-12.409821,2020,1,1,Caatinga,14.541913750773864,1: ≤50 km,Caatinga,sim,sim,baixa
+P687,N,-45.821221,-20.081254,2020,1,1,Mata Atlântica,32.449252912685196,1: ≤50 km,Mata Atlântica,sim,sim,media
+P688,E,-47.773709,-7.047149,2019,2,0,Amazônia,39.987028532253674,1: ≤50 km,Amazônia,não,não,media
+P689,E,-58.326848,-15.005324,2019,2,0,Amazônia,2.189819724127455,1: ≤50 km,Amazônia,talvez,talvez,media
+P690,N,-54.207893,-18.70252,2018,2,0,Pantanal,76.25560170281419,2: 50–150 km,Pantanal,sim,sim,alta
+P691,E,-47.388871,-18.116369,2017,1,1,Mata Atlântica,101.01719125353655,2: 50–150 km,Mata Atlântica,sim,sim,baixa
+P692,E,-45.903956,-6.404674,2019,1,1,Amazônia,120.1411746781655,2: 50–150 km,Amazônia,sim,sim,baixa
+P693,E,-55.024192,-14.977566,2020,1,1,Pantanal,125.95951015043329,2: 50–150 km,Pantanal,sim,sim,alta
+P694,P,-42.518295,-4.554324,2018,2,0,Caatinga,88.49927334935688,2: 50–150 km,Caatinga,talvez,talvez,baixa
+P695,E,-54.34776,-17.036774,2017,2,0,Pantanal,60.91821400943501,2: 50–150 km,Pantanal,não,não,media
+P696,E,-53.363297,-17.290638,2017,1,1,Pantanal,165.9227857052813,3: >150 km (core),core (>150 km),sim,sim,alta
+P697,N,-49.166457,-11.908292,2019,2,0,Amazônia,206.3197644876728,3: >150 km (core),core (>150 km),talvez,não,media
+P698,E,-52.690369,-17.931765,2020,1,1,Mata Atlântica,187.93476876343556,3: >150 km (core),core (>150 km),sim,sim,alta
+P699,N,-42.292998,-4.350047,2020,1,1,Caatinga,61.84790741962566,2: 50–150 km,Caatinga,sim,sim,media
+P700,E,-55.519253,-15.538384,2018,2,0,Pantanal,45.22504597150997,1: ≤50 km,Pantanal,sim,sim,alta
+P701,E,-46.167791,-16.961046,2020,1,1,Caatinga,155.35842305666475,3: >150 km (core),core (>150 km),sim,sim,media
+P702,E,-46.622428,-18.519533,2019,2,0,Mata Atlântica,166.86644026367946,3: >150 km (core),core (>150 km),sim,sim,media
+P703,N,-52.129011,-20.058886,2017,2,0,Mata Atlântica,75.059180579142,2: 50–150 km,Mata Atlântica,sim,sim,alta
+P704,E,-46.756367,-12.322505,2018,2,0,Caatinga,198.99713887447092,3: >150 km (core),core (>150 km),sim,sim,media
+P705,E,-47.879621,-15.420076,2019,2,0,Mata Atlântica,289.3501957353603,3: >150 km (core),core (>150 km),sim,sim,baixa
+P706,E,-56.097858,-14.518347,2017,1,1,Amazônia,45.66175485605543,1: ≤50 km,Amazônia,sim,sim,media
+P707,E,-42.337734,-5.735519,2018,1,1,Caatinga,74.32332582185808,2: 50–150 km,Caatinga,sim,sim,baixa
+P708,N,-46.377997,-6.729684,2018,2,0,Amazônia,141.7733199579228,2: 50–150 km,Amazônia,sim,sim,media
+P709,E,-56.182749,-15.248677,2020,1,1,Pantanal,62.419565195015636,2: 50–150 km,Pantanal,sim,sim,media
+P710,E,-44.724648,-17.964374,2019,3,0,Mata Atlântica,130.79145693583587,2: 50–150 km,Mata Atlântica,sim,não,media
+P711,E,-43.154842,-16.06821,2021,1,1,Caatinga,1.508948829957029,1: ≤50 km,Caatinga,sim,sim,media
+P712,P,-52.24166,-16.395107,2017,1,1,Mata Atlântica,268.5054218043783,3: >150 km (core),core (>150 km),sim,sim,alta
+P713,E,-48.804526,-10.020213,2019,1,1,Amazônia,90.28502844164151,2: 50–150 km,Amazônia,sim,sim,media
+P714,E,-48.674899,-9.562342,2017,1,1,Amazônia,38.07247665505637,1: ≤50 km,Amazônia,sim,sim,media
+P715,E,-44.936201,-17.559324,2021,1,1,Caatinga,156.654020662418,3: >150 km (core),core (>150 km),sim,sim,alta
+P716,N,-49.7677,-14.252086,2017,1,1,Amazônia,246.99303579468494,3: >150 km (core),core (>150 km),sim,sim,alta
+P717,E,-46.37099,-17.960601,2020,2,0,Mata Atlântica,208.74380729688926,3: >150 km (core),core (>150 km),sim,não,baixa
+P718,P,-47.775865,-12.841821,2019,2,0,Caatinga,319.25333885058603,3: >150 km (core),core (>150 km),não,não,media
+P719,N,-51.43641,-18.276719,2019,3,0,Mata Atlântica,55.37044204109441,2: 50–150 km,Mata Atlântica,não,não,alta
+P720,N,-49.255121,-16.036141,2017,2,0,Mata Atlântica,199.63527689304865,3: >150 km (core),core (>150 km),sim,sim,alta
+P721,E,-45.862993,-16.81471,2019,1,1,Caatinga,120.58734844066763,2: 50–150 km,Caatinga,sim,sim,media
+P722,N,-50.297526,-17.000123,2017,3,0,Mata Atlântica,152.0627445569152,3: >150 km (core),core (>150 km),talvez,não,alta
+P723,E,-49.983026,-7.80901,2017,1,1,Amazônia,2.472739834700314,1: ≤50 km,Amazônia,sim,sim,alta
+P724,E,-47.872883,-10.360315,2019,1,1,Amazônia,152.00022433869148,3: >150 km (core),core (>150 km),sim,sim,baixa
+P725,P,-43.00123,-16.588874,2017,2,0,Caatinga,47.360959318731325,1: ≤50 km,Caatinga,sim,sim,baixa
+P726,E,-45.271183,-15.864742,2021,1,1,Caatinga,25.657831415171255,1: ≤50 km,Caatinga,sim,sim,media
+P727,E,-48.63717,-11.977552,2017,1,1,Amazônia,262.1029318996826,3: >150 km (core),core (>150 km),sim,sim,baixa
+P728,P,-47.346291,-15.233586,2017,2,0,Caatinga,257.73439770907635,3: >150 km (core),core (>150 km),sim,talvez,alta
+P729,E,-42.484878,-16.564889,2019,2,0,Mata Atlântica,15.746826623443102,1: ≤50 km,Mata Atlântica,não,não,media
+P730,N,-56.913888,-21.953433,2019,1,1,Pantanal,57.598300117454926,2: 50–150 km,Pantanal,sim,sim,media
+P731,E,-44.260308,-19.288401,2019,3,0,Mata Atlântica,1.3218985368276366,1: ≤50 km,Mata Atlântica,sim,não,media
+P732,E,-48.217836,-18.788219,2021,3,0,Mata Atlântica,4.974471043882098,1: ≤50 km,Mata Atlântica,sim,não,media
+P733,E,-42.676758,-3.732365,2019,1,1,Caatinga,111.61353366062593,2: 50–150 km,Caatinga,sim,sim,media
+P734,E,-46.990019,-15.580964,2021,1,1,Caatinga,210.18004567988208,3: >150 km (core),core (>150 km),sim,sim,alta
+P735,E,-48.168249,-8.867585,2020,1,1,Amazônia,45.258732017286995,1: ≤50 km,Amazônia,sim,sim,media
+P736,E,-47.006189,-20.073169,2021,2,0,Mata Atlântica,51.25343324987462,2: 50–150 km,Mata Atlântica,sim,sim,media
+P737,E,-56.612593,-16.055005,2017,1,1,Pantanal,8.188247409887891,1: ≤50 km,Pantanal,sim,sim,baixa
+P738,E,-55.53138,-14.368239,2018,2,0,Amazônia,81.06677711062467,2: 50–150 km,Amazônia,talvez,talvez,baixa
+P739,E,-45.535826,-7.412314,2021,2,0,Caatinga,177.94581771604328,3: >150 km (core),core (>150 km),talvez,talvez,baixa
+P740,E,-53.691541,-17.465809,2019,2,0,Pantanal,131.04573406891532,2: 50–150 km,Pantanal,não,não,alta
+P741,E,-45.090621,-12.674465,2017,1,1,Caatinga,65.03568802827805,2: 50–150 km,Caatinga,sim,sim,alta
+P742,N,-53.861323,-19.268998,2019,2,0,Pantanal,127.72478095865786,2: 50–150 km,Pantanal,sim,sim,alta
+P743,E,-50.078158,-16.622291,2021,1,1,Mata Atlântica,167.9818925910021,3: >150 km (core),core (>150 km),sim,sim,baixa
+P744,N,-56.351183,-15.347312,2018,2,0,Pantanal,57.87780457237252,2: 50–150 km,Pantanal,sim,sim,alta
+P745,P,-49.41574,-12.912698,2019,1,1,Amazônia,186.17234038405633,3: >150 km (core),core (>150 km),sim,sim,media
+P746,P,-45.758698,-18.071094,2019,1,1,Mata Atlântica,184.35352896909131,3: >150 km (core),core (>150 km),sim,sim,media
+P747,E,-45.142364,-12.83697,2021,2,0,Caatinga,58.29681829545513,2: 50–150 km,Caatinga,sim,sim,media
+P748,E,-54.978108,-14.994813,2020,2,0,Pantanal,128.27659647261703,2: 50–150 km,Pantanal,sim,sim,media
+P749,E,-42.904212,-17.499766,2017,2,0,Mata Atlântica,23.919584409731108,1: ≤50 km,Mata Atlântica,sim,sim,media
+P750,N,-48.30111,-18.337355,2019,1,1,Mata Atlântica,2.630239412903721,1: ≤50 km,Mata Atlântica,sim,sim,baixa

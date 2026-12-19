@@ -1,0 +1,751 @@
+codigo,estrato,lon,lat,categoria,acerto,paisagem,relevo,matriz,ja_foi_convertida,ja_foi_pastagem_plantada,comentario
+P001,N,-45.561428,-18.865025,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"pastagem com alteração de estado, mas sem mudança de classe"
+P002,E,-46.113892,-17.187691,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"area aberta com arvores dispersas possivelmente em processo de regeneração. a duvida é sobre se houve ou não conversão. se houve, deve ter sido parcial"
+P003,E,-54.279309,-15.975774,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sinais de adensamento de lenhosa e redução da intensidade de uso
+P004,E,-46.05649,-15.893039,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"area de pastagem com alta densidade de arboreas. aparentemente o extrato herbaceo é de gramineas plantadas. Não parece haver regeneração, mas manutenção das lenhosas"
+P005,E,-48.96757,-9.84046,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"area com regeneração real, mas ponto localizado na borda da regeneração. esse ponto pode ser considerado um exemplo de regenração esperada no Cerrado. Imagens historicas no GE ilustram bem o caso"
+P006,N,-51.958152,-18.248961,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"area com aparente redução de intensidade de uso, mas sem regeneração"
+P007,E,-43.204159,-17.071808,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,area com aparente regeneração de borda
+P008,E,-49.268326,-11.92554,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"area com aparente regeneração, com adensamento de arboreas. outro bom exemplo de regeneração"
+P009,P,-45.605625,-17.492489,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,"a area possivelmente nunca foi pastagem plantada, mas é area manejada"
+P010,E,-42.644688,-14.162884,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,area de pastagem com regeneração. Bom exemplo de regeneração
+P011,N,-48.629355,-9.3392,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"area de pastagem consolidada antiga, sem sinal de regeneração"
+P012,E,-44.654849,-15.645912,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P013,E,-42.170108,-4.800103,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,talvez,talvez,"duvida se a area foi convertida para pastagem, na borda de area convertida para pastagem"
+P014,N,-50.090285,-19.391887,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P015,E,-47.180821,-8.985623,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,não,sem sinal que a área foi pastagem
+P016,E,-42.016227,-15.586893,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,borda de regeneração em área com recuperação de arboreas e conversão antiga
+P017,E,-47.19753,-14.28227,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sinais de regeneração por adensamento de arvores
+P018,E,-52.02849,-15.959065,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"sinais de regeneração, mas dúvida se a área foi realmente convertida a pastagem"
+P019,N,-49.732396,-7.817903,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,não,sem sinal que a área foi pastagem
+P020,E,-45.927671,-16.032098,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,não,sem sinal que a área foi convertida
+P021,E,-48.343421,-8.882407,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,area com adensamento de arboreas
+P022,E,-49.134657,-12.549959,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"área com sinais de recuperação, mas com duvidas se a area chegou a ser convertida"
+P023,E,-46.290142,-17.093368,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"área com sinais de recuperação, mas com duvidas se a area foi pastagem"
+P024,N,-47.189984,-11.884307,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área que possivelmente nunca foi convertida mas apresenta sinais de degradação (solo arenoso)
+P025,E,-50.072498,-12.913237,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,estagio inicial de regeneração
+P026,E,-48.035928,-12.655331,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área possivelmente nunca foi convertida, mas pode ter uso pecuário"
+P027,N,-46.63752,-6.859311,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,adensamento de arbóreas
+P028,N,-50.027223,-19.57703,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sem sinal de regeneração
+P029,N,-43.179635,-16.681311,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,não,aparentemente mudança de savana para floresta
+P030,P,-52.452135,-15.243826,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área nunca convertida
+P031,E,-44.957221,-15.591205,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"sinal de conversão proximo a 2017, mas pode ser apenas cicatriz de fogo. area possivelmente abandonada apos essa data"
+P032,E,-45.593498,-17.654725,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinais de regeneração. Possivel área de integração lavoura-floresta. Antigo plantio de arvores
+P033,E,-47.036911,-15.188311,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sinais de adensamento de lenhosa e redução da intensidade de uso
+P034,N,-47.450316,-21.633543,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,área de cultivo agricola
+P035,P,-55.044943,-16.294855,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de arbóreas
+P036,E,-54.465799,-17.237817,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,ponto localizado na borda de uma regeneração.
+P037,E,-50.575106,-16.053658,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de arbóreas
+P038,E,-43.194188,-16.380016,2,0,Plains dominated by savanna,plano/chapada,savânica,talvez,não,possivelmente nunca convertida
+P039,E,-55.07297,-15.000203,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de arbóreas
+P040,E,-46.417613,-13.105387,1,1,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"duvida se a area foi convertida para pastagem, na borda de area convertida para pastagem"
+P041,N,-51.063699,-18.12149,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"sem regeneração, atualmente agricultura"
+P042,N,-45.964323,-18.381013,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem regeneração
+P043,E,-51.857091,-17.137565,1,1,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,com regeneração
+P044,E,-46.878179,-14.563892,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,possivelmente área campestre em área úmida
+P045,E,-53.218578,-14.774906,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,com regeneração
+P046,P,-46.259689,-17.461228,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,com regeneração
+P047,E,-47.136894,-6.218722,4,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,talvez,"sem conversão aparente, mas com adensamento de arborea"
+P048,E,-46.99999,-14.056433,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,talvez,adensamento de arboreas evidente. Área de uso pretérita evidente.
+P049,P,-46.717021,-14.786764,4,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,talvez,adensamento de arbora. aparente área de recuperação de degradação
+P050,E,-43.979765,-6.520556,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,area de uso sem regeneração
+P051,E,-53.105121,-16.013772,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,com regeneração
+P052,E,-49.377202,-19.522053,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,com regeneração
+P053,E,-48.442325,-15.385311,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,area natural
+P054,E,-55.023114,-20.389287,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento arboreas
+P055,P,-42.436369,-3.694097,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,não,não,borda de area de pastagem
+P056,E,-47.277839,-12.444586,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,sem sinal de conversão
+P057,E,-53.053378,-16.607469,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,adensamento de árboreas
+P058,E,-49.071865,-11.560913,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de árboreas
+P059,E,-46.071582,-16.085189,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de árboreas
+P060,N,-44.423622,-18.735668,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem regeneração
+P061,E,-46.95229,-15.4923,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"regeneração de árboras, mas não intensa"
+P062,E,-44.94213,-15.831055,4,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"divida se a área está realmente em regeneração continua. A ultima imagem disponivel, da época seca, dava sinal de uso intenso, e não regeneração."
+P063,P,-42.439873,-4.919758,4,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,dúvida se a área está realmente em regeneração. há aumento de lenhosas
+P064,E,-42.503204,-15.190197,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de lenhosas
+P065,P,-42.512367,-16.997428,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,sem sinal de conversão
+P066,N,-48.006822,-5.693747,2,0,Well drained hilly terrain dominated by forest and others,colinoso,florestal/caatinga,sim,sim,sem sinal de regeneração
+P067,E,-49.331927,-9.44565,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de lenhosas
+P068,E,-50.394814,-15.610609,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,adensamento de lenhosas
+P069,N,-52.033071,-20.439952,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,sem regeneração
+P070,E,-47.18675,-17.674937,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"pequena area alterda perto de estrada. Não é uma área real de pastagem, mas uma área perturbada, com regeneração. Pode ser 1 dependendo do critério"
+P071,E,-51.275522,-16.781293,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,talvez,"área de degradação, sem conversão."
+P072,E,-55.741586,-14.661179,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,area em regeneração
+P073,P,-52.672851,-16.021588,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,em regeneração aparentemente inicial
+P074,E,-47.191332,-13.389704,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,em regeneração aparentemente inicial
+P075,P,-47.759157,-10.292133,4,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"área de borda, sem certeza de conversão, com expansão do pequeno fragmento de vegetação nativa"
+P076,E,-46.881413,-20.208456,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,area natural campestre
+P077,E,-47.362461,-14.578714,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"sem sinal de regeneração, área degradada"
+P078,N,-54.156958,-16.322883,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,"sem sinal de conversão, apenas degradação e regeneração"
+P079,E,-47.04284,-11.839301,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinais de regeneração
+P080,E,-47.340093,-7.786372,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área recem desmatada, sem regeneração"
+P081,P,-46.878987,-6.815922,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinais de regeneração
+P082,E,-43.66203,-7.653781,2,0,Plains dominated by decidous woodland caatinga,plano/chapada,florestal/caatinga,não,não,area natural campestre
+P083,E,-47.509874,-14.833386,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,em regeneração aparentemente inicial
+P084,E,-55.32899,-15.857735,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinais de regeneração
+P085,N,-46.816465,-16.997697,4,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"em regeneração, mas sem certeza se é area degradada ou convertida"
+P086,P,-46.130331,-14.957084,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinais de regeneração de lenhosas
+P087,E,-44.085137,-18.737554,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,area sem sinal de conversão
+P088,E,-44.219615,-19.058792,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,sem certeza da conversão. Em caso tenha acontecido a pastagem foi mal formada
+P089,E,-42.474637,-17.037582,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,área de mosaico de uso (pomar) com adensamento de arboreas
+P090,E,-45.029177,-18.373467,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,talvez,sem certeza se a area foi convertida ou apenas queimada
+P091,P,-46.261845,-17.773033,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,em estágio inicial de regeneração
+P092,E,-51.813972,-17.118161,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P093,P,-47.220706,-11.613195,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,sem sinais de conversão
+P094,E,-49.070517,-14.487894,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P095,E,-43.965481,-6.142186,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sem sinais de regeneração.
+P096,E,-48.865971,-8.933341,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P097,E,-49.077524,-10.084083,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração avançada
+P098,E,-52.4392,-18.103164,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P099,P,-44.821935,-9.649927,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em borda
+P100,P,-45.089004,-15.97793,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,fraco sinal de regeneração
+P101,E,-55.024731,-20.186357,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração evidente
+P102,E,-44.677486,-15.275627,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, com conversão branda"
+P103,E,-47.786915,-8.325092,3,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"não é regeneração, é possivelmente agrofloresta"
+P104,E,-57.022764,-21.184565,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em estagio inicial de regeneração
+P105,E,-48.587853,-11.252073,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área possivelmente não convertida
+P106,E,-48.35474,-13.496693,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área com sinais de regeneração
+P107,P,-55.445951,-16.085728,1,1,Floodplains with savanna,baixada,savânica,sim,sim,era uma área em regeneração que foi desmatada em 2024. Se o ano focal for 2018 esse ponto pode ser classificado como 1
+P108,E,-49.668256,-8.382494,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,aparentemente a área não foi convertida
+P109,E,-49.354026,-12.051124,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P110,N,-51.832837,-18.509562,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem regeneração
+P111,N,-54.467146,-17.501922,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem regeneração
+P112,E,-47.557844,-11.976744,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de regeneração
+P113,E,-55.525452,-15.943165,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P114,E,-42.749522,-13.425277,2,0,Hilly terrain dominated by semidecidous and decidous forest,colinoso,florestal/caatinga,não,não,área natural (cerrado rupestre) com historico de fogo
+P115,E,-44.468358,-13.240134,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração até aproximadamente 2023, em 2024 novamente convertida."
+P116,N,-54.602972,-20.013342,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área de borda, com regeneração muito proxima"
+P117,E,-46.896504,-17.408137,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"sem sinal de conversão, apenas degradação e regeneração"
+P118,P,-52.906773,-15.549433,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"sem sinal de conversão, apenas degradação e regeneração"
+P119,E,-51.752258,-20.697858,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P120,N,-49.494702,-15.136568,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sem regeneração
+P121,P,-47.972596,-12.148951,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,"área sem sinal de conversão, área de borda"
+P122,E,-44.759951,-13.026695,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P123,N,-48.223765,-7.028823,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, pequena área, com borda."
+P124,E,-43.906732,-6.573916,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área em possivel regeneração, com sinal de queima, degradação  e reversão da regeneração em datas recentes"
+P125,E,-42.403221,-16.534706,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"área de alteração, possivelmente sem corte raso, alto grau de degradação, em processo de recuperação de lenhosas"
+P126,E,-46.848265,-14.761701,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P127,E,-54.178787,-18.952072,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, com adensamento de árboreas"
+P128,P,-56.574055,-15.000473,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área em processo de adensamento de árvores
+P129,E,-49.679306,-7.717921,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"sem sinal de conversão, área em processo de adensamento de árborea"
+P130,N,-55.072431,-23.232454,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,talvez,talvez,"área com sinal de degradação, incluindo voçorocas. Não tenho certeza se a área foi convertida ou apenas manejada com fogo. Área de pastagem natural."
+P131,E,-47.991191,-15.00182,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P132,E,-48.518862,-12.080499,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, mas borda"
+P133,N,-54.742031,-21.745114,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área agricola, sem regeneração"
+P134,E,-42.08414,-5.601849,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área com sinais de regeneração em estagio inicial
+P135,N,-44.222849,-19.015134,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinais de regeneração em estagio inicial
+P136,N,-54.68894,-17.928532,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinais de regeneração em estagio inicial
+P137,E,-48.782428,-14.59677,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área em regeneração, mas com conversão inicial branda"
+P138,P,-43.162927,-16.336627,2,0,Plains dominated by savanna,plano/chapada,savânica,talvez,talvez,sem certeza se a área foi realmente convertida ou se trata de área degradada pelo fogo em regeneração
+P139,P,-56.471917,-15.602254,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,provavel área de regeneração ou formação de pomar (classe 21). Proximo a casa.
+P140,E,-48.056679,-15.277783,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área natural não convertida, mas possivelmente usada como pasto natural. Sinais de degradação"
+P141,E,-42.71314,-17.555012,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área com fraco sinal de regeneração, somente aumento do tamanho dos elementos arboreos"
+P142,E,-56.376516,-15.545391,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,talvez,"sem sinal claro de conversão, mas com possivel uso pelo gado. O ponto tem estrada na sua area."
+P143,E,-42.135883,-5.338822,1,1,sem classe,sem classe,sem classe,sim,sim,área com sinal de regeneração
+P144,E,-54.524818,-19.057714,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P145,E,-43.834507,-19.547924,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"duvida se a área foi convertida para pastagem. aparentemente área de degradação, com regeneração"
+P146,E,-49.146784,-9.747754,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P147,E,-43.070759,-16.195681,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração. O sinal de conversão é fraco
+P148,E,-48.730954,-10.766982,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P149,E,-46.620003,-17.248866,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P150,E,-50.314774,-15.043592,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"sem confirmação de conversão preterita, conversão em 2024"
+P151,E,-47.739214,-9.087223,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P152,P,-56.695867,-15.406871,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração. Não foi possivel identificar a data da conversão
+P153,E,-42.850852,-16.835731,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área em regeneração, em borda."
+P154,E,-47.442231,-18.446231,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P155,P,-56.159033,-14.269604,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"área na borda de um fragmento estável, possivel conversão parcial e regeneração"
+P156,E,-56.577019,-15.272123,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P157,P,-46.412223,-13.162789,1,1,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,"conversão possivel, mas não evidente. Possivelmente área de degradação. Apresenta sinais de regeneração"
+P158,P,-55.690921,-14.120843,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de regeneração
+P159,E,-54.802398,-15.272932,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"área em regeneração, originalmente área de agricultura temporária. Possivelmente utilizada como pastagem, mas sem confirmação"
+P160,E,-53.062271,-16.620135,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em inicio de regeneração
+P161,P,-47.718732,-7.799847,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,"área sem sinal claro de conversão, mas manejo com fogo e possivel uso como pasto natural. Sem regeneração evidente"
+P162,E,-52.677163,-16.160108,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P163,E,-60.164801,-12.633232,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área passou por um processo de conversão e regeneração, mas em 2023 sofreu conversão intensa e fim do processo de regeneração. Pode ser usado se as informações usadas forem até 2022."
+P164,N,-52.795202,-21.854259,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,sem sinal de regeneração
+P165,E,-46.826975,-14.498404,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,"sem sinal de conversão, com possivel adensamento de arboreas"
+P166,N,-47.526852,-5.326695,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P167,E,-49.091268,-10.092707,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P168,N,-49.002874,-9.370192,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P169,E,-48.531528,-12.653445,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P170,P,-45.689169,-17.094715,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal claro de conversão, mas com manejo para gado e sinais de aumento de arboreas"
+P171,E,-55.255688,-16.525004,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P172,N,-49.391755,-12.862303,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P173,E,-49.550757,-14.558502,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P174,E,-52.667462,-15.523831,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P175,E,-45.467105,-18.748065,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P176,E,-52.886291,-16.942181,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P177,E,-45.141825,-17.567409,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração fraca
+P178,N,-46.144345,-17.190386,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P179,N,-51.307861,-18.330617,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sem sinal de regeneração
+P180,N,-54.517003,-17.980005,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P181,E,-49.834265,-12.831041,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P182,E,-47.245769,-14.498674,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P183,N,-47.306945,-20.249688,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P184,E,-46.565026,-12.387723,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração (borda)
+P185,E,-53.719029,-19.7902,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P186,E,-52.494177,-18.680421,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P187,E,-55.344082,-14.839046,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P188,P,-42.40403,-17.084474,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P189,E,-53.546283,-16.088422,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P190,E,-42.626632,-15.131986,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P191,E,-56.484313,-15.000203,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P192,P,-56.539021,-15.779582,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sinal fraco de regeneração
+P193,P,-45.078494,-15.254606,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"sinal fraco de regeneração, em borda"
+P194,P,-47.225827,-14.474958,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"sinal fraco de regeneração, aparentemente estabilizado no periodo final da serie"
+P195,E,-48.873247,-17.766835,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área proxima de regeneração clara, mas o pixel está na borda, sem sinal tão evidente"
+P196,E,-48.972421,-8.821771,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P197,N,-50.411792,-15.648607,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P198,E,-43.117651,-6.88087,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,sem sinal de conversão
+P199,E,-52.345146,-18.048726,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,sinal fraco de conversão
+P200,P,-48.324017,-13.221809,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de regeneração
+P201,E,-52.73753,-14.829883,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,regeneração em borda de capão
+P202,E,-48.268771,-7.338203,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P203,E,-47.717924,-11.656584,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sem sinal de regeneração
+P204,N,-45.28304,-19.634432,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P205,E,-43.997012,-18.943448,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P206,P,-48.094677,-11.305972,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P207,P,-43.749886,-18.454585,2,0,Plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinais de regeneração
+P208,P,-48.737961,-15.944512,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,café
+P209,E,-52.416293,-16.978833,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P210,N,-51.140236,-20.144585,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área de cultivo agricola
+P211,P,-42.995301,-5.007883,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,não,"área periurbana, com atividade de mosaico (piscicultura)"
+P212,E,-52.700879,-15.635133,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P213,E,-47.281073,-18.039294,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P214,N,-48.694303,-18.592566,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,"área periurbana, sem passagem por pastagem"
+P215,E,-45.446085,-17.40679,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P216,E,-46.681717,-19.937883,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P217,E,-48.616419,-10.119656,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de regeneração
+P218,E,-50.353312,-13.864553,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P219,E,-48.113003,-17.522134,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P220,E,-48.139144,-15.082938,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,não,"área proximo a habitações, sem sinal de ter sido pastagem"
+P221,E,-42.435561,-16.958351,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P222,N,-45.465488,-4.628974,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P223,E,-47.433607,-9.030898,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P224,N,-52.232497,-15.104498,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sem sinal de regeneração
+P225,E,-47.390219,-10.878014,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,talvez,área de plantação de eucalipto
+P226,E,-46.827783,-11.561183,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sinal fraco de regeneração
+P227,E,-47.873961,-7.405307,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,sem sinal de conversão
+P228,E,-51.441531,-15.757214,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,sem sinal de conversão (area de borda)
+P229,N,-44.542739,-18.811935,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P230,E,-55.818662,-14.296284,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,sinal fraco de conversão
+P231,E,-46.295801,-19.51855,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área agricola, sem regeneração"
+P232,E,-42.082523,-3.599504,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,sinal fraco de regeneração
+P233,E,-42.430171,-16.868879,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,"sem sinal de conversão, aumento arboreas"
+P234,E,-56.202422,-15.507123,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P235,E,-53.725767,-20.915879,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração. Possivel área de integração Floresta-Pastagem
+P236,P,-55.649419,-15.224962,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P237,N,-47.049308,-15.133064,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área em regeneração fraca, proxima a residencias"
+P238,N,-48.290061,-11.110319,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"sem sinal de regeneração, borda"
+P239,E,-53.519064,-16.409121,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P240,E,-45.353648,-8.547695,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P241,E,-49.065397,-14.205733,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P242,E,-54.819915,-15.038472,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P243,E,-49.336778,-12.198538,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P244,E,-48.429659,-13.513941,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sem sinal de regenração
+P245,N,-53.861323,-20.825059,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,sem sinal de regeneração
+P246,N,-51.135924,-18.383977,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,sem sinal de regeneração
+P247,N,-51.394369,-19.212134,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"sem sinal de regeneração, conversão para area agricola"
+P248,E,-49.703291,-8.961369,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de conversão
+P249,E,-52.263489,-15.101264,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P250,N,-53.834373,-19.114847,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P251,E,-46.070504,-15.831325,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P252,E,-46.806224,-16.88936,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P253,E,-54.453941,-17.051327,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P254,E,-48.447176,-8.578956,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P255,N,-49.962814,-12.97064,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P256,N,-57.333491,-21.867464,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P257,E,-48.302188,-15.76988,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,Área reconvertida em 2026. Área de loteamento a partir de 2025
+P258,P,-44.124214,-12.604935,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P259,E,-55.492573,-15.307697,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P260,P,-43.07049,-4.36972,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área em regeneração
+P261,P,-47.043649,-15.184538,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração (borda)
+P262,E,-56.31561,-15.099647,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração ou formação de pomar, proximo a residencia. possivel classe 21"
+P263,E,-52.852335,-16.612859,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P264,E,-56.815522,-15.7432,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração até aproximadamente 2023, em 2024 novamente convertida."
+P265,E,-45.491629,-17.16155,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sinal fraco de regeneração
+P266,E,-47.018855,-12.53298,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P267,P,-46.929113,-15.383155,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P268,E,-42.668673,-15.7114,3,0,Plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em cultivo, sem regeneração"
+P269,P,-42.424511,-16.018623,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"área em regeneração, mas aparente vindo do plantio (reflorestamento?). Dúvida se podemos manter como amostra"
+P270,P,-53.162254,-16.94299,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinais de regeneração
+P271,E,-44.258691,-19.087358,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,dúvida se a área foi realmente convertida. possivel disturbio com sinais de regeneração
+P272,E,-43.633464,-6.627007,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P273,E,-47.768319,-9.41924,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,sinal fraco de regeneração
+P274,E,-47.856714,-8.747121,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P275,N,-49.547253,-12.435693,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,sem sinal de regeneração
+P276,E,-49.448079,-14.003882,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P277,E,-47.673996,-6.627546,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal consistente de regeneração
+P278,P,-47.550837,-15.40741,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P279,E,-50.890414,-16.639808,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P280,N,-55.002363,-19.289479,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem regeneração
+P281,N,-53.506668,-20.345628,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área com sinal de regeneração fraca
+P282,E,-48.958138,-14.997778,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração (borda)
+P283,P,-45.772443,-17.946318,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P284,E,-45.149102,-15.64699,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal de regeneração fraca
+P285,E,-55.457808,-14.647704,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,sem confirmação de conversão por falta de imagens
+P286,E,-48.474934,-10.292672,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração até 2023, com reconversão em 2024"
+P287,E,-55.52087,-15.327639,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P288,E,-51.987257,-19.00624,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração (aparente conversão incompleta)
+P289,E,-48.182533,-7.775323,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P290,N,-47.75215,-5.682428,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P291,E,-53.11644,-15.345156,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P292,E,-47.27757,-7.854015,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P293,P,-56.118879,-14.536403,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P294,E,-48.619922,-13.200788,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P295,E,-46.044093,-15.874444,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"sem confirmação de conversão, mas com adensamento de arbóreas"
+P296,E,-47.970979,-7.207498,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem regeneração (proxima a residencia)
+P297,P,-52.531636,-16.501019,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P298,E,-46.23759,-15.766107,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P299,E,-48.794016,-15.429239,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P300,N,-48.334258,-14.18606,3,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área de cultivo agricola, classe 21"
+P301,N,-49.006647,-9.859594,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P302,N,-49.848279,-15.230621,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P303,N,-55.667475,-21.361623,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P304,N,-47.604736,-18.583942,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P305,E,-48.371987,-9.213077,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P306,E,-56.134779,-14.926631,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P307,E,-47.702563,-7.891745,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P308,E,-53.416656,-19.174135,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P309,E,-48.249906,-11.45635,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área com sinais fracos em regeneração, mas com sinais fortes apenas após 2022"
+P310,N,-49.886547,-7.994422,1,1,sem classe,sem classe,sem classe,sim,sim,área em regeneração
+P311,E,-43.26749,-3.330549,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,talvez,talvez,baixa confiança que a área foi convertida. Aparenta degradação
+P312,E,-47.91708,-8.370098,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P313,E,-55.353245,-15.214452,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P314,P,-47.72008,-12.393921,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, mas com adensamento de arboreas"
+P315,E,-47.054698,-11.727731,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, mas com adensamento de arboreas"
+P316,E,-48.263381,-7.676958,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P317,E,-55.765571,-15.959065,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"área em contexto semi-urbano. a conversão não foi para pecuária, mas há regeneração"
+P318,E,-53.816856,-16.486197,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração com conversão após 2023
+P319,E,-43.848521,-18.613048,3,0,Plains dominated by savanna,plano/chapada,savânica,sim,não,área de degradação profunda (voçoroca) com estabilização e regeneração
+P320,N,-55.171875,-22.168759,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, área de cultivo agrícola"
+P321,E,-55.645646,-15.896812,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P322,E,-43.607593,-17.370678,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P323,P,-43.739375,-19.303762,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P324,N,-48.105996,-8.134829,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P325,E,-52.710581,-17.898348,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal muito fraco e curto de regeneração
+P326,E,-52.94046,-20.062659,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área de borda
+P327,E,-49.276142,-13.173839,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P328,E,-42.764075,-13.824937,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P329,E,-48.871361,-11.571424,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P330,E,-43.855528,-18.599843,2,0,Hilly terrain dominated by semidecidous and decidous forest,colinoso,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P331,E,-45.582718,-17.117353,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P332,E,-46.315474,-15.273471,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P333,E,-57.203864,-21.614139,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P334,N,-54.153455,-17.253987,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área sem sinal de regeneração, possivel área de cultivo"
+P335,E,-53.100809,-17.889994,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,"área de cana-de-açucar, sem regeneração"
+P336,P,-55.326295,-14.862492,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área em regeneração, com nova conversão em 2023"
+P337,N,-56.617174,-22.206489,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P338,P,-55.820818,-15.627048,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área proxima a residencias, fraco sinal de regeneração, possivel classe 21"
+P339,E,-52.429767,-17.991054,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P340,E,-48.017871,-17.75336,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal inicial de regeneração
+P341,E,-43.141367,-16.347946,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P342,E,-54.70538,-17.876789,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P343,E,-49.83157,-7.632491,1,1,sem classe,sem classe,sem classe,sim,sim,área em regeneração
+P344,E,-41.783653,-15.962299,1,1,Hilly terrain dominated by semidecidous and decidous forest,colinoso,florestal/caatinga,sim,sim,área em regeneração
+P345,E,-47.17085,-14.968403,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P346,N,-55.413072,-23.586301,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P347,E,-45.74172,-15.693343,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P348,E,-49.812975,-8.847372,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área sem sinal de conversão, com adensamento de vegetação"
+P349,E,-56.38999,-15.910826,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração a partir de 2020 - entre 2017 e 18 sem sinal evidente de regeneração
+P350,N,-49.206612,-13.248489,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração a partir de 2021 - entre 2017 e 18 sem sinal evidente de regeneração
+P351,E,-43.145409,-5.4256,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração
+P352,E,-48.081472,-18.075137,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P353,E,-46.297149,-6.307925,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P354,E,-48.124052,-7.272446,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área com sinal fraco de regeneração, reconversão em 2024"
+P355,N,-48.86112,-10.440624,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"área sem sinal de regeneração. área de floresta, não savana"
+P356,E,-46.586047,-19.576221,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P357,N,-51.306244,-16.584832,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P358,P,-46.800295,-16.858099,3,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área em regeneração, reconvertida em 2024"
+P359,E,-49.117948,-11.105198,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração (pasto sujo)
+P360,N,-52.20447,-19.355505,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P361,E,-49.706255,-12.894373,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, reconvertida em 2023"
+P362,E,-47.951037,-7.060893,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P363,E,-52.850718,-17.659037,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,área sem sinal de conversão total. aparentemente um capão de mata com historico de degradação e recuperação
+P364,E,-43.365317,-17.765757,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P365,P,-46.089368,-7.140933,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P366,E,-46.598713,-16.823604,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração com adensamento de arbóreas
+P367,E,-46.475015,-16.695324,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P368,E,-52.143295,-15.192353,2,0,Well drained plains dominated by forest and others,plano/chapada,florestal/caatinga,não,não,"área sem sinal de conversão, apenas degradação e recuperação"
+P369,P,-46.694384,-17.848492,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, em borda de área convertida"
+P370,E,-55.25434,-19.916863,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P371,P,-42.402413,-16.165228,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão. Borda de área convertida
+P372,P,-48.828781,-10.834895,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P373,E,-51.901827,-16.087345,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P374,E,-44.417154,-18.637302,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P375,E,-42.141812,-4.2789,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área com sinal fraco de regeneração
+P376,E,-46.113353,-15.783624,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P377,E,-46.455881,-20.170726,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P378,N,-48.228077,-22.919571,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P379,E,-52.624073,-16.964549,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P380,N,-49.897866,-17.172599,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal evidente de regeneração
+P381,E,-47.500172,-17.96114,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P382,N,-49.594415,-12.859338,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de regeneração
+P383,E,-53.845692,-15.690379,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P384,E,-54.905884,-15.032004,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P385,N,-52.631888,-21.962326,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, apesar de aparente aparecimento de lenhosas de pequeno porte"
+P386,E,-53.61204,-16.486735,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P387,E,-46.666087,-7.091346,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P388,E,-46.606798,-14.609167,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P389,P,-55.482871,-15.74293,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P390,E,-49.495241,-12.85826,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P391,E,-52.196116,-18.402842,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P392,E,-52.828889,-21.346531,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área em regeneração, mas parcialmente convertida"
+P393,E,-42.577045,-17.147536,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P394,E,-45.467644,-17.00147,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P395,E,-55.592556,-15.461039,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P396,E,-42.397831,-13.645993,1,1,sem classe,sem classe,sem classe,sim,sim,"área em regeneração, reconvertido em 2024"
+P397,E,-46.966573,-14.935255,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração até 2021
+P398,E,-46.763374,-19.468154,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P399,N,-49.968743,-18.90491,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P400,E,-53.669173,-15.859083,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,sem sinal de corte raso
+P401,N,-52.657221,-16.549258,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P402,E,-45.519657,-16.785874,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área com sinal fraco de conversão
+P403,E,-48.72233,-9.404687,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P404,N,-54.342909,-20.224086,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P405,P,-53.119943,-19.909586,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P406,E,-54.929869,-15.002898,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P407,E,-54.024367,-17.856307,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P408,E,-53.448457,-20.145394,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P409,E,-46.079397,-16.103514,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P410,N,-52.170783,-15.621927,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P411,P,-46.562331,-13.809307,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P412,E,-43.245661,-18.104242,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área de cultivo agricola, classe 21"
+P413,E,-46.059454,-16.138818,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P414,E,-52.862845,-16.363037,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P415,E,-44.050103,-18.828374,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração (borda)
+P416,E,-48.504579,-17.762792,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P417,E,-46.548317,-20.05673,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P418,E,-45.375208,-19.16659,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P419,E,-44.976086,-18.767199,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"área sem sinal de conversão, em 2021 reconvertido (loteamento)"
+P420,P,-42.103274,-4.49234,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,não,área de expansão urbana
+P421,E,-47.513378,-9.746676,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração após 2019
+P422,E,-46.790054,-11.620741,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P423,P,-58.766124,-15.082669,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P424,E,-56.091121,-15.420884,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal consistente de regeneração
+P425,E,-47.748916,-15.343809,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P426,N,-46.615691,-13.433631,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P427,N,-45.240191,-18.215274,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,"área sem sinal de conversão, em área periurbana"
+P428,N,-48.361208,-19.751662,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"área de cultivo agricola, classe 21"
+P429,N,-44.561873,-5.335319,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração
+P430,N,-51.989952,-15.917563,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P431,E,-46.510858,-17.746084,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P432,E,-46.147849,-6.781158,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P433,E,-53.265201,-16.015659,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P434,E,-52.369131,-16.139357,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P435,E,-46.953368,-16.74033,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P436,E,-48.300032,-10.431192,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P437,N,-56.36331,-20.390634,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P438,E,-52.30014,-16.774825,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área já está em processo de regeneração e deixou de ser pastagem antes de 2020
+P439,E,-55.817045,-15.117164,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P440,N,-52.205278,-16.115641,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área sem sinal de regeneração, em limite com área de cultivo"
+P441,E,-53.599104,-17.271773,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, reconvertida em 2022. área de linhão de energia"
+P442,E,-47.317725,-18.298278,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P443,E,-54.041345,-17.528063,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P444,N,-47.621984,-17.462306,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal de conversão evidente
+P445,E,-47.043649,-14.664683,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P446,E,-48.489756,-16.22856,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,áreas sem sinal de conversão
+P447,E,-48.645524,-11.191436,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"conversão antiga, possivelmente com baixa intensidade de uso pecuário"
+P448,E,-44.90979,-18.58502,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P449,N,-53.107277,-22.019729,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P450,E,-46.228427,-16.28192,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, reconvertido em 2022"
+P451,E,-46.869286,-6.606256,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal claro de regeneração
+P452,N,-48.619922,-10.648944,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal claro de regeneração
+P453,E,-44.173801,-6.471778,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal claro de regeneração
+P454,E,-44.77127,-17.857115,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal claro de regeneração
+P455,E,-56.043959,-15.496882,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P456,P,-51.621014,-16.769435,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P457,E,-45.646858,-17.330523,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área de manejo integrado de floresta e pastagem
+P458,P,-46.887342,-18.15329,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P459,N,-54.416481,-17.725063,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal claro de regeneração
+P460,E,-47.931364,-12.599276,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P461,E,-46.327332,-20.181776,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P462,E,-49.272369,-10.463532,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P463,N,-50.603672,-16.377051,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P464,P,-49.25054,-12.808943,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal claro de conversão
+P465,N,-46.821046,-16.601001,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P466,E,-55.202328,-15.03416,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P467,P,-47.53359,-10.963713,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P468,N,-54.116264,-21.105064,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P469,N,-45.697523,-20.841768,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração. área de cultivo classe 21
+P470,E,-48.036467,-7.848895,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P471,N,-52.306339,-19.531755,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P472,E,-44.475904,-9.25916,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P473,N,-44.946442,-19.821461,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P474,E,-48.768414,-13.436596,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P475,E,-56.225599,-14.70322,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P476,E,-48.485714,-15.732151,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal fraco de regeneração
+P477,E,-52.880901,-16.896367,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P478,N,-47.115604,-19.871048,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P479,E,-42.492424,-16.637922,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P480,E,-45.924707,-16.880467,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P481,E,-53.962653,-17.660654,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P482,E,-52.587691,-15.775809,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P483,P,-41.990356,-4.793904,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área em regeneração
+P484,N,-43.062136,-17.778423,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"área sem sinal de regeneração, possivel área de cultivo (classe 21) proximo a residencia"
+P485,P,-47.201842,-13.453304,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P486,E,-42.469517,-5.490817,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,talvez,não,área sem sinal claro de conversão
+P487,E,-50.593162,-14.289277,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P488,E,-45.803973,-16.303479,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P489,E,-53.907406,-20.097963,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P490,P,-47.321767,-12.931563,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, possivel manejo de pasto natural por fogo"
+P491,P,-55.153819,-14.77814,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão (proximo a borda de área em regeneração)
+P492,E,-56.627684,-15.648607,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P493,P,-53.006486,-14.817217,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P494,N,-50.737341,-18.916229,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, conversão tardia em cultivo"
+P495,E,-44.846459,-20.209264,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com recuperação de arboreas
+P496,N,-44.405297,-19.754088,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P497,N,-48.459843,-18.117178,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P498,E,-44.385084,-18.96932,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P499,E,-49.458859,-8.606175,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P500,P,-52.658029,-14.622641,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P501,P,-47.998468,-9.810277,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P502,E,-48.383306,-11.405685,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P503,E,-51.771392,-18.845083,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P504,N,-54.183908,-17.590046,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área sem sinal de regeneração, com renovação de pastagem"
+P505,E,-51.930124,-15.914598,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P506,N,-52.372634,-20.630754,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P507,E,-55.404179,-14.829074,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P508,N,-47.925165,-18.356219,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P509,E,-45.09116,-18.146283,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"área em regeneração, mas possivelmente nunca usado como pastagem (em reflorestamento)"
+P510,E,-46.622159,-6.619461,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P511,E,-57.436168,-15.98332,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P512,E,-51.128378,-16.174391,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P513,E,-49.729701,-12.450246,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P514,E,-48.185228,-13.145811,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P515,N,-57.711322,-13.298884,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área na borda entre area estavel de pasto e área estável de savana
+P516,E,-42.476524,-16.382711,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P517,E,-47.432799,-5.692669,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P518,N,-52.331941,-18.858018,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P519,N,-50.11939,-19.535528,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P520,E,-52.261064,-18.421707,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P521,P,-56.375707,-14.467682,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P522,E,-46.697348,-12.396616,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração (área úmida, APP)"
+P523,E,-54.047813,-19.629581,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P524,E,-44.14227,-8.739036,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P525,P,-48.962989,-15.648877,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P526,N,-46.855002,-19.60883,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P527,E,-54.851176,-19.123201,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P528,E,-43.970063,-8.783502,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P529,E,-49.114714,-15.814347,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área na borda entre área estável e estrada.
+P530,E,-42.397292,-16.665949,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P531,P,-47.486428,-12.754774,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P532,E,-46.319247,-14.730978,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P533,E,-46.362366,-15.48179,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal de conversão
+P534,E,-55.836987,-15.165943,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P535,E,-56.572708,-15.300151,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P536,N,-54.533712,-16.922778,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P537,P,-53.803381,-20.752296,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área em regeneração, reconvertido em 2024"
+P538,E,-55.512785,-15.143574,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P539,N,-44.092952,-4.572919,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração
+P540,N,-48.396511,-22.775661,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área sem sinal de regeneração, área de cultivo agrícola"
+P541,E,-42.996918,-3.375554,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,não,não,área sem sinal de conversão
+P542,E,-47.114795,-13.419079,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P543,N,-49.768239,-16.540634,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P544,E,-44.596638,-18.998964,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P545,E,-42.605073,-14.032448,2,0,Hilly terrain dominated by semidecidous and decidous forest,colinoso,florestal/caatinga,sim,sim,lote em área periurbana
+P546,E,-44.708208,-12.275613,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P547,N,-56.563545,-21.958284,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P548,E,-49.367231,-8.964333,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P549,E,-47.052542,-14.801316,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P550,E,-50.539802,-14.781643,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P551,P,-46.80299,-19.379221,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P552,E,-49.647505,-12.518697,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P553,E,-48.369292,-11.416464,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P554,E,-46.611379,-6.723755,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração (possivel considerar 2020?)
+P555,E,-48.650645,-10.966678,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, com adensamento de arboreas"
+P556,N,-54.565242,-16.803122,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P557,N,-54.80644,-19.871587,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P558,E,-53.016727,-16.193525,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, mas parte cai na borda de vegetação estável"
+P559,E,-52.181024,-18.314717,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P560,E,-48.206518,-13.105926,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P561,E,-48.751166,-15.532186,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P562,E,-49.675533,-8.016251,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P563,P,-48.750358,-9.494968,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, reconvertida possivelmente em 2025"
+P564,E,-42.387591,-5.547681,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração
+P565,E,-52.306608,-18.053308,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração. recovertido em 2023
+P566,E,-53.109972,-16.034254,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P567,N,-52.025256,-17.219761,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P568,E,-57.081783,-21.398005,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P569,N,-54.196304,-15.98332,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P570,P,-57.543697,-16.256587,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P571,E,-50.559205,-16.676999,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem confirmação de regeneração durante a janela
+P572,E,-47.761582,-12.28801,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P573,N,-53.057151,-20.015498,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P574,E,-49.593876,-9.814858,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P575,N,-44.914641,-5.077413,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, proximo a residencia (classe 21)"
+P576,N,-49.051922,-19.512621,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P577,E,-47.661869,-16.684545,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P578,P,-45.442581,-17.320821,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem confirmação de conversão
+P579,P,-48.014368,-10.054978,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P580,E,-56.478654,-14.403542,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,"área sem sinal de regeneração, proximo a residencia (classe 21)"
+P581,E,-47.192679,-11.69593,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal claro de conversão
+P582,E,-47.020472,-11.815586,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área sem sinal de conversão, com adensamento de arboreas"
+P583,E,-46.552629,-16.491317,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P584,E,-48.507543,-17.96653,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,área em regeneração (reconvertido e abandonado)
+P585,N,-44.073279,-18.990071,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P586,E,-49.167535,-9.065663,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal de regeneração
+P587,E,-49.572586,-12.973604,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal de regeneração
+P588,E,-49.969551,-7.876383,1,1,Well drained plains dominated by forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração (borda de área não convertida)
+P589,E,-46.116318,-16.52689,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P590,P,-46.83506,-8.091979,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área em regeneração, reconversão em 2024"
+P591,P,-48.064494,-12.123618,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P592,E,-46.549126,-12.207161,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P593,E,-48.865162,-10.718473,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P594,E,-47.184055,-19.457374,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P595,N,-48.721522,-11.711291,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P596,E,-44.04067,-19.16093,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com adensamento de arbóreas entes de 2017
+P597,N,-48.940351,-10.790428,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área convertida em cultivo
+P598,E,-53.423933,-18.762887,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P599,N,-54.099286,-21.232266,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, convertida para cultivo"
+P600,N,-44.436558,-18.312292,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P601,E,-55.717062,-14.629379,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P602,E,-48.502692,-10.336061,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P603,E,-48.131598,-15.980086,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P604,E,-46.160784,-17.404095,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P605,P,-48.928224,-16.468949,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,regeneração interrompida em 2022/23
+P606,E,-48.468736,-10.327167,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P607,P,-52.638895,-14.805359,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P608,E,-49.178046,-10.371634,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração com reconversão em 2021
+P609,P,-42.423433,-16.913615,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P610,E,-52.123891,-15.944243,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P611,E,-49.003952,-9.705713,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P612,P,-52.827272,-15.818658,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P613,N,-54.816142,-19.13452,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P614,N,-54.754428,-21.751043,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,"área de cultivo agricola, sem regeneração"
+P615,E,-46.582004,-17.304652,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área inconclusiva. possivelmente não convertida
+P616,N,-53.890697,-19.354697,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área de rodovia e área de servidão
+P617,E,-52.105565,-18.087533,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P618,E,-45.551996,-9.396063,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,não,área de cultivo
+P619,E,-43.343488,-16.605583,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,"área de regeneração, reconvertido em 2023/24"
+P620,E,-44.72896,-18.171346,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P621,E,-45.502409,-17.310311,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P622,E,-48.677055,-19.663268,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P623,E,-44.490726,-12.313073,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P624,E,-47.738945,-17.849839,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P625,E,-46.086404,-16.137201,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P626,E,-52.647788,-15.880373,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P627,P,-42.647383,-15.370758,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P628,N,-43.083156,-5.964319,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração (área umida)
+P629,N,-58.270523,-14.685973,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P630,E,-48.153966,-14.180131,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P631,N,-45.81637,-17.297914,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P632,P,-46.782508,-12.479082,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal de conversão
+P633,E,-46.653151,-12.337327,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P634,P,-50.325554,-19.445247,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área de fragmento de vegetação nativa com degradação
+P635,E,-49.90622,-7.854554,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal claro de conversão
+P636,E,-48.390313,-13.312359,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P637,E,-54.483316,-21.226337,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P638,E,-57.086364,-15.91918,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P639,E,-48.388427,-11.649308,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P640,E,-45.72582,-17.270426,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P641,E,-49.001527,-10.461376,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P642,E,-46.938546,-14.781643,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P643,E,-44.564568,-18.365921,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área com sinal fraco de regeneração, mistura com estrada"
+P644,E,-44.196169,-18.758036,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P645,N,-54.445048,-20.811315,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P646,E,-48.210021,-8.142644,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco regeneração
+P647,E,-42.048836,-4.334686,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área sem sinal de regeneração
+P648,N,-56.093007,-21.178636,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P649,E,-46.646683,-14.229988,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P650,E,-52.293673,-15.830247,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área sem sinal de regeneração
+P651,E,-54.067486,-15.945051,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P652,E,-47.089193,-20.222739,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P653,E,-53.532809,-17.577919,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P654,E,-43.36882,-16.595342,1,1,Plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração. Área de cultivo de eucalipto que transicionou para 'pastagem'
+P655,E,-52.005313,-15.626509,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração (possivem monodominancia)
+P656,E,-47.939988,-18.953958,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,área de cultivo arboreo (café?)
+P657,N,-46.501156,-15.634594,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P658,P,-47.248734,-12.74642,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P659,E,-52.762593,-15.566411,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P660,E,-48.243169,-15.634324,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,área de cultivo
+P661,E,-42.709637,-13.623356,1,1,Hilly terrain dominated by semidecidous and decidous forest,colinoso,florestal/caatinga,sim,sim,área em regeneração
+P662,E,-51.680572,-16.237992,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P663,E,-41.986313,-4.390202,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área com sinal fraco de regeneração
+P664,E,-52.045468,-18.102625,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P665,E,-44.477791,-12.295286,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P666,E,-56.896101,-15.335724,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área com sinal fraco de regeneração
+P667,N,-49.6343,-14.007385,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,área de cultivo
+P668,E,-48.241821,-12.768519,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P669,E,-47.963973,-6.246211,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,não,reflorestamento
+P670,E,-46.332722,-15.236011,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P671,E,-52.051936,-15.826474,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P672,N,-51.070706,-15.544313,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P673,E,-48.304075,-18.346518,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, reconvertido em 2023"
+P674,E,-49.995423,-7.819251,1,1,Well drained plains dominated by forest and others,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P675,P,-56.540907,-15.22604,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão (area de borda de mata)
+P676,E,-56.705838,-16.130194,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P677,N,-44.627091,-18.431408,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal fraco de regeneração
+P678,E,-52.763132,-14.740141,2,0,Hilly terrain dominated by savanna,colinoso,savânica,talvez,talvez,área sem sinal claro de conversão
+P679,E,-45.934409,-20.580358,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal de conversão
+P680,E,-48.261495,-7.631952,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área com sinal de regeneração
+P681,N,-52.610059,-19.344726,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P682,E,-55.286679,-15.993021,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,talvez,área de cultivo
+P683,N,-49.025242,-13.995528,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,"área de mata, sem sinal de conversão"
+P684,E,-49.907029,-14.416748,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P685,E,-55.763146,-14.639889,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P686,E,-44.149816,-12.409821,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P687,N,-45.821221,-20.081254,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração (borda com pastagem)
+P688,E,-47.773709,-7.047149,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P689,E,-58.326848,-15.005324,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,"área sem evidencia de conversão, em borda entre area natural e"
+P690,N,-54.207893,-18.70252,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P691,E,-47.388871,-18.116369,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,"área em regeneração, proximo a residencia"
+P692,E,-45.903956,-6.404674,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área com sinal fraco de regeneração
+P693,E,-55.024192,-14.977566,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P694,P,-42.518295,-4.554324,2,0,Lowland depression with ecotonal vegetation,baixada,ecotonal,talvez,talvez,área sem sinal de conversão
+P695,E,-54.34776,-17.036774,2,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área sem sinal de conversão
+P696,E,-53.363297,-17.290638,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P697,N,-49.166457,-11.908292,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,não,área sem sinal claro de conversão
+P698,E,-52.690369,-17.931765,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P699,N,-42.292998,-4.350047,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área em regeneração
+P700,E,-55.519253,-15.538384,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P701,E,-46.167791,-16.961046,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P702,E,-46.622428,-18.519533,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P703,N,-52.129011,-20.058886,2,0,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P704,E,-46.756367,-12.322505,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P705,E,-47.879621,-15.420076,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P706,E,-56.097858,-14.518347,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P707,E,-42.337734,-5.735519,1,1,sem classe,sem classe,sem classe,sim,sim,área com sinal fraco de regeneração
+P708,N,-46.377997,-6.729684,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P709,E,-56.182749,-15.248677,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P710,E,-44.724648,-17.964374,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,não,"área de reflorestamento, sem confirmação de pastagem"
+P711,E,-43.154842,-16.06821,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P712,P,-52.24166,-16.395107,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P713,E,-48.804526,-10.020213,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P714,E,-48.674899,-9.562342,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P715,E,-44.936201,-17.559324,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P716,N,-49.7677,-14.252086,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P717,E,-46.37099,-17.960601,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,área com sinal de degradação
+P718,P,-47.775865,-12.841821,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P719,N,-51.43641,-18.276719,3,0,Hilly terrain dominated by savanna,colinoso,savânica,não,não,área de campo umido natural
+P720,N,-49.255121,-16.036141,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P721,E,-45.862993,-16.81471,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P722,N,-50.297526,-17.000123,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,não,área de campo umido natural
+P723,E,-49.983026,-7.80901,1,1,Well drained plains dominated by forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P724,E,-47.872883,-10.360315,1,1,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,área em regeneração
+P725,P,-43.00123,-16.588874,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área sem sinal de regeneração
+P726,E,-45.271183,-15.864742,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P727,E,-48.63717,-11.977552,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P728,P,-47.346291,-15.233586,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,talvez,"área proxima de residencia, classe 21"
+P729,E,-42.484878,-16.564889,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,não,não,área sem sinal de conversão
+P730,N,-56.913888,-21.953433,1,1,Plains with semi-evergreen forest and others,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P731,E,-44.260308,-19.288401,3,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,não,"área alterada, sem implementação de pastagem, com regeneração"
+P732,E,-48.217836,-18.788219,3,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,não,"área alterada, sem implementação de pastagem, com regeneração"
+P733,E,-42.676758,-3.732365,1,1,Lowland depression with ecotonal vegetation,baixada,ecotonal,sim,sim,área em regeneração
+P734,E,-46.990019,-15.580964,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P735,E,-48.168249,-8.867585,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P736,E,-47.006189,-20.073169,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P737,E,-56.612593,-16.055005,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P738,E,-55.53138,-14.368239,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,talvez,talvez,área sem sinal de conversão
+P739,E,-45.535826,-7.412314,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,talvez,talvez,área sem sinal de conversão
+P740,E,-53.691541,-17.465809,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,não,não,área sem sinal de conversão
+P741,E,-45.090621,-12.674465,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P742,N,-53.861323,-19.268998,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P743,E,-50.078158,-16.622291,1,1,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,área em regeneração
+P744,N,-56.351183,-15.347312,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regenração
+P745,P,-49.41574,-12.912698,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P746,P,-45.758698,-18.071094,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração
+P747,E,-45.142364,-12.83697,2,0,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área sem sinal de regeneração
+P748,E,-54.978108,-14.994813,2,0,Hilly terrain dominated by savanna,colinoso,savânica,sim,sim,"área com transição para cultivo, classe 21"
+P749,E,-42.904212,-17.499766,2,0,Plains dominated by semidecidous and decidous forest,plano/chapada,florestal/caatinga,sim,sim,"área sem sinal de regeneração, plantio no fim da serie"
+P750,N,-48.30111,-18.337355,1,1,Well drained plains dominated by savanna,plano/chapada,savânica,sim,sim,área em regeneração

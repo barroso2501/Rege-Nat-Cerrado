@@ -22,7 +22,7 @@ O QUE FAZ
          - <pasta privada>/etapa2_com_estrato.csv.
 
 COMO RODAR (da raiz do repositório)
-    python src/python/f2_21_validar_etapa2.py results/fase2_rotulo/etapa2/etapa2_reclassificacao_bruta_2026-12-18.csv /mnt/user-data/outputs/f1_privado
+    python src/python/f2_21_validar_etapa2.py results/fase2_rotulo/etapa2/etapa2_reclassificacao_bruta_2026-12-18.csv results/f1/por_ponto
 
 O QUE PODE QUEBRAR E COMO PERCEBER
     - "Divergência": códigos, coordenadas ou ordem diferentes da planilha gerada.
