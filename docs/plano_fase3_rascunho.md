@@ -69,3 +69,8 @@ Testar se outras fontes de informação filtram os eventos de regeneração com 
 - **[L]** O estado anterior à regeneração não é medido pelo embedding. G compensa em parte, com as variáveis do mapa.
 - **[L]** Intérprete único (D14), mantido por decisão de Mario.
 - **[C]** Tentativa 2: cada comparação nos mesmos 484 pontos aumenta o otimismo da escolha.
+
+## Resultado da tentativa 2 (2026-12-19)
+
+D foi o escolhido (73,3%) e **não passou** no teste de viabilidade; G teve 76,0%. Detalhes e leitura em `results/fase3/tentativa2/tentativa2_comparacao.md`. A próxima decisão é de Mario: nova tentativa de detector ou melhoria da referência.
+
