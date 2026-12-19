@@ -1,0 +1,12 @@
+{
+  "semente": 20261220,
+  "n": 162,
+  "entradas": {
+    "p1_pontos_com_estrato.csv": "8bceef6b83f663004b66825ec7c70f7489a0f5502854a100e598a85044be9c3e",
+    "27_modelo_ferramenta_etapa2b.js.txt": "5396d53637812bae2b981442f7b305d18974b09b9fea81ab3425357efed074c0"
+  },
+  "saidas": {
+    "etapa2b_reclassificacao.csv": "930c7f5d4977fdecddf09a10418ae7f221fdd6af0087a7e0d6895d91c85cf9e4",
+    "27_ferramenta_etapa2b.js": "47c76a6c6336167ee921fb6805f88c8643ce0d2d723dec81dd1e59fc2448987e"
+  }
+}
