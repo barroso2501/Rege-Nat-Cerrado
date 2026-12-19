@@ -74,3 +74,35 @@ Testar se outras fontes de informação filtram os eventos de regeneração com 
 
 D foi o escolhido (73,3%) e **não passou** no teste de viabilidade; G teve 76,0%. Detalhes e leitura em `results/fase3/tentativa2/tentativa2_comparacao.md`. A próxima decisão é de Mario: nova tentativa de detector ou melhoria da referência.
 
+## Etapa 2b — Revisão dos negativos (registrada em 2026-12-19, antes de qualquer cálculo; D16)
+
+**Por quê [E]:**
+- Na reinterpretação, os pontos "não 1" da P1 se repetiram em só 57% dos casos, contra 93% dos "1" com curva ascendente.
+- Esses negativos têm escore médio do detector G de 0,55, quase igual ao dos positivos.
+- A Etapa 2 revisou só os positivos.
+
+**O quê:**
+- Reclassificar com a matriz v3 os **162 eventos (E) com categoria ≠ 1 na P1**.
+- Protocolo da Etapa 2: alta resolução obrigatória, evidência e assinatura da curva registradas.
+- Ferramenta com a matriz numa regra por linha (`src/python/f3_27_preparar_etapa2b.py` → `src/gee/27_ferramenta_etapa2b.js`).
+
+**Rótulo revisto (fixado agora):**
+- y = 1: 1a_adens ou 1a_herb (nos negativos revistos e nos positivos da Etapa 2);
+- y = 0: 1c, 2 ou 3;
+- fora: 1?, 4 e indet;
+- os positivos mantêm a `categoria_final` da Etapa 2.
+
+**Reavaliação (não é tentativa nova de detector):**
+- **Decide:** o candidato **D**, já escolhido na tentativa 2, com as mesmas regras de validação cruzada e métrica.
+- **Sensibilidades:** G; os eventos sem alta resolução excluídos; só 1a_adens.
+- **Descritivo:** A, B e C, só para contexto.
+- **Regra de decisão:**
+  - se a precisão de D for ≥ 80%, ele segue para a Etapa 4 (validação em amostra nova, cega, fora do holdout);
+  - se for < 80%, conclui-se que o teto **não** era só do rótulo, e a Fase 3 é reavaliada por Mario;
+  - G nunca substitui D nesta decisão.
+
+**Riscos declarados:**
+- **[L]** Sem cegamento: o intérprete sabe que são negativos da P1.
+- **[L]** Mesmo intérprete.
+- **[C]** Revisar só os negativos pode deslocar o rótulo na direção de "mais regeneração". Os positivos já foram revistos e ficaram mais estritos na Etapa 2. O relatório informa quantos negativos viraram 1a.
+

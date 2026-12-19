@@ -278,3 +278,17 @@ Fica como [L] para trabalho futuro.
 3. **Redução fixada antes:** 3 variáveis definidas sem olhar os rótulos. Isso evita o sobreajuste da redução, mas pode descartar informação útil dos 64 valores. É uma troca aceita.
 4. **Tentativa 2.** Os mesmos 484 pontos, de novo. O relatório informa as 2 tentativas e os 5 candidatos.
 
+## D16 — Etapa 2b: revisar os negativos dos eventos antes de nova tentativa de detector (Mario, 2026-12-19)
+
+**Decisão:** reclassificar os 162 negativos de E pela matriz v3 e reavaliar o candidato D contra a referência revista, sem criar candidatos novos. Regras em `docs/plano_fase3_rascunho.md` (Etapa 2b).
+
+**Base [E]:**
+- Concordância na reinterpretação: 57% nos negativos, contra 93% nos positivos de curva ascendente.
+- Os cinco candidatos param entre 70% e 76%, um teto compatível com ruído no rótulo.
+
+**Teste crítico:**
+1. **Assimetria.** Os positivos foram revistos com critério estrito (Etapa 2), e agora os negativos são revistos sabendo que eram negativos. As duas revisões podem puxar em direções diferentes. Mitigação: reportar as transições em cada direção.
+2. **Circularidade.** A assinatura da curva não é usada para filtrar pontos da avaliação, só para descrever. Filtrar pelos casos "ascendente" mediria o NDVI contra ele mesmo.
+3. **Mesmos pontos.** A reavaliação de D na referência revista não escolhe nada de novo, mas os 484 pontos continuam sendo dado de projeto. Só a Etapa 4 valida.
+4. **Possível desfecho negativo:** se D continuar abaixo de 80%, o teto não é só do rótulo. Isso também é resultado.
+
