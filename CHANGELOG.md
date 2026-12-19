@@ -539,3 +539,17 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum. Os CSVs de candidatos (`data/f1_candidatos/`, ~43 MB) continuam fora do git.
 
+## 2026-12-19 · pacote 1.32
+**Fase 3, tentativa 2 registrada antes de qualquer cálculo (D15).**
+
+**Novos:**
+- `src/python/f3_24_gerar_embeddings.py` → `src/gee/24_embeddings_p1.js`: exporta, para os 750 pontos, os vetores do embedding anual (anos t e t+3) e os protótipos locais de savana e pastagem estáveis.
+- `src/python/f3_25_variaveis_embeddings.py`: calcula D1, D2_t, D2_t3 e D3 a partir do CSV do GEE.
+
+**Alterados:**
+- `docs/plano_fase3_rascunho.md`: tentativa 2 registrada (candidatos D e G, regras, riscos).
+- `docs/decisoes.md`: D15, com teste crítico.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+
