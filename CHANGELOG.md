@@ -502,3 +502,12 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Removidos:** nenhum.
 
+## 2026-12-18 · pacote 1.29
+**Etapa 3 executada com as regras aprovadas. O melhor detector (C) não passa no teste de viabilidade** (precisão na validação cruzada de 74,0% contra o mínimo de 80%; nulo de 60,7%).
+
+**Novos:**
+- `src/python/f2_23_comparar_detectores.py`.
+- `results/fase2_rotulo/etapa3/detector_comparacao.md` e `.json`, e `detector_escolhido.json`.
+
+**Alterados:** `CHANGELOG.md`. **Removidos:** nenhum.
+
