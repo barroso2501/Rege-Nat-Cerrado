@@ -511,3 +511,17 @@ Cada pacote zipado enviado ao repositório tem uma entrada aqui. Formato: data �
 
 **Alterados:** `CHANGELOG.md`. **Removidos:** nenhum.
 
+## 2026-12-19 · pacote 1.30
+**Fase 2 encerrada com o diagnóstico (D14). Fase 3 aberta como rascunho.**
+
+**Novos:**
+- `results/fase2_rotulo/RESUMO_fase2.md` — diagnóstico, limitações e o que não pode ser afirmado.
+- `docs/plano_fase3_rascunho.md` — regras herdadas, contagem de tentativas e candidatos possíveis (aguarda aprovação).
+
+**Alterados:**
+- `docs/decisoes.md`: D14, com teste crítico.
+- `docs/desvios.md`: 2026-12-19.
+- `CHANGELOG.md`.
+
+**Removidos:** nenhum.
+
